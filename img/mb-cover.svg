@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><defs><linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="256"><stop offset="0" stop-color="#1c3d6e"/><stop offset=".55" stop-color="#0a2950"/><stop offset="1" stop-color="#021a36"/></linearGradient><radialGradient id="ball" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#e9ecf0"/><stop offset="1" stop-color="#c9cfd8"/></radialGradient></defs>
+<rect width="256" height="256" fill="url(#bg)"/>
+<path fill="#f4f6f9" stroke="#f4f6f9" stroke-width="7" stroke-linejoin="round" d="M36,179 L70,105 C78,88 95,86 104,101 L133,135 L161,104 C170,89 188,88 196,104 L215,179 L188,179 L173,137 C161,163 146,174 129,173 C116,172 107,162 103,153 L84,179 Z"/>
+<path fill="url(#bg)" stroke="url(#bg)" stroke-width="5.5" stroke-linejoin="round" d="M66,181 C80,138 112,94 160,76 C171,72 182,70 190,69 C182,73 170,78 160,84 C127,102 104,141 87,181 Z"/>
+<path fill="#8ed446" stroke="#8ed446" stroke-width="2.5" stroke-linejoin="round" d="M66,181 C80,138 112,94 160,76 C171,72 182,70 190,69 C182,73 170,78 160,84 C127,102 104,141 87,181 Z"/>
+<circle cx="213.5" cy="77.5" r="15.4" fill="url(#ball)"/></svg>

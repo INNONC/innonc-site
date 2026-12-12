@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INNO&amp;C — Brands Beyond Borders</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 fill=%27%23111%27/%3E%3Ctext x=%2732%27 y=%2747%27 text-anchor=%27middle%27 font-family=%27Inter Tight,Arial Black,sans-serif%27 font-weight=%27900%27 font-size=%2744%27 fill=%27%23fff%27%3E%26amp;%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter+Tight:wght@800;900&family=Noto+Sans+KR:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 흑백 에디토리얼, 식스샵 초안 그대로
+   IDEA: 브랜드 룩북 — 거대한 영문 헤드라인 + 조용한 한글 본문
+   PICTURE: 그리드 위 BEYOND BORDERS., 브랜드 카드 사진
+   COLOUR/TYPE: INNO&C Brand Package — ink #111·paper·gray-100 / Inter Tight 900 + Noto Sans KR
+   LAYOUT: 원페이지 홈 + #partners, #career 서브페이지, 문의 모달 */
+:root{color-scheme:light;--ink:#111;--sub:#333;--mute:#767676;--line:#e3e3e3;--gray:#f2f3f5;--black:#111}
+*{box-sizing:border-box;min-width:0}
+body{word-break:keep-all;overflow-wrap:break-word;margin:0;background:#fff;color:var(--ink);font:16px/1.7 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavior:smooth}
+.wrap{max-width:1640px;margin:0 auto;padding:0 max(3vw,18px)}
+.disp{font-family:"Inter Tight","Noto Sans KR",sans-serif;font-weight:900;letter-spacing:-.04em;line-height:.92;text-transform:uppercase;margin:0}
+.eyebrow{font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;margin:0 0 28px}
+.lede{color:var(--ink);font-size:17px;line-height:2.1;font-weight:600;margin:0}
+.pill{display:inline-flex;align-items:center;gap:22px;border:1.5px solid var(--ink);border-radius:40px;padding:10px 24px;font-size:17px;background:none;cursor:pointer;font-family:inherit;color:inherit;min-height:46px}
+.pill:hover{background:var(--ink);color:#fff}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hdr{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.logo{display:block;line-height:0}.logo img{display:block;height:40px;width:auto}
+.nav{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px)}
+.nav a{font-size:19px;letter-spacing:.02em}.nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.cta{display:flex;align-items:center;gap:12px;font-size:16px;letter-spacing:.04em;margin-left:clamp(10px,3vw,50px);background:none;border:0;cursor:pointer;font-family:inherit;color:inherit}
+.circ{width:36px;height:36px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:15px}
+.burger{display:none;background:none;border:0;font-size:26px;width:44px;height:44px;cursor:pointer}
+@media(max-width:980px){.nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:16px 24px 24px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.burger{display:block}.cta{margin:8px 0 0}.hdr .logo img{height:36px}}
+</style>
+<header class="hdr"><div class="wrap">
+  <a href="#home" class="logo" aria-label="INNO&C 홈"><img src="img/logo-primary-black.svg" alt="INNO&amp;C — Innovation &amp; Creative"></a>
+  <button class="burger" id="burger" aria-label="메뉴 열기">≡</button>
+  <nav class="nav" id="nav">
+    <a href="#about">ABOUT</a><a href="#brand">BRAND</a><a href="#store">STORE</a><a href="#partners">PARTNERS</a><a href="#career">CAREER</a><a href="#qa">Q&amp;A</a>
+    <button class="cta" data-contact>CONTACT US <span class="circ">↗</span></button>
+  </nav>
+</div></header>
+
+<main id="v-home">
+<style>
+.hero{background-color:#000;background-image:linear-gradient(transparent 63px,#2a2a2a 64px),linear-gradient(90deg,transparent 63px,#2a2a2a 64px);background-size:64px 64px;position:relative;color:#fff;overflow:hidden}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr auto;align-items:end;gap:30px;padding-top:62px;padding-bottom:110px}
+.hero .tag{grid-column:1/-1;font-size:16px;letter-spacing:.14em;margin:0 0 50px}
+.hero h1{font-size:clamp(64px,10.6vw,182px);line-height:.86}
+.hero .kr{font-size:clamp(26px,2.4vw,38px);font-weight:900;line-height:1.4;letter-spacing:-.04em;margin:0 0 20px}
+.hero .svc{font-size:18px;color:#ddd;margin:0;padding-bottom:8px}
+.strip{display:flex;justify-content:space-between;padding-block:16px;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line);font-size:14px;letter-spacing:.1em}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-bottom:60px}}
+</style>
+<section class="hero" id="home"><div class="wrap">
+  <p class="tag">BRANDS. PEOPLE. POSSIBILITIES.</p>
+  <h1 class="disp">Beyond<br>Borders.</h1>
+  <div><p class="kr">세계의 브랜드를,<br>우리의 일상으로.</p><p class="svc">라이선싱 · 브랜딩 · 국내 독점 유통</p></div>
+</div></section>
+<div class="wrap strip"><span>INNO&amp;C · INNOVATION &amp; CREATIVE</span><a href="#about">SCROLL TO EXPLORE ↓</a></div>
+
+<style>
+.about{display:grid;grid-template-columns:1.25fr 1fr;gap:6vw;padding-block:clamp(60px,6vw,90px) clamp(70px,7vw,100px)}
+.about h2{font-size:clamp(36px,4.4vw,70px);font-weight:900;letter-spacing:-.05em;line-height:1.3;margin:0}
+.about .lede+.lede{margin-top:26px}.about .en{margin-top:30px;font-size:17px;letter-spacing:.03em}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+</style>
+<section id="about" class="wrap about">
+  <div><p class="eyebrow">About INNO&amp;C</p><h2>브랜드의 경계를 넘어,<br>새로운 가치를 만듭니다.</h2></div>
+  <div style="padding-top:clamp(0px,4vw,60px)">
+    <p class="lede">INNO&amp;C는 해외 브랜드와 한국 시장을 연결하는 브랜드 파트너입니다. 브랜드 고유의 철학을 이해하고, 국내 라이선싱과 브랜딩, 유통을 통해 그 가치를 온전히 전합니다.</p>
+    <p class="lede">골프에서 반려동물의 일상까지. 서로 다른 분야의 좋은 브랜드를 발견하고, 한국의 라이프스타일에 새로운 선택을 제안합니다.</p>
+    <p class="en">A NEW PERSPECTIVE ON EVERYDAY LIFE.</p>
+  </div>
+</section>
+
+<style>
+.gray{background:var(--gray)}.blk{background:var(--black);color:#fff}
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.shead h2{font-size:clamp(48px,5.6vw,90px)}
+.shead .lede{max-width:340px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;color:inherit}
+.card .ph{position:relative;aspect-ratio:1/1;background:#ccc;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.card:hover .ph img{transform:scale(1.04)}
+.card.soon .ph img{filter:blur(14px) grayscale(.3);transform:scale(1.15)}.card.soon:hover .ph img{transform:scale(1.15)}
+.cs{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font:900 clamp(20px,2.2vw,34px) "Inter Tight",sans-serif;letter-spacing:.02em;background:rgba(0,0,0,.25)}
+.lg.blur{filter:blur(7px);user-select:none}
+.mbmock{width:78%;display:flex;flex-direction:column;gap:10px}.mbmock div{background:#fff;border-radius:14px;padding:14px;display:flex;align-items:flex-end;gap:6px;height:120px;padding-top:34px;position:relative}
+.mbmock span{position:absolute;left:14px;top:10px;font:900 13px "Inter Tight";letter-spacing:-.02em}.mbmock i{flex:1;background:#111}.mbmock i:nth-child(odd){background:#bbb}
+.mbmock em{color:#bbb;font:400 12px "Noto Sans KR";font-style:normal;text-align:center}@media(max-width:600px){.mbmock em{display:none}.mbmock div{height:96px}}
+.ph.mb{background:#111;display:grid;place-items:center}.ph.mb strong{color:#fff;font:900 clamp(22px,2.2vw,34px)/1 "Noto Sans KR";letter-spacing:-.04em}.ph.mb em{display:block;color:#999;font:400 12px "Noto Sans KR";letter-spacing:.1em;text-align:center;margin-top:10px;font-style:normal}
+.card .bar{background:#000;color:#fff;padding:14px 12px 12px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:92px;position:relative}
+.card .lg{height:52px;display:flex;align-items:center;min-width:0;flex:1;padding-right:74px}
+.card .lg img{height:100%;width:auto;max-width:min(100%,130px);object-fit:contain;object-position:left center;display:block}.card .lg img[src*='logo-sweet']{height:38px}.card .lg img[src*='logo-pins']{height:58px}
+.card .lg b{font-size:clamp(18px,1.6vw,24px);line-height:1;white-space:nowrap}
+.mbl{display:inline-flex;align-items:center;gap:10px}.card .lg .mbl img{height:30px;width:auto;border-radius:7px}.bdlg .mbl img{height:40px;width:auto;border-radius:9px}
+.mbcover{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;height:100%;color:#fff;text-align:center}
+.mbcover .ic{width:clamp(56px,6vw,84px);height:auto;border-radius:18%}.mbcover strong{font:900 clamp(20px,2vw,30px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em}
+.mbcover .chs{display:flex;gap:8px}.mbcover .chs img{width:clamp(22px,2vw,30px);height:auto;border-radius:7px}
+.mbcover em{font:500 12px "Noto Sans KR";font-style:normal;color:#bbb;letter-spacing:.04em}
+.card .ph .mbcover img{position:static;inset:auto;height:auto;object-fit:contain;transform:none}.card .ph .mbcover .ic{width:clamp(96px,11vw,150px)}.card .ph .mbcover .chs img{width:clamp(22px,2vw,30px)}
+@media(max-width:600px){.card .ph .mbcover .chs img{width:20px}.card .lg .mbl img{height:28px}.mbl{gap:6px}.mbcover .chs img{width:20px}.mbcover em{display:none}}
+.card .go{position:absolute;right:10px;bottom:10px;display:inline-flex;align-items:center;gap:4px;border:1px solid rgba(255,255,255,.6);border-radius:30px;padding:3px 10px;font-size:12px;line-height:1.4;color:#fff;white-space:nowrap}
+.card:hover .go{background:#fff;color:#000}
+.card .meta{margin-top:16px}
+.card .meta h3{font-size:clamp(17px,1.6vw,24px);font-weight:500;margin:0}
+.card p{margin:4px 0 0;color:var(--sub);font-weight:500}
+.w-pa{font-family:"Inter Tight",sans-serif;font-weight:900;letter-spacing:-.03em}.w-fk{font-family:"Inter Tight",sans-serif;font-weight:900;letter-spacing:.06em}
+@media(max-width:1100px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 16px}}
+@media(max-width:600px){.cards{gap:28px 10px}.card .bar{padding:10px 10px;min-height:64px;gap:6px}.card .lg{height:36px;padding-right:0;padding-bottom:22px}.card .lg img{max-width:min(100%,80px)}.card .lg img[src*='logo-sweet']{height:28px}.card .lg img[src*='logo-pins']{height:36px}.card .lg b{font-size:14px}.card .lg .mbl img{height:22px}.card .go{font-size:11px;padding:2px 8px;right:8px;bottom:8px}.card p{font-size:13px}}
+</style>
+<section id="brand" class="gray"><div class="wrap" style="padding-block:clamp(60px,6vw,90px)">
+  <p class="eyebrow">Our Portfolio</p>
+  <div class="shead"><h2 class="disp">Our Brands.</h2><p class="lede">각자의 개성, 하나의 새로운 시선.<br>INNO&amp;C가 한국에 소개하는 네 가지 브랜드입니다.</p></div>
+  <div class="cards" id="brandCards"></div>
+</div></section>
+
+<section class="blk" id="service"><div class="wrap" style="padding-block:clamp(60px,6vw,90px)">
+<style>
+.svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:10px}
+.svcs div{border-top:1px solid #444;padding-top:30px}
+.svcs h3{font:400 clamp(30px,2.8vw,42px)/1.1 Arial,Helvetica,sans-serif;letter-spacing:-.02em;margin:0 0 30px}
+.svcs p{color:#e6e6e6;font-weight:500;line-height:2.1;margin:0;max-width:340px}
+.blk .lede{color:#d5d5d5}
+@media(max-width:820px){.svcs{grid-template-columns:1fr}}
+</style>
+  <p class="eyebrow">What We Do</p>
+  <div class="shead"><h2 class="disp">From Brand<br>To Everyday.</h2><p class="lede" style="max-width:400px">브랜드의 시작부터 고객과의 만남까지.<br>일관된 시선으로 브랜드의 여정을 함께합니다.</p></div>
+  <div class="svcs">
+    <div><h3>LICENSING</h3><p>해외 브랜드와의 라이선스 계약을 바탕으로 한국 시장에서 브랜드의 새로운 가능성을 함께 설계합니다.</p></div>
+    <div><h3>BRANDING</h3><p>브랜드 고유의 정체성을 지키며 국내 고객에게 맞는 콘텐츠와 브랜드 경험으로 연결합니다.</p></div>
+    <div><h3>DISTRIBUTION</h3><p>국내 독점 유통을 통해 브랜드와 고객 사이의 접점을 만들고, 일상 속 만남을 넓혀갑니다.</p></div>
+  </div>
+</div></section>
+
+<style>
+.stores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.st{display:block;color:inherit}
+.st .tile{position:relative;aspect-ratio:16/10;background:#111;color:#fff;padding:22px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:background .3s}
+.st:nth-child(even) .tile{background:#000}
+.st .tile b{font:900 clamp(26px,2.6vw,42px)/.95 "Inter Tight",sans-serif;letter-spacing:-.035em;text-transform:uppercase}
+.st .tile small{font-size:13px;letter-spacing:.12em;color:#bdbdbd;position:relative;z-index:1}.st .tile b{position:relative;z-index:1}
+.st .tile .n{position:absolute;right:18px;top:10px;font:900 clamp(64px,7vw,120px)/1 "Inter Tight",sans-serif;letter-spacing:-.05em;color:#2a2a2a}
+.st:hover .tile{background:#2a2a2a}.st:hover .tile .n{color:#444}
+.st h3{font-size:21px;font-weight:500;margin:18px 0 2px}.st p{margin:0;color:var(--sub);font-weight:500;font-size:15px}
+.note{border-top:1px solid var(--line);margin-top:30px;padding-top:20px;color:var(--sub);font-size:15px;font-weight:500}
+@media(max-width:900px){.stores{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.st .tile{padding:14px}.st h3{font-size:17px}.st p{font-size:13px}}
+</style>
+<section id="store"><div class="wrap" style="padding-block:clamp(60px,6vw,90px)">
+  <p class="eyebrow">Brand Touchpoints</p>
+  <div class="shead"><h2 class="disp">Meet In Store.</h2><p class="lede">브랜드를 더 가까이 만나는 공간.<br>매장 유형을 클릭하면 지점과 위치를 확인할 수 있습니다.</p></div>
+  <div class="stores" id="stores"></div>
+</div></section>
+
+<style>
+.join{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.join .wrap{display:flex;align-items:center;gap:40px;padding-block:50px;flex-wrap:wrap}
+.join h2{font-size:clamp(30px,3vw,46px);font-weight:900;letter-spacing:-.05em;margin:0;line-height:1.2}
+.join p{margin:6px 0 0;color:var(--sub);font-weight:500;font-size:18px}
+</style>
+<section class="join"><div class="wrap">
+  <p class="eyebrow" style="margin:0">Career / Join Us</p>
+  <div style="flex:1"><h2>다음 가능성을, 함께.</h2><p>브랜드와 사람을 연결하는 일. 새로운 시각을 가진 당신을 기다립니다.</p></div>
+  <a class="pill" href="#career">채용 안내 <span>↗</span></a>
+</div></section>
+
+<style>
+.qa{display:grid;grid-template-columns:1fr 1.15fr;gap:5vw;padding-block:clamp(60px,6vw,90px)}
+.qa h2{font-size:clamp(56px,5.6vw,90px);margin-bottom:30px}
+.acc{border-top:1.5px solid var(--ink)}
+.acc details{border-bottom:1px solid var(--line)}
+.acc summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:baseline;padding:28px 0;font-size:clamp(18px,1.6vw,23px)}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary small{color:var(--mute);font-size:15px}.acc summary::after{content:"+";margin-left:auto;font-weight:300;font-size:24px}
+.acc details[open] summary::after{content:"−"}
+.acc .ans{padding:0 0 28px 36px;color:var(--sub);font-weight:500;line-height:1.9}.acc .ans p{margin:0 0 6px}
+@media(max-width:820px){.qa{grid-template-columns:1fr}}
+</style>
+<section id="qa" class="wrap qa">
+  <div><p class="eyebrow">Let’s Connect</p><h2 class="disp">Q&amp;A.</h2>
+    <p class="lede" style="margin-bottom:40px">브랜드, 유통, 새로운 협업에 관한 질문.<br>INNO&amp;C와의 다음 연결을 준비해 보세요.</p>
+    <button class="pill" data-contact>CONTACT US <span>↗</span></button></div>
+  <div class="acc" id="faq"></div>
+</section>
+</main>
+
+<main id="v-brandpage" hidden>
+<style>
+.bdhero{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:start;padding-bottom:60px}
+.bdimg{aspect-ratio:1/1;overflow:hidden;background:#ddd}.bdimg img{width:100%;height:100%;object-fit:cover;display:block}
+.bdimg.mb{background:#111;display:grid;place-items:center}.bdimg.mb strong{color:#fff;font:900 44px "Noto Sans KR";letter-spacing:-.04em}
+.bdlg{background:#000;display:inline-flex;align-items:center;padding:18px 24px;height:110px;color:#fff}.bdlg img{height:100%;width:auto;max-width:220px}.bdlg b{font-size:34px}
+.bdtx h2{font-size:clamp(34px,3.4vw,52px);font-weight:900;letter-spacing:-.05em;margin:0;line-height:1.2}
+.bdsub{font-size:20px;margin:8px 0 30px;color:var(--ink)}.bdtx .lede+.lede{margin-top:18px}
+.pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1.5px solid var(--ink);margin:40px 0 34px}
+.pts div{padding:18px 14px 18px 0;border-bottom:1px solid var(--line)}.pts dt{font-size:13px;letter-spacing:.12em;color:var(--mute)}.pts dd{margin:6px 0 0;font-size:16px}
+.bdbtn{display:flex;gap:12px;flex-wrap:wrap}
+.pf{padding:clamp(50px,6vw,90px) 0 clamp(40px,5vw,70px);border-top:1.5px solid var(--ink)}
+.pfh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:34px}.pfh h3{font-size:clamp(34px,4vw,64px);margin:0;text-align:right}
+.pfg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.pfi{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--gray);border:0;padding:0;cursor:zoom-in;display:block;width:100%}
+.pfi img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.pfi span{position:absolute;left:0;right:0;bottom:0;padding:24px 12px 10px;color:#fff;font-size:13px;text-align:left;background:linear-gradient(transparent,rgba(0,0,0,.6));opacity:0;transition:opacity .3s}
+.pfi:hover img,.pfi:focus-visible img{transform:scale(1.05)}.pfi:hover span,.pfi:focus-visible span{opacity:1}
+.pfi.ph0{cursor:default;display:grid;place-items:center;background:repeating-linear-gradient(135deg,#f2f3f5 0 12px,#eceef1 12px 24px)}.pfi.ph0 em{font:900 15px "Inter Tight",sans-serif;color:#b8bbc0;font-style:normal}
+.pfn{margin:14px 0 0;color:var(--mute);font-size:13px}
+@media(max-width:900px){.pfg{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:560px){.pfg{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.pfh h3{text-align:left}.pfi span{opacity:1;font-size:12px}}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.92);display:grid;grid-template-columns:64px 1fr 64px;align-items:center;padding:20px}
+.lb figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;max-height:100%}.lb img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain}
+.lb figcaption{color:#ddd;font-size:15px}.lb button{background:none;border:1px solid #666;color:#fff;width:48px;height:48px;border-radius:50%;font-size:20px;cursor:pointer}
+.lb .lbx{position:absolute;top:18px;right:18px}
+.bdnav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding:26px 0 80px;font-size:17px}.bdnav a:hover{text-decoration:underline}
+@media(max-width:860px){.bdhero{grid-template-columns:1fr}.pts{grid-template-columns:1fr}}
+</style>
+<div class="wrap" id="bd"></div>
+</main>
+
+<main id="v-storepage" hidden>
+<style>
+.sthead{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:end;padding-bottom:40px;border-bottom:1.5px solid var(--ink)}
+.sthead h2{font-size:clamp(44px,5vw,80px);margin:0}
+.brs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.br{display:grid;grid-template-columns:44px 1fr;gap:6px 14px;padding:26px 0;border-bottom:1px solid var(--line)}
+.br small{color:var(--mute);font-size:14px;padding-top:4px}.br h3{margin:0;font-size:21px;font-weight:500;line-height:1.3}.br .ad{margin:0}
+.br .ad{grid-column:2;color:var(--sub);font-weight:500;font-size:16px;line-height:1.7}
+.br .mp{grid-column:2;display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.mp a{font-size:13px;border:1px solid var(--ink);border-radius:30px;padding:5px 12px;min-height:32px;display:inline-flex;align-items:center}.mp a:hover{background:var(--ink);color:#fff}
+.map{position:relative;aspect-ratio:16/7;background:#eef0f2;overflow:hidden;margin:34px 0 0;border:1px solid var(--line)}
+.map::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#dfe2e6 1px,transparent 1px),linear-gradient(90deg,#dfe2e6 1px,transparent 1px);background-size:48px 48px}
+.map .rd{position:absolute;background:#fff}.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map .pin{position:absolute;left:50%;top:46%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center}
+.map .pin span{background:#111;color:#fff;font:700 14px "Noto Sans KR";padding:8px 14px;white-space:nowrap}.map .pin i{width:2px;height:22px;background:#111}.map .pin em{width:12px;height:12px;border-radius:50%;background:#111;border:3px solid #fff;box-shadow:0 0 0 1px #111}
+.st .tile .lg{position:relative;z-index:1;display:block;max-width:72%;max-height:42%;width:auto;height:auto;object-fit:contain;object-position:left bottom}
+.sdlogo{display:inline-block;background:#111;padding:14px 18px;margin:4px 0 14px}.sdlogo img{display:block;height:34px;width:auto}
+.map .mapoff{display:none;position:absolute;inset:0}.map.off .mapoff{display:block}
+.map .mapoff p{position:absolute;left:0;right:0;bottom:14px;margin:0;text-align:center;font:400 13px "Noto Sans KR";color:#767676}
+.npin{position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;cursor:pointer}
+.npin span{display:grid;place-items:center;min-width:26px;height:26px;padding:0 8px;background:#111;color:#fff;font:700 12px "Inter Tight","Noto Sans KR",sans-serif;border-radius:13px;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.npin i{width:2px;height:9px;background:#111}.npin.on span{background:#03c75a;font-size:14px;height:32px;border-radius:16px;padding:0 14px}.npin.on i{background:#03c75a;height:12px}
+.br .mp button{font:500 13px "Noto Sans KR";background:#111;color:#fff;border:1px solid #111;border-radius:30px;padding:5px 12px;min-height:32px;cursor:pointer}
+.br.on{background:#f6f6f6}.br .tg{font-style:normal;font-size:12px;font-weight:500;color:#767676;border:1px solid var(--line);padding:2px 7px;margin-left:6px;vertical-align:middle}
+.mapinfo{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid var(--line)}
+.mapinfo b{font-size:20px;font-weight:500}.mapinfo p{margin:4px 0 0;color:var(--sub);font-weight:500}
+@media(max-width:820px){.sthead,.brs{grid-template-columns:1fr}.map{aspect-ratio:4/3}}
+</style>
+<div class="wrap" id="sd" style="padding-bottom:80px"></div>
+</main>
+
+<main id="v-mb" hidden>
+<style>
+.mbintro{background:#000;color:#fff}
+.mbintro .wrap{padding-block:clamp(56px,7vw,110px);display:grid;grid-template-columns:1.1fr 1fr;gap:5vw;align-items:end}
+.mbintro .mbtop{display:block;padding-block:clamp(28px,3vw,44px) clamp(48px,5vw,80px)}.mbintro .mbtop .crumb{margin:0 0 clamp(20px,2.4vw,34px)}
+.mbintro .mbhero{padding:0}.mbintro .mbhero h3{color:#fff}.mbintro .mbhero .q{color:#fff}.mbintro .mbhero .lede{color:#d8d8d8}.mbintro .mbhero .lede b{color:#fff}
+.mbintro .mbbadge b{color:#fff}.mbintro .mbbadge span{color:#aaa}
+.mbsol{display:grid;grid-template-columns:1fr 1.2fr;gap:5vw;align-items:end;padding-block:clamp(56px,6vw,90px);border-bottom:1px solid var(--line);margin-bottom:clamp(56px,6vw,90px)}
+.mbsol h2{font-size:clamp(36px,4vw,64px);line-height:1;margin:0}.mbsol strong{font-weight:700}
+.mbintro h2{font-size:clamp(40px,5vw,84px);margin:0}
+.mbintro .lede{color:#d5d5d5}.mbintro .crumb,.mbintro .crumb a{color:#bbb}
+.mbintro strong{color:#fff;font-weight:700}
+.mbhero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:4vw;align-items:stretch;padding-block:clamp(56px,6vw,90px)}
+.mbhero h3{font:900 clamp(44px,5vw,76px)/.95 "Inter Tight",sans-serif;letter-spacing:-.04em;margin:0 0 20px}
+.mbhero .q{font-size:clamp(22px,2vw,30px);font-weight:900;letter-spacing:-.04em;line-height:1.45;margin:0 0 22px}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px}
+.why div{background:var(--gray);padding:22px}.why b{display:block;font-size:17px;margin-bottom:4px}.why p{margin:0;color:var(--sub);font-weight:500;font-size:15px;line-height:1.7}
+.mbbadge{display:flex;align-items:center;gap:14px;margin-bottom:22px}.mbbadge img{width:64px;height:auto;border-radius:14px}.mbbadge b{display:block;font:900 22px/1 "Inter Tight",sans-serif;letter-spacing:-.03em}.mbbadge span{font-size:14px;color:var(--mute)}
+.dot2{width:18px;height:18px;border-radius:5px;flex:none;display:inline-block;vertical-align:middle}
+.chrow{display:flex;align-items:center;gap:6px;margin:10px 0 2px}.chrow span{color:#767676;margin-left:4px}
+.why4{grid-template-columns:repeat(4,minmax(0,1fr))}.why .dot2{width:34px;height:34px;border-radius:9px;margin-bottom:14px;display:block}
+.svh{display:flex;align-items:center;gap:10px;margin-bottom:12px}.svh img{width:38px;height:38px;border-radius:10px;box-shadow:0 0 0 1px #e6e6e6}.svh .tag{margin:0}
+.svwhy{margin:10px 0 0;font-size:17px;line-height:1.75;font-weight:500;color:var(--ink)}.svwhy b{display:block;font-size:13px;letter-spacing:.06em;color:var(--mute);font-weight:700;margin-bottom:2px}
+.svlab{margin:18px 0 0;font-size:13px;letter-spacing:.06em;color:var(--mute);font-weight:700}.sv ul{margin-top:4px}
+.svask{margin:14px 0 0;background:var(--gray);padding:12px 16px;font-weight:600}.svask b{font-weight:900;margin-right:10px}
+.scr{position:relative}.chl{position:absolute;left:18px;top:18px;display:flex;align-items:center;gap:8px;font:700 14px "Noto Sans KR"}.chl img{width:32px;height:32px;border-radius:8px;box-shadow:0 0 0 1px #e1e1e1}
+@media(max-width:860px){.why4{grid-template-columns:repeat(2,minmax(0,1fr))}.scr{padding-top:64px}}
+#v-mb .mbhero h3{font-size:clamp(34px,3.4vw,54px);line-height:1}
+#v-mb .mbhero .q{font-size:clamp(18px,1.5vw,22px);line-height:1.6}
+#v-mb .shead .disp{font-size:clamp(28px,3vw,46px);line-height:1.2;letter-spacing:-.03em}
+#v-mb .mbintro h2{font-size:clamp(36px,4vw,64px);line-height:1}
+.qrimg{display:block;width:130px;height:130px;margin:6px auto 10px;image-rendering:pixelated}
+.svcl{border-top:1.5px solid var(--ink)}
+.sv{display:grid;grid-template-columns:70px 1fr 1fr;gap:30px;align-items:center;padding:44px 0;border-bottom:1px solid var(--line)}
+.sv>small{font:900 22px "Inter Tight";color:var(--mute);align-self:start;padding-top:6px}
+.sv h4{font-size:clamp(24px,2.2vw,32px);font-weight:900;letter-spacing:-.04em;margin:0 0 6px}
+.sv .tag{display:inline-block;font-size:13px;border:1px solid var(--ink);padding:3px 10px;border-radius:30px;margin-bottom:14px}
+.sv ul{margin:14px 0 0;padding:0;list-style:none}.sv li{padding:6px 0 6px 18px;position:relative;color:var(--sub);font-weight:500}.sv li::before{content:"";position:absolute;left:0;top:16px;width:8px;height:1.5px;background:var(--ink)}
+.scr{background:var(--gray);aspect-ratio:4/3;display:grid;place-items:center;padding:24px}
+.ph-ui{width:min(260px,82%);background:#fff;box-shadow:0 1px 0 #ddd,0 12px 30px rgba(0,0,0,.08);border-radius:18px;padding:14px;font-size:12px;line-height:1.5;color:#111}
+.ph-ui .top{display:flex;align-items:center;gap:6px;font-weight:700;margin-bottom:10px}.ph-ui .dot{width:10px;height:10px;border-radius:3px}
+.ph-ui .img{height:86px;border-radius:8px;background:repeating-linear-gradient(135deg,#111 0 10px,#fff 10px 20px,#e85d3a 20px 30px,#fff 30px 40px)}
+.ph-ui .ln{height:8px;background:#e6e6e6;border-radius:4px;margin:7px 0}.ph-ui .ln.s{width:60%}.ph-ui .ln.m{width:80%}
+.ph-ui .btn{background:#111;color:#fff;text-align:center;border-radius:8px;padding:7px;font-weight:700;margin-top:10px}
+.ph-ui .cp{border:1.5px dashed #e8762b;border-radius:10px;padding:10px;text-align:center;margin-top:8px}.ph-ui .cp b{color:#e8762b;font-size:18px;display:block}
+.ph-ui .bub{background:#fee500;border-radius:4px 14px 14px 14px;padding:10px 12px;margin-top:4px}
+.qr{display:grid;grid-template-columns:repeat(9,1fr);gap:2px;width:120px;margin:6px auto 10px}.qr i{aspect-ratio:1;background:#111}.qr i.o{background:#fff}
+.bars{display:flex;align-items:flex-end;gap:6px;height:70px;margin:8px 0}.bars i{flex:1;background:#111}.bars i:nth-child(odd){background:#bbb}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1.5px solid var(--ink);counter-reset:s}
+.steps div{padding:24px 20px 24px 0;border-bottom:1px solid var(--line)}.steps b{display:block;font:900 15px "Inter Tight";color:var(--mute);margin-bottom:8px}.steps h5{margin:0 0 6px;font-size:19px}.steps p{margin:0;color:var(--sub);font-weight:500;font-size:15px}
+.next{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.next div{border:1px solid var(--ink);padding:26px}.next b{font-size:20px}.next p{color:var(--sub);font-weight:500;margin:8px 0 0}
+.mbcta{background:#000;color:#fff;text-align:center;padding-block:clamp(56px,6vw,90px)}
+.mbcta h3{font-size:clamp(26px,2.8vw,42px);font-weight:900;letter-spacing:-.05em;margin:0 0 26px}
+.mbcta .pill{border-color:#fff;color:#fff}.mbcta .pill:hover{background:#fff;color:#000}
+.mbimg{position:relative;min-height:100%;border-radius:18px;overflow:hidden;background:#0b2a50}.mbimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+#v-mb .mbhero > div:first-child{display:flex;flex-direction:column;justify-content:space-between}#v-mb .mbhero .lede{margin-bottom:0}
+@media(max-width:860px){.mbsol{grid-template-columns:1fr;gap:20px}.mbimg{min-height:0;aspect-ratio:3/2}.mbintro .wrap,.mbhero{grid-template-columns:1fr}.why{grid-template-columns:1fr}.sv{grid-template-columns:1fr;gap:16px;padding:32px 0}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.next{grid-template-columns:1fr}}
+</style>
+<section class="mbintro"><div class="wrap mbtop">
+  <p class="crumb" style="padding-top:0"><a href="#home">HOME</a> &nbsp;/&nbsp; <a href="#brand">BRAND</a> &nbsp;/&nbsp; MATEBUDDY</p>
+  <div class="mbhero">
+  <div><div class="mbbadge"><img src="img/logo-matebuddy.svg" alt="메이트버디 로고"><div><b>MateBuddy</b><span>메이트버디</span></div></div><h3>Online Mate<br>For Golf Shops.</h3>
+  <p class="q">“온라인 고민은 메이트버디에게.<br>이제 오프라인 고객에게 집중하세요.”</p>
+  <p class="lede">메이트버디는 골프샵의 <b>온라인 채널 운영을 대신하는 서비스</b>입니다. 네이버 스마트스토어·블로그, 당근, 카카오톡 채널까지. 사장님은 사진과 소식만 보내주시면, 등록·작성·발송·고객 관리는 메이트버디가 맡습니다.</p></div>
+  <div class="mbimg"><img src="img/mb-brand.jpg" alt="메이트버디 브랜드 소개 이미지: 로고, 브랜드 콘셉트, 관리 화면과 모바일 화면"></div>
+</div>
+</div></section>
+<div class="wrap">
+<section class="mbsol"><div><p class="eyebrow">INNO&amp;C Solutions</p><h2 class="disp">Beyond<br>Distribution.</h2></div><div><p class="lede" style="font-size:19px">INNO&amp;C는 브랜드를 공급하는 것에서 멈추지 않습니다.<br><strong>파트너사의 업무 효율과 매출 증대</strong>를 위해 사업을 확장하고, 자체 <strong>프로그램 개발팀</strong>을 구성해 현장에 꼭 맞는 차별화된 서비스를 제공합니다.</p>
+  <p class="lede" style="margin-top:14px">그 첫 번째 서비스가 골프샵을 위한 온라인 운영 파트너, <strong>메이트버디</strong>입니다.</p></div></section>
+<p class="eyebrow">Why Now</p>
+<div class="shead" style="margin-bottom:26px"><h2 class="disp">지금, 골프샵에<br>온라인이 필요한 이유.</h2><p class="lede">좋은 제품과 기술이 있어도 손님이 찾지 못하면 매출로 이어지지 않습니다. 손님은 매장에 오기 전에 먼저 검색하고, 동네에서 찾고, 알림을 받고 다시 옵니다.</p></div>
+<div class="why why4" style="margin-bottom:clamp(56px,6vw,90px)">
+  <div><img class="dot2" src="img/ch-naver.svg" alt=""><b>먼저 검색합니다</b><p>방문 전 네이버에서 매장과 제품을 찾아봅니다. 검색에 보여야 선택받습니다.</p></div>
+  <div><img class="dot2" src="img/ch-daangn.svg" alt=""><b>동네에서 찾습니다</b><p>가까운 골프 손님은 당근에서 동네 가게를 발견합니다.</p></div>
+  <div><img class="dot2" src="img/ch-kakao.svg" alt=""><b>다시 와야 남습니다</b><p>매출을 지키는 건 단골입니다. 카카오 알림이 재방문을 만듭니다.</p></div>
+  <div><img class="dot2" src="img/logo-matebuddy.svg" alt=""><b>혼자선 어렵습니다</b><p>매장 운영과 온라인을 동시에 꾸준히 하기 어렵습니다. 그래서 메이트버디가 맡습니다.</p></div>
+</div>
+<p class="eyebrow">Services</p>
+<div class="shead" style="margin-bottom:30px"><h2 class="disp">What We Do<br>For Your Shop.</h2><p class="lede">손님이 매장을 찾는 채널, 메이트버디가 함께 운영합니다.</p></div>
+<div class="svcl">
+ <div class="sv"><small>01</small><div><div class="svh"><img src="img/ch-naver.svg" alt="네이버"></div><h4>스마트스토어 상품 등록</h4><p class="svwhy"><b>왜 필요한가요?</b>매장 문이 닫힌 시간에도 온라인에서 판매되고, 네이버 쇼핑 검색에 매장 상품이 노출됩니다.</p><p class="svlab">메이트버디가 하는 일</p><ul><li>상품 사진 정리 · 상세페이지 제작</li><li>검색에 맞춘 상품명 · 키워드 작성</li><li>스토어 신규 개설 또는 기존 스토어 연결</li></ul><p class="svask"><b>사장님은</b>제품 사진과 가격만 보내주세요.</p></div>
+  <div class="scr"><span class="chl"><img src="img/ch-naver.svg" alt="">네이버 스마트스토어</span><div class="ph-ui"><div class="top"><img class="dot2" src="img/ch-naver.svg" alt="">스마트스토어</div><div class="img"></div><div style="margin-top:8px;font-weight:700">패턴 퍼터 그립 · 미드사이즈</div><div style="font-weight:900;font-size:15px">39,000원</div><div class="btn">구매하기</div></div></div></div>
+ 
+ <div class="sv"><small>02</small><div><div class="svh"><img src="img/ch-naver.svg" alt="네이버"></div><h4>네이버 블로그 포스팅</h4><p class="svwhy"><b>왜 필요한가요?</b>‘지역명 + 골프샵’을 검색했을 때 먼저 보이는 매장이 손님에게 선택받습니다.</p><p class="svlab">메이트버디가 하는 일</p><ul><li>그립·샤프트 교체 후기, 신제품, 시즌 글 작성</li><li>지역 키워드를 넣어 동네 손님 유입</li><li>바로 올릴 수 있는 완성본으로 전달</li></ul><p class="svask"><b>사장님은</b>작업 사진 몇 장이면 충분합니다.</p></div>
+  <div class="scr"><span class="chl"><img src="img/ch-naver.svg" alt="">네이버 블로그</span><div class="ph-ui"><div class="top"><img class="dot2" src="img/ch-naver.svg" alt="">블로그 글 미리보기</div><div style="font-weight:700;font-size:13px">○○동 골프샵 | 퍼터 그립 교체 후기</div><div class="ln m"></div><div class="img" style="height:64px;background:#dcdcdc"></div><div class="ln"></div><div class="ln"></div><div class="ln s"></div><div class="btn">글 복사하기</div></div></div></div>
+ 
+ <div class="sv"><small>03</small><div><div class="svh"><img src="img/ch-daangn.svg" alt="당근"></div><h4>당근 동네 소식 · 쿠폰</h4><p class="svwhy"><b>왜 필요한가요?</b>우리 매장 반경의 이웃에게 직접 닿는, 가장 가까운 홍보 채널입니다.</p><p class="svlab">메이트버디가 하는 일</p><ul><li>비즈프로필 소식 글 작성</li><li>방문을 부르는 할인 쿠폰 문구</li><li>신상품 입고 · 이벤트 소식</li></ul><p class="svask"><b>사장님은</b>할인이나 이벤트 내용만 알려주세요.</p></div>
+  <div class="scr"><span class="chl"><img src="img/ch-daangn.svg" alt="">당근 비즈니스</span><div class="ph-ui"><div class="top"><img class="dot2" src="img/ch-daangn.svg" alt="">동네 소식</div><div style="font-weight:700">이번 주 그립 교체 이벤트</div><div class="ln m"></div><div class="cp">쿠폰<b>그립 교체 20% 할인</b>매장 방문 시 사용</div></div></div></div>
+ 
+ <div class="sv"><small>04</small><div><div class="svh"><img src="img/ch-kakao.svg" alt="카카오톡"></div><h4>카카오 알림톡 단골 관리</h4><p class="svwhy"><b>왜 필요한가요?</b>한 번 온 손님이 다시 오도록. 새 손님을 찾는 것보다 단골을 지키는 것이 매출에 오래 남습니다.</p><p class="svlab">메이트버디가 하는 일</p><ul><li>그립 교체 주기 알림</li><li>신상품 · 할인 안내 메시지</li><li>광고 수신에 동의한 고객에게만 발송</li></ul><p class="svask"><b>사장님은</b>안내할 소식만 정해주세요.</p></div>
+  <div class="scr"><span class="chl"><img src="img/ch-kakao.svg" alt="">카카오톡 채널</span><div class="ph-ui"><div class="top"><img class="dot2" src="img/ch-kakao.svg" alt="">알림톡</div><div class="bub"><b>○○골프 안내</b><br>회원님, 마지막 그립 교체 후 6개월이 지났어요. 이번 달 방문 시 교체 공임을 할인해 드려요.</div></div></div></div>
+ 
+ <div class="sv"><small>05</small><div><div class="svh"><img src="img/logo-matebuddy.svg" alt="메이트버디"></div><h4>QR 멤버십 · 통합 관리</h4><p class="svwhy"><b>왜 필요한가요?</b>고객 정보가 쌓이면 매장의 자산이 됩니다. 모든 채널의 진행 상황도 한곳에서 확인합니다.</p><p class="svlab">메이트버디가 하는 일</p><ul><li>매장 QR로 손님이 직접 회원 가입</li><li>매장별 고객 정보 · 수신 동의 이력 관리</li><li>PC · 모바일 관리 화면에서 진행 현황 확인</li></ul><p class="svask"><b>사장님은</b>매장에 QR만 두시면 됩니다.</p></div>
+  <div class="scr"><span class="chl"><img src="img/logo-matebuddy.svg" alt="">MateBuddy</span><div class="ph-ui" style="text-align:center"><div class="top" style="justify-content:center"><img class="dot2" src="img/logo-matebuddy.svg" alt="">멤버십 가입</div><img class="qrimg" src="img/qr-matebuddy.svg" alt="메이트버디 소개 페이지 QR 코드"><div style="font-weight:700">QR을 찍고 회원 가입</div><div style="color:#767676">교체 주기 알림 · 회원 할인</div></div></div></div>
+ 
+</div>
+<p class="eyebrow" style="margin-top:clamp(56px,6vw,90px)">How It Works</p>
+<div class="steps" style="margin-bottom:clamp(56px,6vw,90px)">
+  <div><b>STEP 01</b><h5>상담</h5><p>매장 상황과 필요한 서비스를 확인합니다.</p></div>
+  <div><b>STEP 02</b><h5>셋업</h5><p>스토어 연결·개설, QR 멤버십을 준비합니다.</p></div>
+  <div><b>STEP 03</b><h5>전달</h5><p>사장님은 사진과 할인 내용만 보내주세요.</p></div>
+  <div><b>STEP 04</b><h5>운영</h5><p>메이트버디가 매달 작성하고 관리합니다.</p></div>
+</div>
+<p class="eyebrow">Coming Next</p>
+<div class="next" style="margin-bottom:clamp(56px,6vw,90px)">
+  <div><b>점주 간 재고 거래</b><p>과재고는 다른 매장에 넘기고, 필요한 재고는 빠르게 구합니다. 판매자와 구매자 정보는 공개되지 않습니다.</p></div>
+  <div><b>브랜드 신상품 소식</b><p>여러 브랜드의 신상품을 관리 화면에서 한눈에 확인할 수 있도록 준비하고 있습니다.</p></div>
+</div>
+</div>
+<section class="mbcta"><div class="wrap"><p class="eyebrow">Start With MateBuddy</p><h3>우리 매장 온라인, 메이트버디와 시작하세요.</h3><button class="pill" type="button" id="mbask">도입 문의하기 <span>↗</span></button></div></section>
+<div class="wrap"><div class="bdnav"><a href="#brand">← 전체 브랜드</a><a href="#brand-pins">다음 브랜드 · 핀스앤에이스 →</a></div></div>
+</main>
+
+<main id="v-fk" hidden>
+<style>
+.fk{--or:#ff8e00;--bk:#0d0c0b;font-family:"Inter Tight","Noto Sans KR",sans-serif}
+.fk h1,.fk h2,.fk h3,.fk h4{font-family:"Inter Tight","Noto Sans KR",sans-serif;font-weight:800;letter-spacing:-.035em;color:var(--bk)}
+.fkh{position:relative;height:clamp(380px,46vw,640px);overflow:hidden;background:#222}
+.fkh img{width:100%;height:100%;object-fit:cover;display:block}
+.fkh::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.45))}
+.fkh .in{position:absolute;inset:auto 0 0 0;z-index:1;padding:0 max(3vw,18px) clamp(26px,4vw,56px);max-width:1640px;margin:0 auto}
+.fkh .crumb{color:#eee;padding:0 0 12px}.fkh .crumb a{color:#eee}
+.fkh h2{color:#f0f0f0!important;font-size:clamp(40px,6.4vw,104px);line-height:.98;margin:0;max-width:14ch}
+.fkh .bd{display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:var(--or);color:var(--bk);font:700 14px "Noto Sans KR";padding:8px 14px;border-radius:30px}
+.fkband{background:var(--or);text-align:center;padding:clamp(48px,6vw,90px) max(5vw,18px)}
+.fkband h1{font-size:clamp(40px,5.4vw,84px);margin:0 0 22px;line-height:1.05}
+.fkband p{max-width:760px;margin:0 auto;font:400 clamp(17px,1.5vw,21px)/1.75 "Noto Sans KR";color:var(--bk)}
+.fkcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,36px);padding:clamp(48px,6vw,90px) max(3vw,18px);max-width:1640px;margin:0 auto;text-align:center}
+.fkcards img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:22px;display:block}
+.fkcards h3{font-size:clamp(24px,2.3vw,34px);margin:22px 0 10px;line-height:1.15}
+.fkcards p{margin:0 auto;max-width:34ch;font:400 17px/1.7 "Noto Sans KR";color:#222}.fkcards b{display:block;font-weight:700}
+.fkvid{max-width:1640px;margin:0 auto;padding:0 max(3vw,18px) clamp(48px,6vw,90px)}
+.fkvid .box{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#111}
+.fkvid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.fkvid a{position:absolute;inset:0;display:grid;place-items:center;color:#fff;text-align:center;background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.55)),url(img/fk-hero.jpg) center/cover}
+.fkvid a span{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--or);color:var(--bk);font-size:30px;margin:0 auto 14px}
+.fkvid a em{font:700 17px "Noto Sans KR";font-style:normal}
+.fkor{background:var(--or);padding:clamp(40px,5vw,80px) max(3vw,18px)}
+.fkrow{max-width:1640px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,70px);align-items:center;padding:clamp(20px,3vw,40px) 0}
+.fkrow:nth-child(even) .im{order:2}
+.fkrow .im img{width:100%;aspect-ratio:10/7;object-fit:cover;border-radius:22px;display:block}
+.fkrow h3{font-size:clamp(34px,4vw,62px);margin:0 0 18px;line-height:1.05}
+.fkrow p{font:400 18px/1.75 "Noto Sans KR";color:var(--bk);margin:0 0 18px;max-width:54ch}
+.fkrow ul{margin:0;padding-left:1.2em;font:500 17px/1.8 "Noto Sans KR";color:var(--bk)}
+.fkdist{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding-block:clamp(50px,6vw,80px)}
+.fkdist h3{font-size:clamp(24px,2.4vw,34px);font-weight:900;letter-spacing:-.04em;margin:0 0 8px}.fkdist p{margin:0;color:var(--sub);font-weight:500}
+@media(max-width:860px){.fkcards{grid-template-columns:1fr}.fkrow{grid-template-columns:1fr}.fkrow:nth-child(even) .im{order:0}}
+</style>
+<div class="fk">
+<section class="fkh"><img src="img/fk-hero.jpg" alt="고양이를 쓰다듬는 보호자"><div class="in">
+  <p class="crumb"><a href="#home">HOME</a> &nbsp;/&nbsp; <a href="#brand">BRAND</a> &nbsp;/&nbsp; FISKARS PET CARE</p>
+  <h2>가장 좋은 친구에게, 가장 좋은 케어를</h2>
+  <span class="bd">INNO&amp;C 국내 단독 유통</span>
+</div></section>
+<section class="fkband"><h1>피스카스 펫 케어 툴</h1>
+  <p>그루밍은 반려동물을 건강하고 행복하게 지키는 중요한 일입니다. 피스카스 펫 케어 그루밍 도구가 우리 아이에게 꼭 맞는 그루밍을 완벽하게 도와드립니다.</p></section>
+<section class="fkcards">
+  <div><img src="img/fk-usp1.jpg" alt="가위로 포메라니안의 발 털을 다듬는 모습"><h3>깔끔하고<br>정확한 커팅</h3><p><b>커팅 분야 No.1.</b>정밀하게 연마한 날이 더 잘 자르고, 날카로움을 오래 유지합니다.</p></div>
+  <div><img src="img/fk-usp2.jpg" alt="가위로 푸들의 털을 다듬는 모습"><h3>프리미엄<br>소재</h3><p><b>오래 쓰도록 만들었습니다.</b>세척이 쉬운 스테인리스 스틸과 튼튼한 강화 나일론 손잡이.</p></div>
+  <div><img src="img/fk-usp3.jpg" alt="숱가위로 강아지 털을 다듬는 모습"><h3>전문가용<br>인체공학 설계</h3><p><b>정밀한 5포인트 그립.</b>커팅을 섬세하게 컨트롤하는 그립과, 모든 도구에 적용된 소프트그립 인서트.</p></div>
+</section>
+<section class="fkvid"><div class="box" id="fkvbox"><a href="https://www.youtube.com/watch?v=W2JdOIpE3N8" target="_blank" rel="noopener"><div><span>▶</span><em>피스카스 펫 케어 영상 보기</em></div></a></div></section>
+<section class="fkor">
+  <div class="fkrow"><div class="im"><img src="img/fk-row1.jpg" alt="원목 테이블 위의 피스카스 펫 그루밍 가위 3종"></div><div><h3>한 번의 커트에도<br>더 많은 배려를</h3><p>가장 중요한 커트는 커팅의 기준을 세운 브랜드에 맡기세요. 반려동물의 편안함을 위해 만들고, 보호자의 자신감을 위해 디자인했습니다.</p><ul><li>털이 걸리지 않는 정밀 연마 날</li><li>날카로움이 오래가는 내구성 높은 경사날 스테인리스 스틸</li><li>정밀한 컨트롤을 위한 5포인트 그립</li></ul></div></div>
+  <div class="fkrow"><div class="im"><img src="img/fk-row2.jpg" alt="네일 클리퍼로 고양이 발톱을 자르는 모습"></div><div><h3>자신 있게<br>자르세요</h3><p>그루밍 중 가장 어렵고 긴장되는 일, 발톱 손질. 피스카스의 디자인이 해결해 드립니다.</p><ul><li>자르는 부분이 더 잘 보이는 반원형 날</li><li>빠르고 쉽게 다듬는 곡선형 파일</li></ul></div></div>
+  <div class="fkrow"><div class="im"><img src="img/fk-row3.jpg" alt="보호자가 강아지를 쓰다듬는 모습"></div><div><h3>부드러움,<br>우리의 1순위 품질</h3><p>세심한 디자인과 검증된 품질로 두껍게 엉킨 털부터 날리는 털까지 빠르게 정리하고, 우리 아이가 가장 멋지고 편안한 모습이 되도록 도와줍니다.</p><ul><li>편안함을 위해 끝을 둥글게 처리한 프리미엄 스테인리스 빗살과 브러시</li><li>빠진 털을 정리하고 마음을 진정시키는 유연한 실리콘 브리슬</li></ul></div></div>
+</section>
+</div>
+<div class="wrap">
+  <div class="fkdist"><div><h3>피스카스 펫 케어, 국내 공식 유통은 INNO&amp;C</h3><p>입점 · 판매 문의와 제품 정보는 INNO&amp;C로 연락 주세요.</p></div><button class="pill" type="button" id="fkask">입점·판매 문의 <span>↗</span></button></div>
+  <div id="fkgal"></div>
+  <div class="bdnav"><a href="#brand">← 전체 브랜드</a><a href="#brand-matebuddy">다음 브랜드 · 메이트버디 →</a></div>
+</div>
+</main>
+
+<main id="v-partners" hidden>
+<style>
+.crumb{font-size:16px;color:var(--mute);padding:40px 0 30px}.crumb a{color:var(--ink)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 24px;margin-bottom:40px}
+.pg .box{aspect-ratio:512/220;background:var(--gray);border:1px solid #e6e7ea;display:grid;place-items:center;font-size:clamp(26px,2.6vw,40px)}
+.pg h3{font-size:24px;font-weight:500;margin:20px 0 6px}.pg p{margin:0;color:var(--sub);font-weight:500;line-height:2}
+.l-ss{font-family:Georgia,serif;letter-spacing:.06em;font-size:.82em}.l-gz{font-family:"Archivo Black";color:#1d4f91;letter-spacing:-.02em}
+.l-gdx{font-family:"Archivo Black";font-style:italic;letter-spacing:-.06em;font-size:1.5em;text-transform:lowercase}.l-kr{font-weight:900;letter-spacing:-.05em}.l-arm img{display:block;width:min(58%,200px);height:auto;margin:0 auto;filter:brightness(0)}.l-arm{display:block;width:100%}.st:hover .tile[style]{filter:brightness(.92)}.st .tile[style] .n{color:rgba(255,255,255,.22)}.st .tile[style] small{color:rgba(255,255,255,.85)}
+@media(max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.pgrid{grid-template-columns:1fr}}
+</style>
+<div class="wrap">
+  <p class="crumb"><a href="#home">HOME</a> &nbsp;/&nbsp; PARTNERS</p>
+  <p class="eyebrow">Our Connections</p>
+  <div class="shead"><h2 class="disp">Our Partners.</h2><p class="lede">새로운 가능성을 함께하는 파트너.<br>다양한 연결로 브랜드의 접점을 넓혀갑니다.</p></div>
+  <div class="pgrid" id="partners"></div>
+  <p class="note" style="margin-bottom:80px">현재 로고 영역은 텍스트 워드마크로 구성되어 있습니다. 공식 로고와 구체적인 파트너 소개는 자료 확정 후 업데이트됩니다.</p>
+</div>
+</main>
+
+<main id="v-career" hidden>
+<style>
+.ch{display:grid;grid-template-columns:1fr 1fr;gap:5vw;padding:70px 0 50px;border-bottom:1.5px solid var(--ink)}
+.ch h2{font-size:clamp(56px,6vw,96px);line-height:.9}
+.ch h3{font-size:clamp(30px,3vw,44px);font-weight:900;letter-spacing:-.05em;line-height:1.35;margin:0 0 20px}
+.role{display:grid;grid-template-columns:70px 1fr 1.3fr;gap:20px;align-items:baseline;padding:44px 0;border-bottom:1px solid var(--line)}
+.role small{color:var(--mute);letter-spacing:.1em}.role h4{margin:0;font-size:clamp(30px,3vw,42px)}
+.role p{margin:0;color:var(--sub);font-weight:500;font-size:18px;line-height:2}.role b{color:var(--ink);font-weight:900}
+.cfoot{display:flex;justify-content:space-between;align-items:center;padding:30px 0 80px;color:var(--mute);letter-spacing:.12em;font-size:14px;flex-wrap:wrap;gap:16px}
+@media(max-width:820px){.ch{grid-template-columns:1fr}.role{grid-template-columns:40px 1fr}.role p{grid-column:2}}
+</style>
+<div class="wrap" style="max-width:1320px">
+  <div class="ch">
+    <div><p class="eyebrow">Career / Join Us</p><h2 class="disp">Next,<br>Together.</h2></div>
+    <div><h3>다음 가능성을, 함께.<br>브랜드의 미래를 만드는 사람들.</h3><p class="lede">각자의 전문성, 하나의 브랜드 경험.<br>INNO&amp;C와 함께 새로운 가치를 만들어갈 다섯 가지 역할을 소개합니다.</p></div>
+  </div>
+  <div id="roles"></div>
+  <div class="cfoot"><span>INNO&amp;C · INNOVATION &amp; CREATIVE</span><button class="pill" data-contact data-type="채용" style="font-size:15px">채용 문의하기 <span>↗</span></button></div>
+</div>
+</main>
+
+<style>
+.ftr{background:var(--gray);padding:40px 0 30px}
+.ftr .big{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.ftr h2{font-size:clamp(48px,7.2vw,130px);line-height:.95}
+.ftr .side{text-align:right;color:var(--sub);font-size:18px;line-height:1.8;padding-bottom:16px}
+.ftr details{border-bottom:1px solid #d9dadd;margin-top:20px}
+.ftr summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;padding:8px 0 10px;font-size:17px;letter-spacing:.04em}
+.ftr summary::-webkit-details-marker{display:none}.ftr details[open] .chev{transform:rotate(180deg)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:10px 0 26px;color:var(--sub);font-size:15px;line-height:2}
+.info h4{margin:0 0 6px;color:var(--ink);font-size:15px;letter-spacing:.06em}
+.fb{display:flex;justify-content:space-between;align-items:center;padding-top:16px;flex-wrap:wrap;gap:12px}
+.fb .logo img{height:56px}.fb .r{color:var(--sub);font-size:15px;display:flex;gap:30px}
+@media(max-width:700px){.info{grid-template-columns:1fr}.ftr .side{text-align:left}}
+</style>
+<footer class="ftr"><div class="wrap">
+  <div class="big"><h2 class="disp">Next, Together.</h2><p class="side">좋은 브랜드와 새로운 일상을 연결합니다.<br>INNOVATION &amp; CREATIVE</p></div>
+  <details><summary>COMPANY INFORMATION &amp; CS CENTER <span class="chev">⌄</span></summary>
+    <div class="info">
+      <div><h4>COMPANY</h4>Company Name: INNO&amp;C Co., Ltd<br>CEO: Jeong ha Park<br>Business Registration No.: 712-81-03598<br>Office: 6F, Donggwang Biz Tower, Sunhwagung-ro, Namyangju-si, Gyeonggi-do, South Korea<br>Mail-order Business Registration No.: No. 2026-Byeollae-0258<br>Privacy Officer: Jeong ha Park</div>
+      <div><h4>CS CENTER</h4><a href="tel:05074550120" style="font-size:26px;color:var(--ink);font-weight:700">050-7455-0120</a><br>Business Hours: Weekdays, 10:00–18:00<br>Lunch Break: 12:00–13:00<br>Closed on weekends and public holidays.<br>Please leave your inquiries on the <a href="#qa" style="text-decoration:underline">Q&amp;A board</a>.</div>
+    </div>
+  </details>
+  <div class="fb"><a href="#home" class="logo" aria-label="INNO&C 홈"><img src="img/logo-primary-black.svg" alt="INNO&amp;C — Innovation &amp; Creative"></a><div class="r"><span>© 2026 INNO&amp;C. ALL RIGHTS RESERVED.</span><a href="#home">BACK TO TOP ↑</a></div></div>
+</div></footer>
+
+<style>
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:50;display:grid;place-items:center;padding:16px;overflow:auto}
+.dlg{background:#fff;width:min(560px,100%);padding:40px 38px 44px;position:relative;max-height:calc(100vh - 32px);overflow:auto}
+.dlg h2{font-size:42px;font-weight:900;letter-spacing:-.04em;margin:0 0 18px}
+.dlg .x{position:absolute;top:30px;right:30px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:16px}
+.dlg label{display:block;font-size:17px;margin:24px 0 8px}
+.dlg select,.dlg input[type=email],.dlg textarea{width:100%;font:16px "Noto Sans KR";padding:14px 16px;border:1px solid #ccc;background:#fff;border-radius:0}
+.dlg textarea{min-height:120px;resize:vertical}
+.dlg :focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.file{display:flex;align-items:center;gap:14px;border:1px solid #ccc;padding:12px}
+.file label{margin:0;background:#111;color:#fff;font-size:15px;padding:10px 14px;cursor:pointer}
+.file span{font-size:15px;color:var(--sub)}
+.hint{font-size:13px;color:var(--mute);margin:10px 0 20px;line-height:1.7}
+.send{width:100%;background:#111;color:#fff;border:0;border-radius:6px;font:500 18px "Noto Sans KR";padding:14px;cursor:pointer}
+.out{margin-top:14px;font-size:14px;color:var(--sub);white-space:pre-wrap;background:var(--gray);padding:12px}
+</style>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="제품 사진"><button type="button" id="lbp" aria-label="이전 사진">‹</button><figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure><button type="button" id="lbn" aria-label="다음 사진">›</button><button type="button" class="lbx" id="lbx" aria-label="닫기">✕</button></div>
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mt">
+  <form class="dlg" id="cform">
+    <button type="button" class="x" id="mx" aria-label="닫기">✕</button>
+    <h2 id="mt">CONTACT US</h2>
+    <p class="lede" style="font-size:16px;line-height:1.9">제안하실 내용을 작성하고 관련 파일을 선택해 주세요. 이 시안에서는 문의 내용과 파일명만 복사되며, 문의 및 파일은 전송되지 않습니다. 공식 문의 채널은 업데이트 예정입니다.</p>
+    <label for="ctype">문의 분야</label><select id="ctype"><option>브랜드 제휴</option><option>매장 입점 및 유통</option><option>제품 및 구매처</option><option>채용</option><option>기타</option></select>
+    <label for="cbrand">관심 브랜드</label><select id="cbrand"><option>전체 / 미정</option><option>Pins &amp; Aces</option><option>Sweet Rollz</option><option>Fiskars Pet Care</option><option>MateBuddy</option></select>
+    <label for="cmail">회신 이메일</label><input type="email" id="cmail" placeholder="name@company.com" required>
+    <label for="cmsg">문의 내용</label><textarea id="cmsg" placeholder="회사 소개, 제안 내용 또는 채용 관련 문의를 알려주세요." required></textarea>
+    <label>파일 첨부 (선택)</label>
+    <div class="file"><label for="cfile">파일 선택</label><input type="file" id="cfile" multiple hidden><span id="fname">선택된 파일 없음</span></div>
+    <p class="hint">제안서, 소개서, 이력서 등 여러 파일을 선택할 수 있습니다. 현재는 파일명만 문의 내용에 포함되며 파일 자체는 업로드되지 않습니다.</p>
+    <button class="send" type="submit">문의 내용 복사</button>
+    <div class="out" id="out" hidden></div>
+  </form>
+</div>
+
+<script>
+{
+const flagUS='<svg class="flag" viewBox="0 0 38 20"><rect width="38" height="20" fill="#fff"/>'+[0,2,4,6,8,10,12].map(i=>`<rect y="${i*20/13}" width="38" height="${20/13}" fill="#b22234"/>`).join('')+'<rect width="15.2" height="10.8" fill="#3c3b6e"/></svg>';
+const flagKR='<svg class="flag" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="5" fill="#cd2e3a"/><path d="M10 10a5 5 0 0 0 10 0a2.5 2.5 0 0 0-5 0a2.5 2.5 0 0 1-5 0z" fill="#0047a0"/></svg>';
+const flagFI='<svg class="flag" viewBox="0 0 18 11"><rect width="18" height="11" fill="#fff"/><rect x="5" width="3" height="11" fill="#003580"/><rect y="4" width="18" height="3" fill="#003580"/></svg>';
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const brands=[
+ {id:'pins',img:'img/pins.jpg',logo:'<img src="img/logo-pins.png" alt="Pins & Aces 로고">',name:'PINS & ACES',kick:'MAKE THE GAME YOUR OWN.',kr:'핀스앤에이스',d:'코스 위의 개성을 만드는 골프 브랜드',url:'https://www.pinsandaces.co.kr',gal:[['img/g-pins-1.jpg','헤드커버 컬렉션'],['img/g-pins-2.jpg','슈가 스컬 헤드커버'],['img/g-pins-3.jpg','폴로셔츠 · 캡'],['img/g-pins-4.jpg','스페이드 로고 캡']],
+  body:['핀스앤에이스(Pins & Aces)는 미국에서 시작된 골프 라이프스타일 브랜드입니다. 헤드커버, 폴로셔츠, 모자, 골프 액세서리까지 코스 위에서 자신만의 개성을 드러낼 수 있는 제품을 선보입니다.','대담한 그래픽과 다양한 IP 컬래버레이션으로 골프를 더 즐겁게 만드는 것이 핀스앤에이스의 방식입니다. INNO&C는 핀스앤에이스의 국내 독점 유통사로서 백화점과 골프장 프로샵을 중심으로 브랜드를 소개하고 있습니다.'],
+  pts:[['CATEGORY','헤드커버 · 어패럴 · 골프 액세서리'],['ROLE','국내 독점 유통'],['CHANNEL','백화점 · 골프장 프로샵 · 온라인']]},
+ {id:'sweetrollz',img:'img/sweet.jpg',logo:'<img src="img/logo-sweet.png" alt="Sweet Rollz 로고">',name:'SWEET ROLLZ',kick:'A DIFFERENT FEEL FOR THE GAME.',kr:'스윗롤즈',d:'손끝에서 시작되는 새로운 골프 스타일',url:'https://www.sweetrolz.co.kr',gal:[['img/g-sweet-1.jpg','퍼터 그립 디스플레이'],['img/g-sweet-2.jpg','패턴 퍼터 그립'],['img/g-sweet-3.jpg','패턴 퍼터 그립'],['img/g-sweet-4.jpg','스윗롤즈 디스플레이 스탠드']],
+  body:['스윗롤즈(Sweet Rollz)는 미국의 퍼터 그립 브랜드입니다. 꽃, 하와이안, 애니멀 프린트 등 개성 있는 패턴으로 가장 자주 손에 닿는 그립에서부터 나만의 스타일을 만듭니다.','퍼터 그립을 시작으로 아이언 그립과 액세서리로 라인업을 넓혀갈 예정입니다. INNO&C는 스윗롤즈의 아시아 라이선스 파트너로서 국내 소개와 제품 확장을 함께합니다.'],
+  pts:[['CATEGORY','퍼터 그립 · 아이언 그립 · 액세서리'],['ROLE','라이선싱 · 국내 유통'],['CHANNEL','골프 피팅샵 · 프로샵 · 온라인']]},
+ {id:'fiskars',img:'img/fiskars.jpg',gal:[['img/fk-row1.jpg','펫 그루밍 가위 3종']],logo:'<b class="w-fk">FISKARS</b>',name:'FISKARS PET CARE',kick:'PET CARE · EVERYDAY CONNECTION.',kr:'피스카스 펫 케어',d:'반려동물의 일상을 위한 핀란드의 디자인',
+  body:['피스카스(Fiskars)는 핀란드에서 시작된 디자인 브랜드입니다. 피스카스 펫 케어는 그 실용적인 디자인 철학을 반려동물의 일상으로 옮겨, 보호자와 반려동물 모두에게 편안한 케어 도구를 제안합니다.','INNO&C는 피스카스 펫 케어 제품을 국내에 단독으로 유통합니다. 판매처와 신제품 소식은 확정되는 대로 안내드리겠습니다.'],
+  pts:[['CATEGORY','반려동물 케어 · 그루밍'],['ROLE','국내 단독 유통'],['CHANNEL','추후 안내']]},
+ {id:'matebuddy',img:'',logo:'<span class="mbl"><img src="img/logo-matebuddy.svg" alt=""><b class="w-pa">MateBuddy</b></span>',name:'MATEBUDDY',kick:'ONLINE MATE FOR GOLF SHOPS.',kr:'메이트버디',d:'골프샵의 온라인 운영을 함께하는 파트너',
+  body:['메이트버디(MateBuddy)는 INNO&C가 만든 골프샵 온라인 운영 서비스입니다. 매장 운영으로 바쁜 사장님을 대신해 스마트스토어 상품 등록, 블로그 포스팅, 당근 소식, 고객 알림톡까지 온라인 업무를 함께합니다.','“이제 오프라인 고객에게 집중하세요.” 메이트버디는 골프샵이 매장 본연의 일에 집중할 수 있도록 온라인의 빈자리를 채웁니다.'],
+  pts:[['SERVICE','스마트스토어 · 블로그 · 당근 · 알림톡'],['FOR','골프용품샵 · 피팅샵'],['TYPE','온라인 운영 대행']]}];
+const mbMock='<img src="img/mb-cover.svg" alt="메이트버디">';
+document.getElementById('brandCards').innerHTML=brands.map(b=>b.soon
+ ?`<div class="card soon" aria-label="Coming soon"><div class="ph"><img src="${b.img}" alt=""><span class="cs">COMING SOON</span></div><div class="bar"><div class="lg blur" aria-hidden="true">${b.logo}</div><span class="go" style="opacity:.5">준비 중</span></div><div class="meta"><h3>COMING SOON</h3></div><p>새로운 브랜드를 준비하고 있습니다.</p></div>`
+ :`<a class="card" href="#brand-${b.id}"><div class="ph${b.img?'':' mb'}">${b.img?`<img src="${b.img}" alt="${b.kr}">`:mbMock}</div><div class="bar"><div class="lg">${b.logo}</div><span class="go">더보기 +</span></div><div class="meta"><h3>${b.kr}</h3></div><p>${b.d}</p></a>`).join('');
+function galHTML(b){return b.gal?`<section class="pf"><div class="pfh"><p class="eyebrow" style="margin:0">Product Portfolio</p><h3 class="disp">${b.name}<br>Collection.</h3></div>
+  <div class="pfg">${Array.from({length:Math.max(10,Math.ceil(b.gal.length/5)*5)},(_,k)=>b.gal[k]?`<button type="button" class="pfi" data-k="${k}" aria-label="${esc(b.gal[k][1])} 크게 보기"><img src="${b.gal[k][0]}" alt="${esc(b.gal[k][1])}" loading="lazy"><span>${esc(b.gal[k][1])}</span></button>`:`<div class="pfi ph0" aria-hidden="true"><em>${String(k+1).padStart(2,'0')}</em></div>`).join('')}</div>
+  <p class="pfn">빈 칸은 제품 사진이 준비되는 대로 채워집니다.</p></section>`:'';}
+function bindGal(root,b){root.querySelectorAll('.pfi[data-k]').forEach(el=>el.onclick=()=>openLb(b.gal,+el.dataset.k));}
+function renderBrand(b){
+  const open=brands.filter(x=>!x.soon),i=open.indexOf(b),nx=open[(i+1)%open.length];
+  document.getElementById('bd').innerHTML=`<p class="crumb"><a href="#home">HOME</a> &nbsp;/&nbsp; <a href="#brand">BRAND</a> &nbsp;/&nbsp; ${b.name}</p>
+  <div class="bdhero"><div class="bdimg${b.img?'':' mb'}">${b.img?`<img src="${b.img}" alt="${b.kr}">`:'<strong>MateBuddy</strong>'}</div>
+  <div class="bdtx"><div class="bdlg">${b.logo}</div><p class="eyebrow" style="margin:28px 0 10px">${b.kick}</p><h2>${b.kr}</h2><p class="bdsub">${b.d}</p>
+  ${b.body.map(t=>`<p class="lede">${esc(t)}</p>`).join('')}
+  <dl class="pts">${b.pts.map(p=>`<div><dt>${p[0]}</dt><dd>${p[1]}</dd></div>`).join('')}</dl>
+  <div class="bdbtn">${b.url?`<a class="pill" href="${b.url}" target="_blank" rel="noopener">공식 홈페이지 바로가기 <span>↗</span></a>`:''}<button class="pill" type="button" data-brand="${b.kr}">브랜드 문의 <span>↗</span></button></div></div></div>
+  ${galHTML(b)}
+  <div class="bdnav"><a href="#brand">← 전체 브랜드</a><a href="#brand-${nx.id}">다음 브랜드 · ${nx.kr} →</a></div>`;
+  bindGal(document.getElementById('bd'),b);
+  document.querySelector('#bd [data-brand]').onclick=()=>openContact('브랜드 제휴',{pins:'Pins & Aces',sweetrollz:'Sweet Rollz',fiskars:'Fiskars Pet Care',matebuddy:'MateBuddy'}[b.id]);
+}
+
+const stores=[
+ {id:'showroom',en:'Brand Showroom',kr:'INNO&C 브랜드 쇼룸',d:'이노앤씨 사무실 · 브랜드 쇼룸',map:true,
+  list:[['INNO&C 브랜드 쇼룸','경기도 남양주시 순화궁로 272 동광비즈타워 6층','050-7455-0120']],intro:'이노앤씨가 소개하는 브랜드를 한자리에서 만나는 공간입니다. 매장 사진은 준비 중이며, 방문 전 연락 주시면 안내해 드립니다.'},
+ {id:'shinsegae',en:'Shinsegae',kr:'신세계백화점',logo:'img/logo-shinsegae.svg',d:'골프 셀렉트숍 · 5개 지점',
+  list:[['신세계백화점 강남점','서울 서초구 신반포로 176 7층 골프용품','02-3479-1532'],['신세계백화점 본점','서울 중구 소공로 63 5층 골프용품샵','02-310-1537'],['신세계백화점 사우스시티','경기 용인시 수지구 포은대로 536 사우스시티 신세계백화점 7층','031-695-1845'],['신세계백화점 대구점','대구 동구 동부로 149',''],['신세계백화점 센텀시티점','부산 해운대구 센텀남대로 35 6층 골프용품','051-745-1817']],intro:'신세계백화점 골프 셀렉트숍에서 핀스앤에이스를 만나보세요.'},
+ {id:'proshop',en:'Pro Shop',kr:'골프장 프로샵',d:'명문 골프장 프로샵 · 19개점',
+  list:[['비전힐스 CC','경기 남양주시 화도읍 마치로 226-220','031-595-3355'],['웰링턴 CC','경기 이천시 모가면 사실로725번길 119-73','031-645-1800'],['아시아나 CC','경기 용인시 처인구 양지읍 양대로 290','031-334-8800'],['휘슬링락 CC','강원특별자치도 춘천시 남산면 동촌로 501','033-269-2101'],['이스트밸리 CC','경기 광주시 곤지암읍 건업길 195','031-760-3800'],['가평베네스트 CC','경기 가평군 상면 둔덕말길 232','1577-9727'],['렉스필드 CC','경기 여주시 산북면 광여로 1115','031-880-8700'],['뉴서울 CC','경기 광주시 삼지곡길 95','031-760-8000'],['지산 CC','경기 용인시 처인구 원삼면 죽양대로2000번길 60','031-330-1400'],['베어즈베스트청라 CC','인천 서해구 청라대로316번길 45','032-560-2000'],['베르힐 CC','인천 영종구 한상중앙로 66','032-257-8000'],['코리아 CC','경기 용인시 처인구 이동읍 기흥단지로 579','031-334-7111'],['스카이밸리 CC','경기 여주시 북내면 운촌길 254','031-880-8800'],['솔모로 CC','경기 여주시 가남읍 솔모로그린길 171','031-884-7000'],['소노팰리체 CC','강원특별자치도 홍천군 서면 한치골길 541-123','1644-0063'],['블루원용인 CC','경기 용인시 처인구 원삼면 보개원삼로1534번길 40','1899-1888'],['아크로 CC','전남광주통합특별시 영암군 금정면 안적동길 403','061-470-7000'],['블랙스톤제주 CC','제주특별자치도 제주시 한림읍 한창로 925-122','064-795-2121'],['볼카노 CC','제주특별자치도 서귀포시 산록남로 1391','1533-3888']],intro:'전국 명문 골프장 프로샵에서 핀스앤에이스를 만나보세요.'},
+ {id:'golfzon',en:'Golfzon Market',kr:'골프존마켓',logo:'img/logo-golfzonmarket.png',d:'골프존마켓 · 20개 지점',
+  list:[['골프존마켓 부천점','경기 부천시 원미구 길주로 235 하나빌딩 2층','','로드샵'],['골프존마켓 압구정점','서울 강남구 도산대로 172 3층','','로드샵'],['골프존마켓 반포점','서울 서초구 사평대로 98 ROTC회관(진영빌딩) 1층','','로드샵'],['골프존마켓 잠실점','서울 송파구 잠실동 251-3','','로드샵'],['골프존마켓 방이점','서울 송파구 백제고분로 478 순창빌딩 1층','','로드샵'],['골프존마켓 분당센터','경기 성남시 분당구 대왕판교로 279, 1~4층','','로드샵'],['골프존마켓 오산세교점','경기 오산시 세교동 173-21 2층','','로드샵'],['골프존마켓 기흥롯데아울렛점','경기 용인시 기흥구 고매동 336-4 롯데프리미엄아울렛 기흥점 8동 1층','','입점몰'],['골프존마켓 남양주현대아울렛점','경기 남양주시 다산순환로 50 현대프리미엄아울렛 남양주점 3층','','입점몰'],['골프존마켓 송도현대아울렛점','인천 연수구 송도국제대로 123 현대프리미엄아울렛 송도점 2층 230호','','입점몰'],['골프존마켓 조이마루점','대전 유성구 엑스포로97번길 40 골프존 조이마루 1층','','로드샵'],['골프존마켓 광주상무점','광주 서구 마륵동 167-8','','로드샵'],['골프존마켓 대구센터','대구 수성구 동대구로 30','','로드샵'],['골프존마켓 성서점','대구 달서구 달구벌대로 1391','','로드샵'],['골프존마켓 구미점','경북 구미시 구미대로 292','','로드샵'],['골프존마켓 포항오광장점','경북 포항시 남구 포스코대로 373','','로드샵'],['골프존마켓 부산센터','부산 해운대구 중동 152, 1·2층','','로드샵'],['골프존마켓 센텀롯데점','부산 해운대구 센텀남대로 59 롯데백화점 센텀시티점 5층','','입점몰'],['골프존마켓 김해점','경남 김해시 부원동 292, 1층','','로드샵'],['골프존마켓 창원도계점','경남 창원시 의창구 도계동 465-7, 1층','','로드샵']],intro:'전국 골프존마켓 매장에서 핀스앤에이스를 만나보세요.'},
+ {id:'armadio',en:'Luxury Select',kr:'아르마디오 명품 편집샵',logo:'img/logo-armadio.png',d:'프리미엄아울렛 내 · 3개점',
+  list:[['아르마디오 파주','경기 파주시 문발로 284','031-960-2402'],['아르마디오 기흥','경기 용인시 기흥구 신고매로 124','031-8036-3006'],['아르마디오 김해','경남 김해시 신문동 1414','055-900-2317']],intro:'프리미엄아울렛 내 명품 편집샵 아르마디오에서 만나보세요.'},
+ {id:'road',en:'Road Shop',kr:'로드샵',d:'한스클럽하우스 2개점 · 빅스골프',
+  list:[['한스클럽하우스 강남점','서울 강남구 언주로 626 논현로얄팰리스 B102호',''],['한스클럽하우스 분당점','경기 성남시 분당구 새마을로 255 그린피아 골프연습장 2층',''],['빅스골프 도곡','서울 강남구 도곡로 146','0507-1400-1297']],intro:'가까운 골프 로드샵에서 만나보세요.'}];
+document.getElementById('stores').innerHTML=stores.map(c=>`<a class="st" href="#store-${c.id}"><div class="tile"${c.bg?` style="background:${c.bg}"`:''}><small>${c.list.length?String(c.list.length).padStart(2,'0')+(c.list.length>1?' LOCATIONS':' LOCATION'):'COMING SOON'}</small>${c.logo?`<img class="lg" src="${c.logo}" alt="${esc(c.kr)}">`:`<b>${c.en}</b>`}<span class="n">${c.list.length?String(c.list.length).padStart(2,'0'):'··'}</span></div><h3>${esc(c.kr)}</h3><p>${c.d}</p></a>`).join('');
+const enc=encodeURIComponent;
+const mapLinks=(name,addr,i)=>addr&&!addr.includes('예정')?`<div class="mp">${i!=null?`<button type="button" data-pin="${i}">지도에서 위치 보기</button>`:''}<a href="https://map.naver.com/p/search/${enc(name.replace(/^골프존마켓 /,'골프존마켓 ')+' '+gq(addr))}" target="_blank" rel="noopener">네이버 지도 열기 ↗</a></div>`:'';
+const canEmbed=/^https?:$/.test(location.protocol)&&!/claude|anthropic|usercontent/.test(location.hostname);
+/* 네이버 지도: NCP(네이버 클라우드 플랫폼) Maps Client ID를 넣고, 서비스 URL에 innonc.com / www.innonc.com 을 등록하세요 */
+const NAVER_MAP_KEY='';
+const gq=a=>{a=a.replace(/\(.*?\)/g,' ').replace(/\s+/g,' ');const m=a.match(/^(.*?\d+번길\s?\d+(?:-\d+)?)/)||a.match(/^(.*?(?:로|길|동|리|가)\s?\d+(?:-\d+)?)(?=\s|,|$|번)/);return (m?m[1]:a).trim();};
+let nP=null;
+function loadNaver(){if(nP)return nP;nP=new Promise((res,rej)=>{if(!NAVER_MAP_KEY||!canEmbed)return rej('off');
+  window.navermap_authFailure=()=>{rej('auth');document.querySelectorAll('.map').forEach(m=>m.classList.add('off'));};
+  const sc=document.createElement('script');sc.src='https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId='+NAVER_MAP_KEY+'&submodules=geocoder';
+  sc.onload=()=>{if(window.naver&&naver.maps&&naver.maps.Service)res();else naver.maps.onJSContentLoaded=()=>res();};sc.onerror=()=>rej('load');document.head.appendChild(sc);});return nP;}
+function geo(q){return new Promise(r=>{const k='ngeo:'+q;try{const c=localStorage.getItem(k);if(c)return r(JSON.parse(c));}catch(e){}
+  naver.maps.Service.geocode({query:q},(st,resp)=>{const x=st===naver.maps.Service.Status.OK&&resp.v2&&resp.v2.addresses&&resp.v2.addresses[0];if(!x)return r(null);const v=[+x.y,+x.x];try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}r(v);});});}
+const pinHTML=(n,label,on)=>`<div class="npin${on?' on':''}"><span>${label?esc(label):n}</span><i></i></div>`;
+async function drawMap(c){const el=document.getElementById('nmap');if(!el)return;
+  try{await loadNaver();}catch(e){el.classList.add('off');return;}
+  if(location.hash!=='#store-'+c.id)return;el.innerHTML='';el.classList.remove('off');
+  const map=new naver.maps.Map(el,{center:new naver.maps.LatLng(36.4,127.8),zoom:7,scrollWheel:false,zoomControl:true,zoomControlOptions:{position:naver.maps.Position.TOP_RIGHT,style:naver.maps.ZoomControlStyle.SMALL}});
+  const pts=await Promise.all(c.list.map(x=>geo(gq(x[1]))));const bd=new naver.maps.LatLngBounds();const mk=[];const one=c.list.length===1;
+  const short=n=>n.replace(/^(골프존마켓|신세계백화점|아르마디오|한스클럽하우스|빅스골프)\s*/,'').trim()||n;
+  pts.forEach((p,i)=>{if(!p)return;const ll=new naver.maps.LatLng(p[0],p[1]);bd.extend(ll);
+    const m=new naver.maps.Marker({position:ll,map,title:c.list[i][0],icon:{content:pinHTML(i+1,one?c.list[i][0]:'',one),anchor:new naver.maps.Point(0,0)}});
+    naver.maps.Event.addListener(m,'click',()=>focus(i));mk[i]={m,ll,lab:short(c.list[i][0])};});
+  const got=mk.filter(Boolean);if(!got.length){el.classList.add('off');return;}
+  if(got.length===1){map.setCenter(got[0].ll);map.setZoom(16);}else map.fitBounds(bd,{top:70,right:50,bottom:40,left:50});
+  function focus(i){const t=mk[i];if(!t)return;mk.forEach((x,j)=>x&&x.m.setIcon({content:pinHTML(j+1,j===i?x.lab:'',j===i),anchor:new naver.maps.Point(0,0)}));
+    t.m.setZIndex(1000);map.morph(t.ll,16);document.querySelectorAll('#sd .br').forEach((b,j)=>b.classList.toggle('on',j===i));}
+  document.querySelectorAll('#sd [data-pin]').forEach(b=>b.onclick=()=>{focus(+b.dataset.pin);el.scrollIntoView({behavior:'smooth',block:'center'});});
+}
+function renderStore(c){
+  let body='';
+  if(!c.list.length){body=`<p class="note" style="border:0;margin-top:30px">${esc(c.intro)}</p>`;}
+  else{const one=c.list.length===1;
+    body=`<div class="map off" id="nmap"><div class="mapoff"><div class="rd" style="left:0;right:0;top:58%;height:14px"></div><div class="rd" style="top:0;bottom:0;left:34%;width:12px"></div><div class="rd" style="top:0;bottom:0;left:72%;width:8px"></div><div class="pin"><span>${one?esc(c.list[0][0]):'NAVER MAP · '+c.list.length+'개 지점'}</span><i></i><em></em></div><p>네이버 지도는 홈페이지(innonc.com)에서 표시됩니다</p></div></div>`+
+    (one?(()=>{const [n,a,t]=c.list[0];return `<div class="mapinfo"><div><b>${esc(n)}</b><p>${esc(a)}${t?` · ${t}`:''}</p></div>${mapLinks(n,a)}</div>`})()
+    :`<div class="brs">${c.list.map((b,i)=>`<div class="br"><small>${String(i+1).padStart(2,'0')}</small><h3>${esc(b[0])}${b[3]?` <em class="tg">${b[3]}</em>`:''}</h3><p class="ad">${esc(b[1])}${b[2]?`<br>${b[2]}`:''}</p>${mapLinks(b[0],b[1],i)}</div>`).join('')}</div>`);}
+  document.getElementById('sd').innerHTML=`<p class="crumb"><a href="#home">HOME</a> &nbsp;/&nbsp; <a href="#store">STORE</a> &nbsp;/&nbsp; ${esc(c.kr)}</p>
+  <div class="sthead"><div><p class="eyebrow">${c.en}</p>${c.logo?`<div class="sdlogo"${c.bg?` style="background:${c.bg}"`:''}><img src="${c.logo}" alt="${esc(c.kr)}"></div>`:''}<h2 class="disp">${esc(c.kr)}</h2></div><p class="lede">${esc(c.intro)}</p></div>${body}
+  <div class="bdnav" style="margin-top:40px;padding-bottom:0"><a href="#store">← 전체 매장</a><a href="#store-${stores[(stores.indexOf(c)+1)%stores.length].id}">다음 · ${esc(stores[(stores.indexOf(c)+1)%stores.length].kr)} →</a></div>`;
+  if(c.list.length)drawMap(c);
+}
+
+const faq=[
+ ['INNO&C는 어떤 일을 하나요?',['해외 브랜드의 라이선싱, 브랜딩, 국내 유통을 진행합니다. 브랜드가 가진 정체성과 가치를 한국 시장에 소개하고, 고객이 브랜드를 경험할 수 있는 접점을 만들어갑니다.']],
+ ['어떤 브랜드를 만나볼 수 있나요?',['미국 골프 브랜드 Pins & Aces와 Sweet Rollz, 핀란드 브랜드 Fiskars의 Pet Care 제품을 국내에 소개하고, 골프샵을 위한 온라인 운영 서비스 MateBuddy를 제공합니다.','BRAND 메뉴에서 각 브랜드를 자세히 확인할 수 있습니다.']],
+ ['매장과 구매처는 어디에서 확인하나요?',['STORE 메뉴에서 스토어 리스트를 확인할 수 있습니다.','신세계백화점, 골프장 프로샵, 명품 편집샵, 로드샵 등 매장 유형을 클릭하면 지점별 주소와 네이버 지도 위치를 확인할 수 있습니다.']],
+ ['브랜드 제휴나 입점 제안이 가능한가요?',['브랜드 제휴, 입점 및 유통 관련 제안 내용을 준비해 주세요.','‘CONTACT US’에서 관심 브랜드와 제안 내용을 작성하고 관련 파일을 선택할 수 있습니다.','공식 문의 채널은 추후 안내됩니다.']]];
+document.getElementById('faq').innerHTML=faq.map((f,i)=>`<details><summary><small>0${i+1}</small>${esc(f[0])}</summary><div class="ans">${f[1].map(p=>`<p>${esc(p)}</p>`).join('')}</div></details>`).join('');
+
+const partners=[['SHINSEGAE','신세계','l-ss','협업 분야와 브랜드 관련 상세 정보는 순차적으로 안내할 예정입니다.'],['GOLFZON','골프존','l-gz','골프 분야의 협업 및 브랜드 관련 상세 정보는 순차적으로 안내할 예정입니다.'],['gdx','gdx','l-gdx','협업 분야와 브랜드 관련 상세 정보는 순차적으로 안내할 예정입니다.'],['제렉스스포츠','제렉스스포츠','l-kr','스포츠 분야의 협업 및 브랜드 관련 상세 정보는 순차적으로 안내할 예정입니다.'],['한스클럽하우스','한스클럽하우스','l-kr','협업 분야와 브랜드 관련 상세 정보는 순차적으로 안내할 예정입니다.'],['<img src="img/logo-armadio.png" alt="ARMADIO">','아르마디오','l-arm','명품 편집샵 분야의 협업 및 브랜드 관련 상세 정보는 순차적으로 안내할 예정입니다.']];
+document.getElementById('partners').innerHTML=partners.map(p=>`<div class="pg"><div class="box"${p[4]?` style="background:${p[4]}"`:''}><span class="${p[2]}">${p[0]}</span></div><h3>${p[1]}</h3><p>${p[1]}${(c=>c>=0xAC00&&c<=0xD7A3&&(c-0xAC00)%28?'과':'와')(p[1].charCodeAt(p[1].length-1))}의 파트너십을 소개합니다. ${p[3]}</p></div>`).join('');
+
+const roles=[['MD','제품을 넘어 경험을 설계하고,','소비자의 감성과 브랜드의 방향을 잇는','브랜드 큐레이터'],['SALES','시장을 이해하고,','브랜드의 가치를 설득력 있게 전달하는','신뢰 기반의 세일즈 리더'],['DESIGN','브랜드 철학을 디자인으로 구현하고,','세련된 미학으로 브랜드의 정체성을 완성하는','감각적 크리에이터'],['MARKETING','인사이트를 감각으로 해석하며,','브랜드의 철학을 시장의 언어로 표현하는','전략적 스토리텔러'],['E-COMMERCE','데이터와 감각을 기반으로,','브랜드의 존재감을 온라인에서 확장하는','디지털 브랜드 메이커']];
+document.getElementById('roles').innerHTML=roles.map((r,i)=>`<div class="role"><small>0${i+1}</small><h4 class="disp">${r[0]}</h4><p>${r[1]}<br>${r[2]} <b>${r[3]}</b></p></div>`).join('');
+
+const views={home:document.getElementById('v-home'),partners:document.getElementById('v-partners'),career:document.getElementById('v-career'),brandpage:document.getElementById('v-brandpage'),storepage:document.getElementById('v-storepage'),mb:document.getElementById('v-mb'),fk:document.getElementById('v-fk')};
+const nav=document.getElementById('nav');
+function route(){
+  const h=location.hash.slice(1)||'home';
+  let bb=h.startsWith('brand-')&&brands.find(x=>'brand-'+x.id===h&&!x.soon);
+  const sc=h.startsWith('store-')&&stores.find(x=>'store-'+x.id===h);
+  if(bb&&bb.id!=='matebuddy'&&bb.id!=='fiskars')renderBrand(bb);
+  if(bb&&bb.id==='fiskars'){if(canEmbed&&!document.querySelector('#fkvbox iframe'))document.getElementById('fkvbox').innerHTML='<iframe title="피스카스 펫 케어 영상" src="https://www.youtube.com/embed/W2JdOIpE3N8?rel=0" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>';const fb=brands.find(x=>x.id==='fiskars');const g=document.getElementById('fkgal');g.innerHTML=galHTML(fb);bindGal(g,fb);}
+  if(sc){renderStore(sc);bb=true;}
+  const v=sc?'storepage':bb?(location.hash==='#brand-matebuddy'?'mb':location.hash==='#brand-fiskars'?'fk':'brandpage'):views[h]?h:'home';
+  for(const k in views)views[k].hidden=k!==v;
+  nav.classList.remove('open');
+  if(v!=='home'||h==='home'||bb)window.scrollTo(0,0);
+  else{const el=document.getElementById(h);if(el)el.scrollIntoView();}
+}
+
+let lbSet=[],lbK=0;const lb=document.getElementById('lb');
+function lbShow(){const g=lbSet[lbK];document.getElementById('lbi').src=g[0];document.getElementById('lbi').alt=g[1];document.getElementById('lbc').textContent=g[1]+'  ·  '+(lbK+1)+' / '+lbSet.length;}
+function openLb(set,k){lbSet=set;lbK=k;lbShow();lb.hidden=false;document.getElementById('lbx').focus();}
+document.getElementById('lbx').onclick=()=>{lb.hidden=true};
+document.getElementById('lbp').onclick=()=>{lbK=(lbK-1+lbSet.length)%lbSet.length;lbShow()};
+document.getElementById('lbn').onclick=()=>{lbK=(lbK+1)%lbSet.length;lbShow()};
+lb.addEventListener('click',e=>{if(e.target===lb)lb.hidden=true});
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')lb.hidden=true;if(e.key==='ArrowLeft')document.getElementById('lbp').click();if(e.key==='ArrowRight')document.getElementById('lbn').click();});
+addEventListener('hashchange',route);route();
+document.getElementById('burger').onclick=()=>nav.classList.toggle('open');
+
+const modal=document.getElementById('modal'),out=document.getElementById('out');
+document.getElementById('fkask').onclick=()=>openContact('매장 입점 및 유통','Fiskars Pet Care');
+document.getElementById('mbask').onclick=()=>openContact('브랜드 제휴','MateBuddy');
+function openContact(type,brand){if(type)document.getElementById('ctype').value=type;if(brand)document.getElementById('cbrand').value=brand;out.hidden=true;modal.hidden=false;document.getElementById('ctype').focus();}
+document.querySelectorAll('[data-contact]').forEach(b=>b.addEventListener('click',()=>openContact(b.dataset.type)));
+const close=()=>{modal.hidden=true};
+document.getElementById('mx').onclick=close;
+modal.addEventListener('click',e=>{if(e.target===modal)close()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)close()});
+const fi=document.getElementById('cfile');
+fi.onchange=()=>{document.getElementById('fname').textContent=fi.files.length?[...fi.files].map(f=>f.name).join(', '):'선택된 파일 없음'};
+document.getElementById('cform').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const g=id=>document.getElementById(id).value;
+  const files=[...fi.files].map(f=>f.name).join(', ')||'없음';
+  const txt=`[INNO&C 문의]\n문의 분야: ${g('ctype')}\n관심 브랜드: ${g('cbrand')}\n회신 이메일: ${g('cmail')}\n첨부 파일명: ${files}\n\n${g('cmsg')}`;
+  out.hidden=false;
+  try{await navigator.clipboard.writeText(txt);out.textContent='문의 내용이 복사되었습니다. (전송되지 않음)\n\n'+txt;}
+  catch(err){out.textContent='자동 복사가 막혀 있어요. 아래 내용을 직접 복사해 주세요.\n\n'+txt;}
+});
+}
+</script>
+</body>
+</html>
