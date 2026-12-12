@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>INNO&amp;C — Brands Beyond Borders</title>
+<meta name="description" content="이노앤씨(INNO&amp;C)는 해외 브랜드와 한국 시장을 연결하는 브랜드 파트너입니다. 핀스앤에이스·스윗롤즈·피스카스 펫케어 국내 유통과 골프샵 온라인 운영 서비스 메이트버디.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://innonc.com/"><meta property="og:title" content="INNO&amp;C — Brands Beyond Borders">
+<meta property="og:description" content="해외 브랜드와 한국 시장을 연결하는 브랜드 파트너, 이노앤씨"><meta property="og:image" content="https://innonc.com/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://innonc.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 fill=%27%23111%27/%3E%3Ctext x=%2732%27 y=%2747%27 text-anchor=%27middle%27 font-family=%27Inter Tight,Arial Black,sans-serif%27 font-weight=%27900%27 font-size=%2744%27 fill=%27%23fff%27%3E%26amp;%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter+Tight:wght@800;900&family=Noto+Sans+KR:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
@@ -167,6 +171,8 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 .join .wrap{display:flex;align-items:center;gap:40px;padding-block:50px;flex-wrap:wrap}
 .join h2{font-size:clamp(30px,3vw,46px);font-weight:900;letter-spacing:-.05em;margin:0;line-height:1.2}
 .join p{margin:6px 0 0;color:var(--sub);font-weight:500;font-size:18px}
+@media(max-width:700px){.join .wrap{flex-direction:column;align-items:flex-start;gap:14px;padding-block:40px}.join .wrap>div{flex:none!important}.join h2{font-size:28px}}
+@media(max-width:600px){.st .tile b{font-size:19px;line-height:1}}
 </style>
 <section class="join"><div class="wrap">
   <p class="eyebrow" style="margin:0">Career / Join Us</p>
@@ -181,7 +187,7 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 .acc details{border-bottom:1px solid var(--line)}
 .acc summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:baseline;padding:28px 0;font-size:clamp(18px,1.6vw,23px)}
 .acc summary::-webkit-details-marker{display:none}
-.acc summary small{color:var(--mute);font-size:15px}.acc summary::after{content:"+";margin-left:auto;font-weight:300;font-size:24px}
+.acc summary small{color:var(--mute);font-size:15px;flex:none;min-width:22px}.acc summary::after{content:"+";margin-left:auto;font-weight:300;font-size:24px}
 .acc details[open] summary::after{content:"−"}
 .acc .ans{padding:0 0 28px 36px;color:var(--sub);font-weight:500;line-height:1.9}.acc .ans p{margin:0 0 6px}
 @media(max-width:820px){.qa{grid-template-columns:1fr}}
@@ -363,7 +369,7 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 </div>
 <p class="eyebrow">Coming Next</p>
 <div class="next" style="margin-bottom:clamp(56px,6vw,90px)">
-  <div><b>점주 간 재고 거래</b><p>과재고는 다른 매장에 넘기고, 필요한 재고는 빠르게 구합니다. 판매자와 구매자 정보는 공개되지 않습니다.</p></div>
+  <div><b>골프 피팅 기록</b><p>고객별 피팅 결과를 기록하고, 보고서로 깔끔하게 공유할 수 있도록 준비하고 있습니다.</p></div>
   <div><b>브랜드 신상품 소식</b><p>여러 브랜드의 신상품을 관리 화면에서 한눈에 확인할 수 있도록 준비하고 있습니다.</p></div>
 </div>
 </div>
@@ -448,7 +454,7 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
   <p class="eyebrow">Our Connections</p>
   <div class="shead"><h2 class="disp">Our Partners.</h2><p class="lede">새로운 가능성을 함께하는 파트너.<br>다양한 연결로 브랜드의 접점을 넓혀갑니다.</p></div>
   <div class="pgrid" id="partners"></div>
-  <p class="note" style="margin-bottom:80px">현재 로고 영역은 텍스트 워드마크로 구성되어 있습니다. 공식 로고와 구체적인 파트너 소개는 자료 확정 후 업데이트됩니다.</p>
+  <div style="height:80px"></div>
 </div>
 </main>
 
