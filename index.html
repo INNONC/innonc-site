@@ -213,6 +213,16 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 .bdbtn{display:flex;gap:12px;flex-wrap:wrap}
 .pf{padding:clamp(50px,6vw,90px) 0 clamp(40px,5vw,70px);border-top:1.5px solid var(--ink)}
 .pfh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:34px}.pfh h3{font-size:clamp(34px,4vw,64px);margin:0;text-align:right}
+.bfeat,.bcols{padding-top:clamp(56px,6vw,90px)}.bfl{max-width:640px;margin:14px 0 28px}
+.bfg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1.5px solid var(--ink)}
+.bfg>div{padding:26px 22px 28px 0;border-right:1px solid var(--line)}.bfg>div+div{padding-left:22px}.bfg>div:last-child{border-right:0}
+.bfg small{font:800 13px "Inter Tight",sans-serif;color:var(--mute)}.bfg em{display:block;font:900 20px/1.15 "Inter Tight",sans-serif;font-style:normal;letter-spacing:-.03em;margin:14px 0 6px}
+.bfg b{display:block;font-size:17px;font-weight:700;margin-bottom:8px}.bfg p{margin:0;color:var(--sub);font-weight:500;line-height:1.7}
+.bfs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#111;color:#fff;margin-top:26px}
+.bfs>div{padding:26px 24px;border-right:1px solid #2a2a2a}.bfs>div:last-child{border-right:0}.bfs strong{display:block;font:900 clamp(34px,3.6vw,52px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em}.bfs span{display:block;margin-top:8px;color:#cfcfcf;font-size:14px;font-weight:500}
+.bcl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1.5px solid var(--ink)}
+.bcl li{padding:16px 14px 16px 0;border-bottom:1px solid var(--line)}.bcl b{display:block;font:800 18px/1.2 "Inter Tight",sans-serif;letter-spacing:-.02em}.bcl span{display:block;margin-top:4px;color:var(--sub);font-size:14px;font-weight:500}
+@media(max-width:860px){.bfg{grid-template-columns:repeat(2,minmax(0,1fr))}.bfg>div{padding:22px 14px 22px 0;border-right:0;border-bottom:1px solid var(--line)}.bfg>div+div{padding-left:0}.bcl{grid-template-columns:repeat(2,minmax(0,1fr))}.bfs{grid-template-columns:1fr}.bfs>div{border-right:0;border-bottom:1px solid #2a2a2a;padding:20px}}
 .pfm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,16vw,250px);grid-auto-flow:dense;gap:8px}
 .pfm .pfi{aspect-ratio:auto;height:100%}.pfm .w2{grid-column:span 2}.pfm .h2{grid-row:span 2}.pfm .w2h2{grid-column:span 2;grid-row:span 2}
 @media(max-width:560px){.pfm{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:44vw;gap:4px}}
@@ -551,9 +561,13 @@ const brands=[
  {id:'pins',img:'img/pins.jpg',logo:'<img src="img/logo-pins.png" alt="Pins & Aces 로고">',name:'PINS & ACES',kick:'MAKE THE GAME YOUR OWN.',kr:'핀스앤에이스',d:'코스 위의 개성을 만드는 골프 브랜드',url:'https://www.pinsandaces.co.kr',gal:[['img/g-pins-1.jpg','헤드커버 컬렉션'],['img/g-pins-2.jpg','슈가 스컬 헤드커버'],['img/g-pins-3.jpg','폴로셔츠 · 캡'],['img/g-pins-4.jpg','스페이드 로고 캡']],
   body:['핀스앤에이스(Pins & Aces)는 미국에서 시작된 골프 라이프스타일 브랜드입니다. 헤드커버, 폴로셔츠, 모자, 골프 액세서리까지 코스 위에서 자신만의 개성을 드러낼 수 있는 제품을 선보입니다.','대담한 그래픽과 다양한 IP 컬래버레이션으로 골프를 더 즐겁게 만드는 것이 핀스앤에이스의 방식입니다. INNO&C는 핀스앤에이스의 국내 독점 유통사로서 백화점과 골프장 프로샵을 중심으로 브랜드를 소개하고 있습니다.'],
   pts:[['CATEGORY','헤드커버 · 어패럴 · 골프 액세서리'],['ROLE','국내 독점 유통'],['CHANNEL','백화점 · 골프장 프로샵 · 온라인']]},
- {id:'sweetrollz',img:'img/sweet.jpg',logo:'<img src="img/logo-sweet.png" alt="Sweet Rollz 로고">',name:'SWEET ROLLZ',kick:'A DIFFERENT FEEL FOR THE GAME.',kr:'스윗롤즈',d:'손끝에서 시작되는 새로운 골프 스타일',url:'https://www.sweetrolz.co.kr',mosaic:true,gal:[['img/sr-01.jpg','퍼팅 성공의 순간','w2h2'],['img/sr-02.jpg','칠리 그립','h2'],['img/sr-03.jpg','레오파드 그립','h2'],['img/sr-04.jpg','플래드 그립','w2'],['img/sr-05.jpg','하와이안 히비스커스 컬렉션',''],['img/sr-06.jpg','블루 히비스커스 그립',''],['img/sr-07.jpg','스윗롤즈 퍼터 그립 컬렉션','w2h2'],['img/sr-08.jpg','샴록 그립','h2'],['img/sr-09.jpg','레드 히비스커스 그립',''],['img/sr-10.jpg','플라밍고 그립','w2'],['img/sr-12.jpg','레오파드 · 트로피컬 그립',''],['img/sr-11.jpg','칠리 그립','h2'],['img/sr-13.jpg','그린 위의 스윗롤즈','w2'],['img/sr-14.jpg','도그우드 그립','h2'],['img/sr-15.jpg','플로럴 그립','w2h2'],['img/sr-16.jpg','아즈텍 그립','h2'],['img/sr-17.jpg','트로피컬 플로럴 그립','h2']],
-  body:['스윗롤즈(Sweet Rollz)는 미국의 퍼터 그립 브랜드입니다. 꽃, 하와이안, 애니멀 프린트 등 개성 있는 패턴으로 가장 자주 손에 닿는 그립에서부터 나만의 스타일을 만듭니다.','퍼터 그립을 시작으로 아이언 그립과 액세서리로 라인업을 넓혀갈 예정입니다. INNO&C는 스윗롤즈의 아시아 라이선스 파트너로서 국내 소개와 제품 확장을 함께합니다.'],
-  pts:[['CATEGORY','퍼터 그립 · 아이언 그립 · 액세서리'],['ROLE','라이선싱 · 국내 유통'],['CHANNEL','골프 피팅샵 · 프로샵 · 온라인']]},
+ {id:'sweetrollz',img:'img/sweet.jpg',logo:'<img src="img/logo-sweet.png" alt="Sweet Rollz 로고">',name:'SWEET ROLLZ',kick:'PUTT IN COLOR.',kr:'스윗롤즈',d:'컬러로 퍼팅하다. 손끝에서 느껴지는 차이.',url:'https://www.sweetrolz.co.kr',mosaic:true,gal:[['img/sr-01.jpg','퍼팅 성공의 순간','w2h2'],['img/sr-02.jpg','칠리 그립','h2'],['img/sr-03.jpg','레오파드 그립','h2'],['img/sr-04.jpg','스코티 · 레드 타탄 그립','w2'],['img/sr-05.jpg','하와이안 히비스커스 컬렉션',''],['img/sr-06.jpg','마할로 · 블루 플로럴 그립',''],['img/sr-07.jpg','스윗롤즈 퍼터 그립 컬렉션','w2h2'],['img/sr-08.jpg','오말리 · 샴록 그립','h2'],['img/sr-09.jpg','레드 히비스커스 그립',''],['img/sr-10.jpg','사우스 비치 · 플라밍고 그립','w2'],['img/sr-12.jpg','레오파드 · 트로피컬 그립',''],['img/sr-11.jpg','칠리 그립','h2'],['img/sr-13.jpg','그린 위의 스윗롤즈','w2'],['img/sr-14.jpg','도그우드 그립','h2'],['img/sr-15.jpg','플로럴 그립','w2h2'],['img/sr-16.jpg','아즈텍 그립','h2'],['img/sr-17.jpg','트로피컬 플로럴 그립','h2']],
+  body:['스윗롤즈(Sweet Rollz)는 미국의 퍼터 그립 브랜드입니다. “Feel the Difference” — 경기의 감각을 바꾸는 고성능 그립에, 파인애플·타탄·플라밍고·샴록 같은 대담한 패턴을 입혀 가장 자주 손에 닿는 곳에서 나만의 스타일을 완성합니다.','스윗롤즈는 핀스앤에이스(Pins & Aces)의 패밀리 브랜드입니다. INNO&C는 두 브랜드를 함께 소개하며, 스윗롤즈의 아시아 라이선스 파트너로서 국내 유통과 아이언 그립·액세서리로의 제품 확장을 이어갑니다.'],
+  pts:[['CATEGORY','퍼터 그립 · 볼마커 · 헤드웨어 · 액세서리'],['SIZE','미드사이즈 · 스키니'],['ROLE','아시아 라이선스 · 국내 유통'],['CHANNEL','골프 피팅샵 · 프로샵 · 온라인']],
+  feat:{h:'The Sweet Rollz<br>Difference.',l:'스윗롤즈가 다른 이유. 보기 좋은 그립이 잘 맞는 그립이기도 합니다.',items:[['01','Stylish Design','눈에 띄는 디자인','평범한 검정 그립 대신, 백에서 꺼내는 순간 시선을 끄는 컬러와 패턴.'],['02','High Performance','검증된 퍼포먼스','손에 착 감기는 질감과 안정적인 그립감으로 스트로크에만 집중하게 합니다.'],['03','Personalized Options','나에게 맞는 선택','미드사이즈와 스키니, 두 가지 두께와 다양한 패턴 중 내 스타일대로 고릅니다.'],['04','Long-Lasting Quality','오래가는 품질','쉽게 닳지 않는 내구성으로 라운드가 거듭되어도 처음의 느낌을 지킵니다.']],
+   stat:[['4.8','미국 공식몰 평균 평점 (5점 만점)'],['1,200+','미국 골퍼 리뷰'],['2','그립 사이즈 · 미드사이즈 / 스키니']]},
+  cols:{h:'Signature<br>Collection.',l:'스윗롤즈의 대표 그립 패턴. 국내 출시 모델은 순차적으로 안내드립니다.',items:[['La Piña','라 피냐','파인애플'],['Scottie','스코티','레드 타탄'],['South Beach','사우스 비치','플라밍고'],["O'Malley",'오말리','샴록'],['Mahalo','마할로','블루 플로럴'],['Ohana','오하나','핑크 플로럴'],['Electric Avenue','일렉트릭 애비뉴','플로럴'],['Muertos','무에르토스','스컬 & 플라워'],['Safari','사파리','엘리펀트 프린트'],['Hula Girl','훌라 걸','훌라 댄서'],['Swashbuckler','스워시버클러','해적 스컬'],['C-Note','C-노트','달러 지폐'],['Bethpage Black','베스페이지 블랙','텍스처 블랙'],['Back Pin Blue','백 핀 블루','텍스처 블루'],['WTF?','WTF?','코믹 스타일'],['Cacti','칵타이','선인장 · 스키니']]}},
+
  {id:'fiskars',img:'img/fiskars.jpg',gal:[['img/fk-row1.jpg','펫 그루밍 가위 3종']],logo:'<b class="w-fk">FISKARS</b>',name:'FISKARS PET CARE',kick:'PET CARE · EVERYDAY CONNECTION.',kr:'피스카스 펫 케어',d:'반려동물의 일상을 위한 핀란드의 디자인',
   body:['피스카스(Fiskars)는 핀란드에서 시작된 디자인 브랜드입니다. 피스카스 펫 케어는 그 실용적인 디자인 철학을 반려동물의 일상으로 옮겨, 보호자와 반려동물 모두에게 편안한 케어 도구를 제안합니다.','INNO&C는 피스카스 펫 케어 제품을 국내에 단독으로 유통합니다. 판매처와 신제품 소식은 확정되는 대로 안내드리겠습니다.'],
   pts:[['CATEGORY','반려동물 케어 · 그루밍'],['ROLE','국내 단독 유통'],['CHANNEL','추후 안내']]},
@@ -569,6 +583,11 @@ function galHTML(b){if(b.gal&&b.mosaic)return `<section class="pf"><div class="p
   return b.gal?`<section class="pf"><div class="pfh"><p class="eyebrow" style="margin:0">Product Portfolio</p><h3 class="disp">${b.name}<br>Collection.</h3></div>
   <div class="pfg">${Array.from({length:Math.max(10,Math.ceil(b.gal.length/5)*5)},(_,k)=>b.gal[k]?`<button type="button" class="pfi" data-k="${k}" aria-label="${esc(b.gal[k][1])} 크게 보기"><img src="${b.gal[k][0]}" alt="${esc(b.gal[k][1])}" loading="lazy"><span>${esc(b.gal[k][1])}</span></button>`:`<div class="pfi ph0" aria-hidden="true"><em>${String(k+1).padStart(2,'0')}</em></div>`).join('')}</div>
   <p class="pfn">빈 칸은 제품 사진이 준비되는 대로 채워집니다.</p></section>`:'';}
+function featHTML(f){return `<section class="bfeat"><div class="pfh"><p class="eyebrow" style="margin:0">Why Sweet Rollz</p><h3 class="disp">${f.h}</h3></div><p class="lede bfl">${f.l}</p>
+  <div class="bfg">${f.items.map(x=>`<div><small>${x[0]}</small><em>${x[1]}</em><b>${x[2]}</b><p>${x[3]}</p></div>`).join('')}</div>
+  ${f.stat?`<div class="bfs">${f.stat.map(x=>`<div><strong>${x[0]}</strong><span>${x[1]}</span></div>`).join('')}</div>`:''}</section>`;}
+function colsHTML(c){return `<section class="bcols"><div class="pfh"><p class="eyebrow" style="margin:0">Collection</p><h3 class="disp">${c.h}</h3></div><p class="lede bfl">${c.l}</p>
+  <ul class="bcl">${c.items.map(x=>`<li><b>${esc(x[0])}</b><span>${x[1]} · ${x[2]}</span></li>`).join('')}</ul></section>`;}
 function bindGal(root,b){root.querySelectorAll('.pfi[data-k]').forEach(el=>el.onclick=()=>openLb(b.gal,+el.dataset.k));}
 function renderBrand(b){
   const open=brands.filter(x=>!x.soon),i=open.indexOf(b),nx=open[(i+1)%open.length];
@@ -578,7 +597,7 @@ function renderBrand(b){
   ${b.body.map(t=>`<p class="lede">${esc(t)}</p>`).join('')}
   <dl class="pts">${b.pts.map(p=>`<div><dt>${p[0]}</dt><dd>${p[1]}</dd></div>`).join('')}</dl>
   <div class="bdbtn">${b.url?`<a class="pill" href="${b.url}" target="_blank" rel="noopener">공식 홈페이지 바로가기 <span>↗</span></a>`:''}<button class="pill" type="button" data-brand="${b.kr}">브랜드 문의 <span>↗</span></button></div></div></div>
-  ${galHTML(b)}
+  ${b.feat?featHTML(b.feat):''}${b.cols?colsHTML(b.cols):''}${galHTML(b)}
   <div class="bdnav"><a href="#brand">← 전체 브랜드</a><a href="#brand-${nx.id}">다음 브랜드 · ${nx.kr} →</a></div>`;
   bindGal(document.getElementById('bd'),b);
   document.querySelector('#bd [data-brand]').onclick=()=>openContact('브랜드 제휴',{pins:'Pins & Aces',sweetrollz:'Sweet Rollz',fiskars:'Fiskars Pet Care',matebuddy:'MateBuddy'}[b.id]);
