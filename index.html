@@ -475,6 +475,14 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 .ra .btn.d{background:var(--s9);color:#fff}.ra .btn.d:hover{background:var(--s7)}
 .ra .ic{width:22px;height:22px;flex:none}
 /* hero */
+.ralogo{display:block;width:min(420px,80%);height:auto;margin-bottom:6px}
+.rav.rap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.rav.rap::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.35),transparent 30%,transparent 55%,rgba(15,23,42,.85));z-index:1}.rav.rap .tag,.rav.rap .cap{z-index:2}
+.ra .rapc .vis{background:#fff;aspect-ratio:1/1}.rapc .vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.rapc .vis.ph img{object-fit:cover}.rapc .vis em{z-index:1;background:rgba(15,23,42,.8);color:#fff;padding:5px 8px;border-radius:3px}
+.rafd{display:grid;grid-template-columns:1.4fr 1fr;margin-top:16px;border-radius:12px;overflow:hidden;background:var(--s9);color:#fff}.rafd img{width:100%;height:100%;object-fit:cover;aspect-ratio:2/1;display:block}
+.rafd>div{padding:clamp(24px,3vw,44px);display:flex;flex-direction:column;justify-content:center}.rafd p{font:900 clamp(22px,2.2vw,34px)/1.15 "Inter Tight",sans-serif;letter-spacing:-.03em;margin:14px 0 14px}.rafd small{color:var(--mt2);font-size:15px;line-height:1.7}
+.card .lg img.ralg{height:auto!important;width:100%;max-width:130px!important}
+@media(max-width:980px){.rafd{grid-template-columns:1fr}}
+
 .rah{background:radial-gradient(120% 90% at 85% 10%,#1E3A5F 0,var(--s9) 55%),var(--s9);color:#fff;overflow:hidden;position:relative}
 .rah::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='48' viewBox='0 0 56 48'%3E%3Cpath d='M14 0h28l14 24-14 24H14L0 24z' fill='none' stroke='%2394A3B8' stroke-opacity='.08'/%3E%3C/svg%3E");pointer-events:none}
 .rah .w{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,80px);align-items:center;padding-block:clamp(36px,4vw,60px) clamp(56px,6vw,96px)}
@@ -571,7 +579,7 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
   <div>
     <p class="crumb"><a href="#home">HOME</a> &nbsp;/&nbsp; <a href="#brand">BRAND</a> &nbsp;/&nbsp; RIPTIDE ARMORY</p>
     <span class="badge">정밀기계 관리 솔루션 <em>PRECISION MACHINERY CARE SOLUTION</em></span>
-    <h1 class="wm">RIPTIDE<span>ARMORY.</span></h1>
+    <h1 class="wm"><img src="img/ra-logo.png" alt="RIPTIDE" class="ralogo"><span>ARMORY.</span></h1>
     <h2>정밀 가동부와 장비의 컨디션을 지키는<br>그래핀 케어 솔루션</h2>
     <p class="sub">총기·광학부터 구동계·릴·정밀공구까지. 마찰과 부식·오염을 줄이는 정밀 유지보수 솔루션, 립타이드 아모리의 국내 공급을 INNO&amp;C가 준비하고 있습니다.</p>
     <div class="cta">
@@ -579,18 +587,7 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
       <button type="button" class="btn s" data-ra="스포츠·유통·정밀장비 공급 문의">입점·공급 문의</button>
     </div>
   </div>
-  <!-- 우측 비주얼: 실제 제품/현장 사진이 준비되면 아래 .rav 안에 <img src="img/ra-hero.jpg"> 로 교체 -->
-  <div class="rav" aria-hidden="true">
-    <svg class="hex" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
-      <defs><linearGradient id="raG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F59E0B" stop-opacity=".9"/><stop offset="1" stop-color="#2DD4BF" stop-opacity=".7"/></linearGradient>
-      <pattern id="raP" width="34.64" height="60" patternUnits="userSpaceOnUse" patternTransform="scale(1.1)"><path d="M17.32 0l17.32 10v20L17.32 40 0 30V10z M17.32 40v20" fill="none" stroke="#94A3B8" stroke-opacity=".22" stroke-width="1"/></pattern></defs>
-      <rect width="400" height="500" fill="url(#raP)"/>
-      <g fill="none" stroke="url(#raG)" stroke-width="2.2" stroke-linejoin="round">
-        <path d="M200 120l52 30v60l-52 30-52-30v-60z"/><path d="M252 210l52 30v60l-52 30-52-30v-60z" opacity=".8"/><path d="M148 210l52 30v60l-52 30-52-30v-60z" opacity=".8"/><path d="M200 300l52 30v60l-52 30-52-30v-60z" opacity=".55"/>
-      </g>
-      <g fill="#F59E0B"><circle cx="200" cy="120" r="4"/><circle cx="252" cy="150" r="4"/><circle cx="252" cy="210" r="4"/><circle cx="148" cy="210" r="4"/><circle cx="148" cy="150" r="4"/><circle cx="200" cy="240" r="4"/><circle cx="304" cy="240" r="3"/><circle cx="96" cy="240" r="3"/></g>
-    </svg>
-    <span class="tag">GRAPHENE · NANO COAT</span>
+  <div class="rav rap"><img src="img/ra-kit.jpg" alt="립타이드 아모리 클리닝 키트"><span class="tag">ULTIMATE CLEANING KIT</span>
     <div class="cap"><b>Clean. Lubricate. Protect.</b><div class="chips"><span>총기·광학</span><span>낚시 릴</span><span>자전거 구동계</span><span>나이프·멀티툴</span><span>정밀공구</span></div></div>
   </div>
 </div></section>
@@ -604,20 +601,21 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
     <div class="rafc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><div class="n">02</div><h4>방청 &amp; 표면 보호</h4><p>습기·염분·오염에 노출되는 환경에서 금속과 주요 표면을 보호합니다.</p></div>
     <div class="rafc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2.7l5.7 5.7a8 8 0 11-11.4 0z"/><path d="M9 14a3 3 0 003 3"/></svg><div class="n">03</div><h4>세정 편의성</h4><p>카본·이물질·잔여물의 고착을 줄여 관리 시간과 수고를 덜어줍니다.</p></div>
   </div>
+  <div class="rafd"><img src="img/ra-founder.jpg" alt="립타이드 아모리 창업자"><div><span class="eb">Veteran Founded</span><p>“RELENTLESS PERFORMANCE FOR YOUR FIREARMS.”</p><small>네이비실 출신 창업자가 직접 개발하고 검증한 포뮬러. 미국에서 생산됩니다.</small></div></div>
   <div class="rafac"><span><i></i>Founded by former Navy SEAL</span><span><i></i>Veteran Owned</span><span><i></i>American Made</span></div>
   <p class="ranote">※ 재질·표면별 적합성은 제품 사양 및 테스트 기준에 따라 안내드립니다.</p>
 </div></section>
 
 <!-- ============ 3. LINEUP & VIDEO ============ -->
 <section class="rasec ralin"><div class="w">
-  <div class="rahd"><div><span class="eb">Core Lineup</span><h3>용도와 장비 특성에 맞춘<br>핵심 라인업</h3></div><p>세정·윤활·방청부터 광학 클리닝, 현장 정비 키트까지. 사용 환경에 맞춰 필요한 제품을 조합할 수 있습니다.</p></div>
+  <div class="rahd"><div><span class="eb">Core Lineup</span><h3>용도와 장비 특성에 맞춘<br>핵심 라인업</h3></div><p>세정·윤활·방청부터 광학 클리닝, 정비 키트까지. 모든 제품은 미국에서 생산됩니다. 사용 환경에 맞춰 필요한 제품을 조합할 수 있습니다.</p></div>
   <div class="raflt" role="group" aria-label="라인업 필터"><button type="button" data-f="all" aria-pressed="true">전체</button><button type="button" data-f="lube" aria-pressed="false">세정·윤활</button><button type="button" data-f="care" aria-pressed="false">광학·케어·장비</button></div>
   <!-- 제품 사진이 준비되면 각 카드 .vis 안의 svg를 <img src="img/ra-p0X.jpg" alt=""> 로 교체 -->
   <div class="ragrid" id="ragrid"></div>
   <div class="ravid">
     <div><span class="eb">Video Demo &amp; Review</span><h4>현장에서 확인하는<br>립타이드 아모리</h4><p>미국 공식 채널의 데모·리뷰 영상으로 실제 사용 모습을 확인하세요. 국내 테스트 영상도 순차적으로 소개할 예정입니다.</p>
       <a class="btn d" href="https://www.instagram.com/riptidearmory/" target="_blank" rel="noopener">공식 인스타그램 보기 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
-    <div class="ravbox" id="ravbox"><div class="ph"><div><span><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><b>데모 영상 준비 중</b><small>영상 ID를 등록하면 이 자리에서 바로 재생됩니다</small></div></div></div>
+    <div class="ravbox" id="ravbox" style="background:url(img/ra-knifelife.jpg) center 40%/cover"><div class="ph" style="background:rgba(15,23,42,.55)"><div><span><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><b>데모 영상 준비 중</b><small>영상 ID를 등록하면 이 자리에서 바로 재생됩니다</small></div></div></div>
   </div>
 </div></section>
 
@@ -647,7 +645,7 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
         <div class="row"><div><label for="ra-n">담당자명 / 직함 <em>*</em></label><input id="ra-n" placeholder="홍길동 / 구매팀장" autocomplete="name"></div>
         <div><label for="ra-o">소속 (기관·회사·매장명) <em>*</em></label><input id="ra-o" placeholder="소속명" autocomplete="organization"></div></div>
         <div class="row"><div><label for="ra-c">연락처 (이메일 또는 전화) <em>*</em></label><input id="ra-c" placeholder="name@company.com / 010-0000-0000"></div>
-        <div><label for="ra-i">관심 라인업 / 트랙</label><select id="ra-i"><option>전체 라인업</option><option>CLP+ Graphene · Advanced Oil</option><option>Advanced Gun Cleaner</option><option>Advanced Knife Oil</option><option>Optic Glass Cleaner</option><option>Advanced Hand Cleaner</option><option>Cleaning Kit &amp; Mat</option><option>Track A · 군·경·기관/복지</option><option>Track B · 스포츠·유통·정밀장비</option></select></div></div>
+        <div><label for="ra-i">관심 라인업 / 트랙</label><select id="ra-i"><option>전체 라인업</option><option>CLP+ Graphene · Advanced Oil</option><option>Advanced Gun Cleaner</option><option>Advanced Knife Oil</option><option>Optic Glass Cleaner</option><option>Cleaning Kit &amp; Mat</option><option>Track A · 군·경·기관/복지</option><option>Track B · 스포츠·유통·정밀장비</option></select></div></div>
         <label for="ra-m">문의 내용 <em>*</em></label><textarea id="ra-m" placeholder="사용 환경, 필요 수량, 일정 등을 알려주세요."></textarea>
         <button type="submit" class="btn p sb">문의 내용 확인하기</button>
       </form>
@@ -777,7 +775,7 @@ const brands=[
  {id:'fiskars',img:'img/fiskars.jpg',gal:[['img/fk-p01.jpg','슬리커 브러쉬','','img/fk-d01.jpg'],['img/fk-p02.jpg','디매팅 레이크','','img/fk-d02.jpg'],['img/fk-p03.jpg','디테일링 가위','','img/fk-d03.jpg'],['img/fk-p04.jpg','블렌딩 가위','','img/fk-d04.jpg'],['img/fk-p05.jpg','트리밍 가위','','img/fk-d05.jpg'],['img/fk-p06.jpg','네일 파일','','img/fk-d06.jpg'],['img/fk-p07.jpg','와이드 톱니 빗','','img/fk-d07.jpg'],['img/fk-p08.jpg','마사지 브러쉬','','img/fk-d08.jpg'],['img/fk-p09.jpg','네일 클리퍼 스몰','','img/fk-d09.jpg'],['img/fk-p10.jpg','네일 클리퍼 라지','','img/fk-d10.jpg']],logo:'<b class="w-fk">FISKARS</b>',name:'FISKARS PET CARE',kick:'PET CARE · EVERYDAY CONNECTION.',kr:'피스카스 펫 케어',d:'반려동물의 일상을 위한 핀란드의 디자인',
   body:['피스카스(Fiskars)는 핀란드에서 시작된 디자인 브랜드입니다. 피스카스 펫 케어는 그 실용적인 디자인 철학을 반려동물의 일상으로 옮겨, 보호자와 반려동물 모두에게 편안한 케어 도구를 제안합니다.','INNO&C는 피스카스 펫 케어 제품을 국내에 단독으로 유통합니다. 판매처와 신제품 소식은 확정되는 대로 안내드리겠습니다.'],
   pts:[['CATEGORY','반려동물 케어 · 그루밍'],['ROLE','국내 단독 유통'],['CHANNEL','추후 안내']]},
- {id:'riptide',img:'img/ra-cover.svg',logo:'<b class="w-ra">RIPTIDE<br>ARMORY</b>',name:'RIPTIDE ARMORY',kick:'PRECISION MACHINERY CARE.',kr:'립타이드 아모리',d:'정밀 가동부와 장비를 위한 그래핀 케어 솔루션',body:[],pts:[]},
+ {id:'riptide',img:'img/ra-cover.jpg',logo:'<img src="img/ra-logo.png" alt="RIPTIDE ARMORY 로고" class="ralg">',name:'RIPTIDE ARMORY',kick:'PRECISION MACHINERY CARE.',kr:'립타이드 아모리',d:'정밀 가동부와 장비를 위한 그래핀 케어 솔루션',body:[],pts:[]},
  {id:'matebuddy',img:'',logo:'<span class="mbl"><img src="img/logo-matebuddy.svg" alt=""><b class="w-pa">MateBuddy</b></span>',name:'MATEBUDDY',kick:'ONLINE MATE FOR GOLF SHOPS.',kr:'메이트버디',d:'골프샵의 온라인 운영을 함께하는 파트너',
   body:['메이트버디(MateBuddy)는 INNO&C가 만든 골프샵 온라인 운영 서비스입니다. 매장 운영으로 바쁜 사장님을 대신해 스마트스토어 상품 등록, 블로그 포스팅, 당근 소식, 고객 알림톡까지 온라인 업무를 함께합니다.','“이제 오프라인 고객에게 집중하세요.” 메이트버디는 골프샵이 매장 본연의 일에 집중할 수 있도록 온라인의 빈자리를 채웁니다.'],
   pts:[['SERVICE','스마트스토어 · 블로그 · 당근 · 알림톡'],['FOR','골프용품샵 · 피팅샵'],['TYPE','온라인 운영 대행']]}];
@@ -883,15 +881,15 @@ document.getElementById('roles').innerHTML=roles.map((r,i)=>`<div class="role"><
 /* 유튜브 데모 영상: 영상 ID를 넣으면 innonc.com에서 자동 재생 영역으로 바뀝니다 (예: 'abc123XYZ') */
 const RA_YT_ID='';
 const RA_LINEUP=[
- ['lube','CLEAN · LUBE · PROTECT','CLP+ Graphene & Advanced Oil','세정·윤활·방청을 아우르는 정밀 가동부 케어','M4 20l6-6m-2 0l8-8 4 4-8 8m4-12l3-3 3 3-3 3'],
- ['lube','CLEANER','Advanced Gun Cleaner','오염물·카본·잔여물 세정 및 표면 클리닝','M9 3h6v4l2 2v12H7V9l2-2zM9 13h6'],
- ['lube','KNIFE OIL','Advanced Knife Oil','폴딩 나이프·멀티툴·소형 가동부 윤활 및 보호','M3 21l9-9m0 0l7-7c1 3 0 6-3 9l-4-2z'],
- ['care','OPTICS','Optic Glass Cleaner','스코프·도트사이트·광학 렌즈 클리닝','M12 5a7 7 0 100 14 7 7 0 000-14zm0 4a3 3 0 100 6 3 3 0 000-6zM12 2v3m0 14v3M2 12h3m14 0h3'],
- ['care','HAND CARE','Advanced Hand Cleaner','정비·작업 후 잔여 오염 제거 및 핸드케어','M8 13V5a1.5 1.5 0 013 0v6m0-1V4a1.5 1.5 0 013 0v7m0-5a1.5 1.5 0 013 0v8a6 6 0 01-6 6h-1a6 6 0 01-5-3l-2-4a1.5 1.5 0 012.6-1.5L8 15'],
- ['care','KIT & MAT','Cleaning Kit & Mat','현장·작업 테이블용 정비 키트와 매트·액세서리','M3 7h18v12H3zM8 7V5h8v2M3 12h18']];
+ ['lube','CLEAN · LUBE · PROTECT','Advanced CLP+ Graphene','세정·윤활·보호를 한 번에. 그래핀을 더한 나노 코팅이 오래 지속되는 윤활과 보호막을 만듭니다.','img/ra-clp.jpg'],
+ ['lube','LUBRICANT','Advanced Oil','그래핀 기반의 오래가는 보호력과 윤활성. 오염 고착을 막아 주며 다양한 표면에 사용할 수 있습니다.','img/ra-oil.jpg'],
+ ['lube','CLEANER','Advanced Gun Cleaner','카본 침착물·금속 찌꺼기·잔여물을 겨냥한 다목적 클리너. 다양한 표면과 마감에 사용할 수 있습니다.','img/ra-cleaner.jpg'],
+ ['lube','KNIFE OIL','Advanced Knife Oil','세정·부드러운 작동·보호. 오래가는 윤활과 방청으로 모든 종류의 블레이드에 사용할 수 있습니다.','img/ra-knife.jpg'],
+ ['care','OPTICS','Optic Glass Cleaner','스코프·도트사이트·광학 렌즈를 위한 다목적 글라스 클리너.','img/ra-optic.jpg'],
+ ['care','KIT & MAT','Cleaning Kit & Mat','클리너·CLP·오일과 정비 도구를 하나로 담은 키트, 작업 테이블용 클리닝 매트.','img/ra-lineup.jpg']];
 (function(){
   const grid=document.getElementById('ragrid');if(!grid)return;
-  grid.innerHTML=RA_LINEUP.map(p=>`<article class="rapc" data-c="${p[0]}"><div class="vis"><em>${p[1]}</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="${p[4]}"/></svg></div><div class="bd"><span class="ct">${p[0]==='lube'?'세정·윤활':'광학·케어·장비'}</span><h4>${esc(p[2])}</h4><p>${p[3]}</p></div></article>`).join('');
+  grid.innerHTML=RA_LINEUP.map(p=>`<article class="rapc" data-c="${p[0]}"><div class="vis${p[4].includes('lineup')?' ph':''}"><em>${p[1]}</em><img src="${p[4]}" alt="${esc(p[2])}" loading="lazy"></div><div class="bd"><span class="ct">${p[0]==='lube'?'세정·윤활':'광학·케어·장비'}</span><h4>${esc(p[2])}</h4><p>${p[3]}</p></div></article>`).join('');
   document.querySelectorAll('.raflt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.raflt button').forEach(x=>x.setAttribute('aria-pressed',x===b));grid.querySelectorAll('.rapc').forEach(c=>c.hidden=!(b.dataset.f==='all'||c.dataset.c===b.dataset.f));});
   let raType='샘플 문의';
   const tabs=[...document.querySelectorAll('.ratabs button')];
