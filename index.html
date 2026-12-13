@@ -36,7 +36,7 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 <style>
 .hdr{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
 .hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
-.logo{display:block;line-height:0}.logo img{display:block;height:40px;width:auto}
+.logo{display:block;line-height:0}.logo img{display:block;height:54px;width:auto}@media(max-width:600px){.hdr .logo img{height:42px}}
 .nav{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px)}
 .nav a{font-size:19px;letter-spacing:.02em}.nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .cta{display:flex;align-items:center;gap:12px;font-size:16px;letter-spacing:.04em;margin-left:clamp(10px,3vw,50px);background:none;border:0;cursor:pointer;font-family:inherit;color:inherit}
@@ -57,17 +57,17 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 <style>
 .hero{background-color:#000;background-image:linear-gradient(transparent 63px,#2a2a2a 64px),linear-gradient(90deg,transparent 63px,#2a2a2a 64px);background-size:64px 64px;position:relative;color:#fff;overflow:hidden}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1fr auto;align-items:end;gap:30px;padding-top:62px;padding-bottom:110px}
-.hero .tag{grid-column:1/-1;font-size:16px;letter-spacing:.14em;margin:0 0 50px}
+.hero .tag{grid-column:1/-1;font-size:16px;letter-spacing:.14em;margin:0 0 14px}
 .hero h1{font-size:clamp(64px,10.6vw,182px);line-height:.86}
-.hero .kr{font-size:clamp(26px,2.4vw,38px);font-weight:900;line-height:1.4;letter-spacing:-.04em;margin:0 0 20px}
-.hero .svc{font-size:18px;color:#ddd;margin:0;padding-bottom:8px}
+.hero .kr{font-size:clamp(24px,2.2vw,36px);font-weight:900;line-height:1.3;letter-spacing:-.04em;margin:0;padding-bottom:8px;white-space:nowrap}@media(max-width:600px){.hero .kr{white-space:normal}}
+.hero .svc{font-size:15px;color:#ddd;margin:0 0 12px;letter-spacing:.16em;font-weight:600}
 .strip{display:flex;justify-content:space-between;padding-block:16px;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line);font-size:14px;letter-spacing:.1em}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-bottom:60px}}
 </style>
 <section class="hero" id="home"><div class="wrap">
   <p class="tag">BRANDS. PEOPLE. POSSIBILITIES.</p>
   <h1 class="disp">Beyond<br>Borders.</h1>
-  <div><p class="kr">세계의 브랜드를,<br>우리의 일상으로.</p><p class="svc">라이선싱 · 브랜딩 · 국내 독점 유통</p></div>
+  <div><p class="svc">LICENSING · BRANDING · DISTRIBUTION</p><p class="kr">세계의 브랜드를, 우리의 일상으로.</p></div>
 </div></section>
 
 <style>
@@ -80,7 +80,6 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
   <div><p class="eyebrow">About INNO&amp;C</p><h2>브랜드의 경계를 넘어,<br>새로운 가치를 만듭니다.</h2></div>
   <div>
     <p class="lede" style="margin-top:0">INNO&amp;C는 해외 브랜드와 한국 시장을 연결하는 브랜드 파트너입니다. 브랜드 고유의 철학을 이해하고, 국내 라이선싱과 브랜딩, 유통을 통해 그 가치를 온전히 전합니다.</p>
-    <p class="lede">골프에서 반려동물의 일상까지. 서로 다른 분야의 좋은 브랜드를 발견하고, 한국의 라이프스타일에 새로운 선택을 제안합니다.</p>
     <p class="en">A NEW PERSPECTIVE ON EVERYDAY LIFE.</p>
   </div>
 </section>
@@ -89,7 +88,7 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 .gray{background:var(--gray)}.blk{background:var(--black);color:#fff}
 .shead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
 .shead h2{font-size:clamp(48px,5.6vw,90px)}
-.shead .lede{max-width:340px}
+.shead .lede{max-width:340px}.shead.tightb{margin-bottom:12px}.shead.tightb h2{line-height:.9}.shead.tightb .lede{max-width:none;margin:0 0 6px}
 .cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 .card{display:flex;flex-direction:column;color:inherit}
 .card .ph{position:relative;aspect-ratio:1/1;background:#ccc;overflow:hidden}
@@ -161,7 +160,7 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 </style>
 <section id="store"><div class="wrap" style="padding-block:clamp(60px,6vw,90px)">
   <p class="eyebrow">Brand Touchpoints</p>
-  <div class="shead"><h2 class="disp">Meet In Store.</h2><p class="lede">브랜드를 더 가까이 만나는 공간.<br>매장 유형을 클릭하면 지점과 위치를 확인할 수 있습니다.</p></div>
+  <div class="shead tightb"><h2 class="disp">Meet In Store.</h2><p class="lede">브랜드를 더 가까이 만나는 공간, 매장 유형을 클릭하면 지점과 위치를 확인할 수 있습니다.</p></div>
   <div class="stores" id="stores"></div>
 </div></section>
 
@@ -436,9 +435,10 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 @media(max-width:860px){.fkcards{grid-template-columns:1fr}.fkrow{grid-template-columns:1fr}.fkrow:nth-child(even) .im{order:0}}
 </style>
 <div class="fk">
+<div class="wrap"><p class="crumb" style="padding:24px 0 18px;font:400 16px 'Noto Sans KR',sans-serif"><a href="#home">HOME</a> &nbsp;/&nbsp; <a href="#brand">BRAND</a> &nbsp;/&nbsp; FISKARS</p></div>
 <section class="fkh"><img src="img/fk-hero.jpg" alt="고양이를 쓰다듬는 보호자"><div class="in">
   <p class="fkname">FISKARS PET CARE</p>
-  <h2>가장 좋은 친구에게, 가장 좋은 케어를</h2>
+  <h2>가장 좋은 친구에게,<br>가장 좋은 케어를</h2>
   <span class="bd">INNO&amp;C 국내 독점 유통</span>
 </div></section>
 <section class="fkband"><h1>피스카스 펫 케어 툴</h1>
