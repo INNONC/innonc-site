@@ -240,7 +240,11 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 .lb{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.92);display:grid;grid-template-columns:64px 1fr 64px;align-items:center;padding:20px}
 .lb figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;max-height:100%}.lb img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain}
 .lb figcaption{color:#ddd;font-size:15px}.lb button{background:none;border:1px solid #666;color:#fff;width:48px;height:48px;border-radius:50%;font-size:20px;cursor:pointer}
-.lb .lbx{position:absolute;top:18px;right:18px}
+.lb .lbx{position:absolute;top:18px;right:18px;z-index:2}
+.lbs{display:flex;justify-content:center}.lb.det figure{max-height:calc(100vh - 40px);width:min(780px,100%);justify-self:center}
+.lb.det .lbs{display:block;width:100%;flex:0 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;background:#fff;border-radius:6px;-webkit-overflow-scrolling:touch}
+.lb.det .lbs img{display:block;width:100%;max-height:none;object-fit:initial}
+@media(max-width:600px){.lb.det{grid-template-columns:36px 1fr 36px;padding:10px 4px}.lb.det button#lbp,.lb.det button#lbn{width:34px;height:34px;font-size:16px}.lb.det figure{max-height:calc(100vh - 20px)}}
 .bdnav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding:26px 0 80px;font-size:17px}.bdnav a:hover{text-decoration:underline}
 @media(max-width:860px){.bdhero{grid-template-columns:1fr}.pts{grid-template-columns:1fr}}
 </style>
@@ -536,7 +540,7 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 .send{width:100%;background:#111;color:#fff;border:0;border-radius:6px;font:500 18px "Noto Sans KR";padding:14px;cursor:pointer}
 .out{margin-top:14px;font-size:14px;color:var(--sub);white-space:pre-wrap;background:var(--gray);padding:12px}
 </style>
-<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="제품 사진"><button type="button" id="lbp" aria-label="이전 사진">‹</button><figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure><button type="button" id="lbn" aria-label="다음 사진">›</button><button type="button" class="lbx" id="lbx" aria-label="닫기">✕</button></div>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="제품 사진"><button type="button" id="lbp" aria-label="이전 사진">‹</button><figure><div class="lbs" id="lbs"><img id="lbi" alt=""></div><figcaption id="lbc"></figcaption></figure><button type="button" id="lbn" aria-label="다음 사진">›</button><button type="button" class="lbx" id="lbx" aria-label="닫기">✕</button></div>
 <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mt">
   <form class="dlg" id="cform">
     <button type="button" class="x" id="mx" aria-label="닫기">✕</button>
@@ -569,7 +573,7 @@ const brands=[
   pts:[],btnOnly:true,
   feat:{eb:'Why SWEETROLLZ',h:'The SWEETROLLZ Difference.',l:'스윗롤즈가 다른 이유. 보기 좋은 그립이 잘 맞는 그립이기도 합니다.',items:[['01','Stylish Design','눈에 띄는 디자인','평범한 검정 그립 대신, 백에서 꺼내는 순간 시선을 끄는 컬러와 패턴.'],['02','High Performance','검증된 퍼포먼스','손에 착 감기는 질감과 안정적인 그립감으로 스트로크에만 집중하게 합니다.'],['03','Personalized Options','나에게 맞는 선택','미드사이즈와 스키니, 두 가지 두께와 다양한 패턴 중 내 스타일대로 고릅니다.'],['04','Long-Lasting Quality','오래가는 품질','쉽게 닳지 않는 내구성으로 라운드가 거듭되어도 처음의 느낌을 지킵니다.']]}},
 
- {id:'fiskars',img:'img/fiskars.jpg',gal:[['img/fk-p01.jpg','소프트그립 슬리커 브러쉬'],['img/fk-p02.jpg','소프트그립 디매팅 레이크'],['img/fk-p03.jpg','소프트그립 디테일링 가위'],['img/fk-p04.jpg','소프트그립 블렌딩 가위'],['img/fk-p05.jpg','소프트그립 트리밍 가위'],['img/fk-p06.jpg','네일 파일'],['img/fk-p07.jpg','소프트그립 와이드 톱니 빗'],['img/fk-p08.jpg','소프트그립 마사지 브러쉬'],['img/fk-p09.jpg','소프트그립 네일 클리퍼 스몰'],['img/fk-p10.jpg','소프트그립 네일 클리퍼 라지']],logo:'<b class="w-fk">FISKARS</b>',name:'FISKARS PET CARE',kick:'PET CARE · EVERYDAY CONNECTION.',kr:'피스카스 펫 케어',d:'반려동물의 일상을 위한 핀란드의 디자인',
+ {id:'fiskars',img:'img/fiskars.jpg',gal:[['img/fk-p01.jpg','소프트그립 슬리커 브러쉬','','img/fk-d01.jpg'],['img/fk-p02.jpg','소프트그립 디매팅 레이크','','img/fk-d02.jpg'],['img/fk-p03.jpg','소프트그립 디테일링 가위','','img/fk-d03.jpg'],['img/fk-p04.jpg','소프트그립 블렌딩 가위','','img/fk-d04.jpg'],['img/fk-p05.jpg','소프트그립 트리밍 가위','','img/fk-d05.jpg'],['img/fk-p06.jpg','네일 파일','','img/fk-d06.jpg'],['img/fk-p07.jpg','소프트그립 와이드 톱니 빗','','img/fk-d07.jpg'],['img/fk-p08.jpg','소프트그립 마사지 브러쉬','','img/fk-d08.jpg'],['img/fk-p09.jpg','소프트그립 네일 클리퍼 스몰','','img/fk-d09.jpg'],['img/fk-p10.jpg','소프트그립 네일 클리퍼 라지','','img/fk-d10.jpg']],logo:'<b class="w-fk">FISKARS</b>',name:'FISKARS PET CARE',kick:'PET CARE · EVERYDAY CONNECTION.',kr:'피스카스 펫 케어',d:'반려동물의 일상을 위한 핀란드의 디자인',
   body:['피스카스(Fiskars)는 핀란드에서 시작된 디자인 브랜드입니다. 피스카스 펫 케어는 그 실용적인 디자인 철학을 반려동물의 일상으로 옮겨, 보호자와 반려동물 모두에게 편안한 케어 도구를 제안합니다.','INNO&C는 피스카스 펫 케어 제품을 국내에 단독으로 유통합니다. 판매처와 신제품 소식은 확정되는 대로 안내드리겠습니다.'],
   pts:[['CATEGORY','반려동물 케어 · 그루밍'],['ROLE','국내 단독 유통'],['CHANNEL','추후 안내']]},
  {id:'matebuddy',img:'',logo:'<span class="mbl"><img src="img/logo-matebuddy.svg" alt=""><b class="w-pa">MateBuddy</b></span>',name:'MATEBUDDY',kick:'ONLINE MATE FOR GOLF SHOPS.',kr:'메이트버디',d:'골프샵의 온라인 운영을 함께하는 파트너',
@@ -690,14 +694,14 @@ function route(){
 }
 
 let lbSet=[],lbK=0;const lb=document.getElementById('lb');
-function lbShow(){const g=lbSet[lbK];document.getElementById('lbi').src=g[0];document.getElementById('lbi').alt=g[1];document.getElementById('lbc').textContent=g[1]+'  ·  '+(lbK+1)+' / '+lbSet.length;}
-function openLb(set,k){lbSet=set;lbK=k;lbShow();lb.hidden=false;document.getElementById('lbx').focus();}
-document.getElementById('lbx').onclick=()=>{lb.hidden=true};
+function lbShow(){const g=lbSet[lbK];lb.classList.toggle('det',!!g[3]);document.getElementById('lbs').scrollTop=0;document.getElementById('lbi').src=g[3]||g[0];document.getElementById('lbi').alt=g[1];document.getElementById('lbc').textContent=g[1]+'  ·  '+(lbK+1)+' / '+lbSet.length;}
+function openLb(set,k){lbSet=set;lbK=k;lbShow();lb.hidden=false;document.documentElement.style.overflow='hidden';document.getElementById('lbx').focus();}
+const lbClose=()=>{lb.hidden=true;document.documentElement.style.overflow=''};document.getElementById('lbx').onclick=lbClose;
 document.getElementById('lbp').onclick=()=>{lbK=(lbK-1+lbSet.length)%lbSet.length;lbShow()};
 document.getElementById('lbn').onclick=()=>{lbK=(lbK+1)%lbSet.length;lbShow()};
-lb.addEventListener('click',e=>{if(e.target===lb)lb.hidden=true});
-addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')lb.hidden=true;if(e.key==='ArrowLeft')document.getElementById('lbp').click();if(e.key==='ArrowRight')document.getElementById('lbn').click();});
-addEventListener('hashchange',route);route();
+lb.addEventListener('click',e=>{if(e.target===lb)lbClose()});
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')lbClose();if(e.key==='ArrowLeft')document.getElementById('lbp').click();if(e.key==='ArrowRight')document.getElementById('lbn').click();});
+addEventListener('hashchange',()=>{if(!lb.hidden)lbClose();route()});route();
 document.getElementById('burger').onclick=()=>nav.classList.toggle('open');
 
 const modal=document.getElementById('modal'),out=document.getElementById('out');
