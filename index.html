@@ -464,199 +464,169 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 </main>
 <main id="v-ra" hidden>
 <style>
-.ra{--s9:#0F172A;--s8:#1E293B;--s7:#334155;--mt:#94A3B8;--mt2:#CBD5E1;--am:#F59E0B;--tl:#2DD4BF;font-family:"Noto Sans KR",sans-serif;color:var(--s9)}
-.ra .w{max-width:1640px;margin:0 auto;padding-inline:max(3vw,18px)}
-.ra h1,.ra h2,.ra h3,.ra h4{font-family:"Inter Tight","Noto Sans KR",sans-serif;letter-spacing:-.03em;margin:0}
-.ra .eb{display:inline-flex;align-items:center;gap:8px;font:700 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;color:var(--am);text-transform:uppercase}
-.ra .eb::before{content:"";width:18px;height:2px;background:currentColor}
-.ra .btn{display:inline-flex;align-items:center;gap:10px;font:700 15px "Noto Sans KR",sans-serif;padding:14px 22px;border-radius:4px;border:1.5px solid transparent;cursor:pointer;transition:.2s}
-.ra .btn.p{background:var(--am);color:var(--s9)}.ra .btn.p:hover{background:#FBBF24}
-.ra .btn.s{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}.ra .btn.s:hover{border-color:#fff;background:rgba(255,255,255,.06)}
-.ra .btn.d{background:var(--s9);color:#fff}.ra .btn.d:hover{background:var(--s7)}
-.ra .ic{width:22px;height:22px;flex:none}
+.ra{--bk:#111210;--ch:#1C1E1A;--ol:#3E5A3C;--gr:#7CBF5A;--sd:#ECE9E1;--mt:#8F938A;font-family:"Noto Sans KR",sans-serif;color:var(--bk)}
+.ra .w{max-width:1640px;margin:0 auto;padding-inline:max(3vw,18px);box-sizing:border-box}
+.ra .eb{display:block;font:800 12px/1 "Inter Tight",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mt);margin-bottom:16px}
+.ra .btn{display:inline-flex;align-items:center;gap:10px;font:700 15px "Noto Sans KR",sans-serif;padding:15px 24px;border:1.5px solid transparent;cursor:pointer;transition:.2s;border-radius:0}
+.ra .btn.p{background:var(--gr);color:var(--bk)}.ra .btn.p:hover{background:#94D274}
+.ra .btn.s{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}.ra .btn.s:hover{background:#fff;color:var(--bk)}
+.ra .btn.d{background:var(--bk);color:#fff}.ra .btn.d:hover{background:var(--ol)}
+.ra .ic{width:20px;height:20px;flex:none}
 /* hero */
-.rah.full{background:#0B1220 url(img/ra-kit.jpg) 62% center/cover no-repeat;height:calc(100vh - var(--hdr,78px));height:calc(100svh - var(--hdr,78px));min-height:480px;display:flex;align-items:center}
-.rah.full .w{padding-block:clamp(16px,2.4vh,32px)!important}.rah.full .crumb{margin-bottom:clamp(10px,2vh,28px)!important}.rah.full .badge{margin-bottom:clamp(10px,1.6vh,20px)}.rah.full .wm{font-size:clamp(40px,min(5.4vw,9vh),92px);margin-bottom:clamp(8px,1.4vh,18px)}.rah.full .ralogo{width:min(400px,80%,46vh)}.rah.full h2{margin-bottom:clamp(6px,1.2vh,14px)}.rah.full p.sub{margin-bottom:clamp(14px,2.6vh,30px)}.rah.full .chips{margin-top:clamp(12px,2vh,22px)}
-.rah.full::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,14,26,.94) 0%,rgba(9,14,26,.82) 32%,rgba(9,14,26,.35) 58%,rgba(9,14,26,.05) 80%),linear-gradient(0deg,rgba(9,14,26,.55),transparent 35%);z-index:0}
-.rah.full::after{display:none}
-.rah.full .w{grid-template-columns:minmax(0,640px);width:100%;box-sizing:border-box}
-.rah.full h2,.rah.full p.sub,.rah.full .crumb{text-shadow:0 2px 14px rgba(0,0,0,.6)}
-.rah.full p.sub{color:#E2E8F0}
-.rah.full .ralogo{filter:drop-shadow(0 6px 24px rgba(0,0,0,.6))}
-.rah.full .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}.rah.full .chips span{font:600 12px "Noto Sans KR";color:#E2E8F0;background:rgba(15,23,42,.65);border:1px solid rgba(148,163,184,.35);padding:6px 11px;border-radius:30px;backdrop-filter:blur(4px)}
-@media(max-width:700px){.rah.full{background-position:70% center;min-height:0}.rah.full::before{background:linear-gradient(180deg,rgba(9,14,26,.6),rgba(9,14,26,.88) 45%,rgba(9,14,26,.95))}}
-
-.ralogo{display:block;width:min(420px,80%);height:auto;margin-bottom:6px}
-.rav.rap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.rav.rap::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.35),transparent 30%,transparent 55%,rgba(15,23,42,.85));z-index:1}.rav.rap .tag,.rav.rap .cap{z-index:2}
-.ra .rapc .vis{background:#fff;aspect-ratio:1/1}.rapc .vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.rapc .vis.ph img{object-fit:cover}.rapc .vis em{z-index:1;background:rgba(15,23,42,.8);color:#fff;padding:5px 8px;border-radius:3px}
-.rafd{display:grid;grid-template-columns:1.4fr 1fr;margin-top:16px;border-radius:12px;overflow:hidden;background:var(--s9);color:#fff}.rafd img{width:100%;height:100%;object-fit:cover;aspect-ratio:2/1;display:block}
-.rafd>div{padding:clamp(24px,3vw,44px);display:flex;flex-direction:column;justify-content:center}.rafd p{font:900 clamp(22px,2.2vw,34px)/1.15 "Inter Tight",sans-serif;letter-spacing:-.03em;margin:14px 0 14px}.rafd small{color:var(--mt2);font-size:15px;line-height:1.7}
-.card .lg img.ralg{height:auto!important;width:100%;max-width:130px!important}
-@media(max-width:980px){.rafd{grid-template-columns:1fr}}
-
-.rah{background:radial-gradient(120% 90% at 85% 10%,#1E3A5F 0,var(--s9) 55%),var(--s9);color:#fff;overflow:hidden;position:relative}
-.rah::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='48' viewBox='0 0 56 48'%3E%3Cpath d='M14 0h28l14 24-14 24H14L0 24z' fill='none' stroke='%2394A3B8' stroke-opacity='.08'/%3E%3C/svg%3E");pointer-events:none}
-.rah .w{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,80px);align-items:center;padding-block:clamp(36px,4vw,60px) clamp(56px,6vw,96px)}
-.rah .crumb{color:var(--mt);font-size:14px;margin:0 0 clamp(26px,3vw,44px)}.rah .crumb a{color:var(--mt2)}
-.rah .badge{display:inline-flex;flex-wrap:wrap;gap:6px 10px;align-items:center;border:1px solid rgba(245,158,11,.45);background:rgba(245,158,11,.08);color:#FCD34D;padding:8px 14px;border-radius:3px;font:700 13px "Noto Sans KR";margin-bottom:22px}
-.rah .badge em{font:600 11px "Inter Tight",sans-serif;font-style:normal;letter-spacing:.14em;color:var(--mt2)}
-.rah .wm{font:900 clamp(44px,5.6vw,92px)/.92 "Inter Tight",sans-serif;letter-spacing:-.045em;margin:0 0 18px}
-.rah .wm span{display:block;color:var(--am)}
-.rah h2{font:800 clamp(20px,1.8vw,28px)/1.45 "Noto Sans KR",sans-serif;letter-spacing:-.02em;color:#fff;margin:0 0 14px;max-width:30ch}
-.rah p.sub{color:var(--mt2);font-size:17px;line-height:1.8;font-weight:500;max-width:56ch;margin:0 0 30px}
-.rah .cta{display:flex;gap:12px;flex-wrap:wrap}
-.rav{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:linear-gradient(160deg,#243249,#0B1220);border:1px solid rgba(148,163,184,.18);box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.rav svg.hex{position:absolute;inset:0;width:100%;height:100%}
-.rav .tag{position:absolute;left:20px;top:20px;font:700 11px "Inter Tight",sans-serif;letter-spacing:.16em;color:var(--tl)}
-.rav .cap{position:absolute;left:20px;right:20px;bottom:20px;display:grid;gap:10px}
-.rav .chips{display:flex;flex-wrap:wrap;gap:6px}.rav .chips span{font:600 12px "Noto Sans KR";color:#E2E8F0;background:rgba(15,23,42,.7);border:1px solid rgba(148,163,184,.25);padding:6px 10px;border-radius:30px}
-.rav b{font:900 22px/1.2 "Inter Tight",sans-serif;color:#fff;letter-spacing:-.02em}
-/* heritage */
-.rasec{padding-block:clamp(64px,7vw,110px)}
-.rahd{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,60px);align-items:end;margin-bottom:clamp(30px,3.4vw,48px)}
-.rahd h3{font:900 clamp(28px,3vw,46px)/1.2 "Noto Sans KR",sans-serif;letter-spacing:-.04em;margin-top:12px}
-.rahd p{margin:0;color:#334155;font-size:17px;line-height:1.8;font-weight:500}
-.rahero3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.rafc{background:var(--s9);color:#fff;border-radius:12px;padding:30px 26px 32px;position:relative;overflow:hidden}
-.rafc::after{content:"";position:absolute;right:-30px;top:-30px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,rgba(245,158,11,.22),transparent 70%)}
-.rafc .n{font:900 clamp(48px,4.4vw,72px)/.85 "Inter Tight",sans-serif;color:var(--s7);letter-spacing:-.05em}
-.rafc .ic{width:34px;height:34px;color:var(--am);position:absolute;right:26px;top:30px}
-.rafc h4{font:800 21px/1.35 "Noto Sans KR",sans-serif;margin:18px 0 10px}
-.rafc p{margin:0;color:var(--mt2);line-height:1.75;font-weight:500}
-.rafac{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.rafac span{display:inline-flex;align-items:center;gap:8px;background:#F1F5F9;border:1px solid #E2E8F0;padding:8px 14px;border-radius:30px;font:700 13px "Noto Sans KR";color:var(--s8)}
-.rafac span i{width:6px;height:6px;border-radius:50%;background:var(--am)}
-.ranote{margin:14px 0 0;color:#64748B;font-size:13px}
+.rah{position:relative;color:#fff;background:#0b0c0a url(img/ra-kit.jpg) 62% center/cover no-repeat;height:calc(100vh - 78px);height:calc(100svh - 78px);min-height:480px;display:flex;align-items:center;overflow:hidden}
+.rah::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,11,9,.94) 0%,rgba(10,11,9,.8) 34%,rgba(10,11,9,.3) 60%,rgba(10,11,9,0) 82%),linear-gradient(0deg,rgba(10,11,9,.6),transparent 35%)}
+.rah .w{position:relative;width:100%}.rah .in{max-width:640px}
+.rah .crumb{color:#b9bdb3;font-size:14px;margin:0 0 clamp(14px,2.4vh,30px)}.rah .crumb a{color:#dfe2da}
+.rah .badge{display:inline-block;font:800 12px "Inter Tight",sans-serif;letter-spacing:.18em;color:var(--gr);border-left:3px solid var(--gr);padding:2px 0 2px 12px;margin-bottom:clamp(12px,2vh,22px)}
+.rah .badge b{display:block;font:700 15px "Noto Sans KR";letter-spacing:0;color:#fff;margin-top:6px}
+.rah .ralogo{display:block;width:min(420px,82%,48vh);height:auto;filter:drop-shadow(0 6px 24px rgba(0,0,0,.6))}
+.rah .arm{display:block;font:900 clamp(30px,min(3.6vw,6vh),58px)/1 "Inter Tight",sans-serif;letter-spacing:.32em;color:#fff;margin:clamp(6px,1vh,12px) 0 clamp(14px,2.4vh,26px)}
+.rah h2{font:800 clamp(19px,1.7vw,26px)/1.45 "Noto Sans KR";margin:0 0 clamp(8px,1.4vh,14px);text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.rah p.sub{color:#e3e6de;font-size:17px;line-height:1.75;font-weight:500;margin:0 0 clamp(16px,3vh,32px);text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.rah .cta{display:flex;gap:10px;flex-wrap:wrap}
+/* statement */
+.rast{background:var(--bk);color:#fff;padding-block:clamp(70px,9vw,140px)}
+.rast p.big{font:900 clamp(30px,4.2vw,68px)/1.12 "Noto Sans KR",sans-serif;letter-spacing:-.045em;margin:0;max-width:20ch}
+.rast p.big em{font-style:normal;color:var(--gr)}
+.rast .row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(20px,3vw,48px);margin-top:clamp(50px,6vw,90px);border-top:1px solid #34372f;padding-top:28px}
+.rast .row b{display:block;font:900 clamp(22px,1.9vw,30px)/1.2 "Inter Tight","Noto Sans KR",sans-serif;letter-spacing:-.02em;margin-bottom:10px}
+.rast .row small{display:block;font:800 12px "Inter Tight";letter-spacing:.18em;color:var(--gr);margin-bottom:14px}
+.rast .row p{margin:0;color:#c3c7bd;line-height:1.75;font-weight:500}
+.rast .note{margin:26px 0 0;color:#7c8076;font-size:13px}
+/* founder */
+.rafd{position:relative;min-height:clamp(420px,46vw,680px);background:#222 url(img/ra-founder.jpg) 40% center/cover;display:flex;align-items:flex-end;color:#fff}
+.rafd::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 35%,rgba(10,11,9,.85) 72%)}
+.rafd .w{position:relative;width:100%;display:flex;justify-content:flex-end;padding-block:clamp(40px,5vw,80px)}
+.rafd .q{max-width:520px}.rafd .q p{font:900 clamp(28px,3.2vw,52px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.03em;margin:0 0 18px}
+.rafd .q span{display:block;color:#d4d8ce;line-height:1.75;font-weight:500}
+.rafd .tags{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font:800 12px "Inter Tight";letter-spacing:.16em;color:var(--gr)}
 /* lineup */
-.ralin{background:#F1F5F9}
-.raflt{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.raflt button{font:700 14px "Noto Sans KR";padding:10px 18px;border-radius:30px;border:1.5px solid #CBD5E1;background:#fff;color:var(--s8);cursor:pointer}
-.raflt button[aria-pressed="true"]{background:var(--s9);border-color:var(--s9);color:#fff}
-.ragrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.rapc{background:#fff;border-radius:12px;overflow:hidden;border:1px solid #E2E8F0;display:flex;flex-direction:column}
+.ralin{background:var(--sd);padding-block:clamp(70px,8vw,120px)}
+.ralh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(28px,3vw,44px)}
+.ralh h3{font:900 clamp(32px,4vw,64px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em;margin:0}
+.ralh p{margin:12px 0 0;color:#4b4e46;font-weight:500;line-height:1.7}
+.raflt{display:flex;gap:0;border:1.5px solid var(--bk)}
+.raflt button{font:700 14px "Noto Sans KR";padding:11px 18px;border:0;background:transparent;color:var(--bk);cursor:pointer}
+.raflt button+button{border-left:1.5px solid var(--bk)}
+.raflt button[aria-pressed="true"]{background:var(--bk);color:#fff}
+.ragrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,48px) clamp(16px,2vw,28px)}
 .rapc[hidden]{display:none}
-.rapc .vis{aspect-ratio:16/10;position:relative;display:grid;place-items:center;background:linear-gradient(135deg,var(--s8),var(--s9))}
-.rapc .vis svg{width:64px;height:64px;color:var(--am);opacity:.95}
-.rapc .vis em{position:absolute;left:14px;top:14px;font:700 11px "Inter Tight",sans-serif;font-style:normal;letter-spacing:.12em;color:var(--mt)}
-.rapc .bd{padding:20px 22px 24px}
-.rapc .ct{display:inline-block;font:700 12px "Noto Sans KR";color:#B45309;background:#FEF3C7;padding:4px 9px;border-radius:4px;margin-bottom:10px}
-.rapc h4{font:900 20px/1.25 "Inter Tight","Noto Sans KR",sans-serif;letter-spacing:-.02em;margin-bottom:8px}
-.rapc p{margin:0;color:#475569;line-height:1.7;font-weight:500}
-.ravid{margin-top:clamp(40px,4vw,64px);display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(20px,3vw,48px);align-items:center}
-.ravid h4{font:900 clamp(24px,2.4vw,36px)/1.2 "Noto Sans KR",sans-serif;letter-spacing:-.04em;margin:10px 0 12px}
-.ravid p{color:#475569;line-height:1.8;font-weight:500;margin:0 0 18px}
-.ravbox{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,#1E293B,#0B1220)}
-.ravbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.ravbox .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#E2E8F0}
-.ravbox .ph span{display:grid;place-items:center;width:76px;height:76px;border-radius:50%;background:var(--am);color:var(--s9);margin:0 auto 14px}
-.ravbox .ph b{display:block;font:700 16px "Noto Sans KR"}.ravbox .ph small{display:block;color:var(--mt);margin-top:6px}
+.rapc .vis{position:relative;aspect-ratio:4/5;background:#fff;overflow:hidden}
+.rapc .vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:transform .5s}.rapc .vis.ph img{object-fit:cover}
+.rapc:hover .vis img{transform:scale(1.04)}
+.rapc .bd{padding-top:18px;border-top:3px solid var(--bk);margin-top:0}
+.rapc .ct{display:block;font:800 11px "Inter Tight";letter-spacing:.18em;color:var(--ol);margin-bottom:8px}
+.rapc h4{font:900 22px/1.15 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:0 0 8px}
+.rapc p{margin:0;color:#4b4e46;line-height:1.7;font-weight:500}
+/* film */
+.rafilm{display:grid;grid-template-columns:1fr 1fr;min-height:clamp(380px,40vw,620px);background:var(--bk);color:#fff}
+.rafilm .ph{background:url(img/ra-knifelife.jpg) center 45%/cover;position:relative}
+.ravbox{position:absolute;inset:0}.ravbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.rafilm .tx{padding:clamp(36px,5vw,90px);display:flex;flex-direction:column;justify-content:center}
+.rafilm h4{font:900 clamp(26px,2.6vw,42px)/1.2 "Noto Sans KR";letter-spacing:-.04em;margin:0 0 14px}
+.rafilm p{color:#c3c7bd;line-height:1.8;font-weight:500;margin:0 0 26px}.rafilm .btn{align-self:flex-start}
 /* tracks */
-.ratr{background:var(--s9);color:#fff}
-.ratr .rahd p{color:var(--mt2)}.ratr .rahd h3{color:#fff}
-.ratr2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.ratc{border:1px solid rgba(148,163,184,.25);border-radius:12px;padding:clamp(26px,2.6vw,40px);background:linear-gradient(180deg,rgba(30,41,59,.9),rgba(15,23,42,.9));display:flex;flex-direction:column}
-.ratc .tk{font:800 13px "Inter Tight",sans-serif;letter-spacing:.16em}.ratc.a .tk{color:var(--am)}.ratc.b .tk{color:var(--tl)}
-.ratc h4{font:900 clamp(22px,2vw,30px)/1.3 "Noto Sans KR",sans-serif;letter-spacing:-.03em;margin:12px 0 22px}
-.ratc dl{margin:0 0 26px;display:grid;gap:16px}.ratc dt{font:700 12px "Noto Sans KR";color:var(--mt);letter-spacing:.06em;margin-bottom:6px}.ratc dd{margin:0;color:#E2E8F0;line-height:1.75;font-weight:500}
-.ratc .btn{margin-top:auto;align-self:flex-start}.ratc.b .btn.p{background:var(--tl)}.ratc.b .btn.p:hover{background:#5EEAD4}
+.ratr{padding-block:clamp(70px,8vw,120px)}
+.ratr .hd{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:clamp(28px,3vw,44px)}
+.ratr .hd h3{font:900 clamp(30px,3.4vw,54px)/1.1 "Noto Sans KR";letter-spacing:-.045em;margin:0}.ratr .hd p{margin:0;color:#4b4e46;font-weight:500;line-height:1.8}
+.ratr2{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:3px solid var(--bk)}
+.ratc{padding:clamp(26px,3vw,48px) clamp(0px,3vw,48px) clamp(26px,3vw,40px) 0;display:flex;flex-direction:column}
+.ratc+.ratc{border-left:1px solid #d5d2c8;padding-left:clamp(20px,3vw,48px)}
+.ratc .tk{font:900 clamp(56px,6vw,96px)/.85 "Inter Tight";letter-spacing:-.05em;color:var(--bk)}.ratc.b .tk{color:var(--ol)}
+.ratc h4{font:900 clamp(21px,1.8vw,28px)/1.35 "Noto Sans KR";letter-spacing:-.03em;margin:18px 0 20px}
+.ratc dl{margin:0 0 26px;display:grid;gap:16px}.ratc dt{font:800 12px "Inter Tight";letter-spacing:.16em;color:var(--mt);margin-bottom:6px}.ratc dd{margin:0;line-height:1.75;font-weight:500;color:#2b2d28}
+.ratc .btn{margin-top:auto;align-self:flex-start}
 /* form */
+.rafsec{background:var(--bk);color:#fff;padding-block:clamp(70px,8vw,120px)}
 .raform{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,4vw,64px);align-items:start}
-.raform .lt h3{font:900 clamp(28px,3vw,44px)/1.2 "Noto Sans KR",sans-serif;letter-spacing:-.04em;margin:12px 0 14px}
-.raform .lt p{color:#475569;line-height:1.8;font-weight:500;margin:0}
-.raform .lt ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px}.raform .lt li{display:flex;gap:10px;align-items:flex-start;color:var(--s8);font-weight:600}
-.raform .lt li svg{color:var(--am);width:20px;height:20px;flex:none;margin-top:2px}
-.rafm{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:clamp(22px,2.4vw,36px);box-shadow:0 20px 50px rgba(15,23,42,.08)}
-.ratabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;background:#F1F5F9;padding:6px;border-radius:10px;margin-bottom:22px}
-.ratabs button{font:700 14px/1.3 "Noto Sans KR";padding:11px 8px;border:0;border-radius:7px;background:transparent;color:#475569;cursor:pointer}
-.ratabs button[aria-selected="true"]{background:var(--s9);color:#fff}
+.raform .lt h3{font:900 clamp(30px,3.4vw,54px)/1.1 "Noto Sans KR";letter-spacing:-.045em;margin:0 0 16px}
+.raform .lt p{color:#c3c7bd;line-height:1.8;font-weight:500;margin:0}
+.raform .lt ul{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px}.raform .lt li{display:flex;gap:10px;font-weight:600}.raform .lt li::before{content:"";width:14px;height:3px;background:var(--gr);margin-top:11px;flex:none}
+.rafm{background:#fff;color:var(--bk);padding:clamp(22px,2.4vw,38px)}
+.ratabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1.5px solid var(--bk);margin-bottom:22px}
+.ratabs button{font:700 14px/1.3 "Noto Sans KR";padding:12px 8px;border:0;background:transparent;color:var(--bk);cursor:pointer}.ratabs button+button{border-left:1.5px solid var(--bk)}
+.ratabs button[aria-selected="true"]{background:var(--bk);color:#fff}
 .rafm .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.rafm label{display:block;font:700 13px "Noto Sans KR";color:var(--s8);margin:0 0 6px}.rafm label em{color:#DC2626;font-style:normal}
-.rafm input,.rafm select,.rafm textarea{width:100%;box-sizing:border-box;font:500 15px "Noto Sans KR";padding:12px 14px;border:1.5px solid #CBD5E1;border-radius:8px;background:#fff;color:var(--s9);margin-bottom:14px}
-.rafm input:focus,.rafm select:focus,.rafm textarea:focus{outline:none;border-color:var(--am);box-shadow:0 0 0 3px rgba(245,158,11,.18)}
-.rafm .err{border-color:#DC2626}.rafm .msg{color:#DC2626;font-size:13px;margin:-8px 0 12px;font-weight:600}
-.rafm textarea{min-height:130px;resize:vertical}
-.rafm .sb{width:100%;justify-content:center}
-.raok{background:#F0FDFA;border:1.5px solid #5EEAD4;border-radius:12px;padding:22px}
-.raok h4{font:800 19px "Noto Sans KR";margin:0 0 12px;display:flex;align-items:center;gap:8px}.raok h4 svg{color:#0D9488}
-.raok dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0 0 14px}.raok dt{color:#64748B;font-weight:700;font-size:14px}.raok dd{margin:0;font-weight:600;white-space:pre-wrap;word-break:break-all}
-.raok p{margin:0 0 14px;color:#475569;font-size:14px}
-.rabot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1.5px solid var(--s9);padding-block:22px 60px;font-weight:700}
-.rabot a{color:var(--s9)}
-@media(max-width:980px){.rah .w,.rahd,.ravid,.raform,.ratr2{grid-template-columns:1fr}.rav{aspect-ratio:16/10;max-width:640px}.rahero3,.ragrid{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.rahero3,.ragrid{grid-template-columns:1fr}.rafm .row{grid-template-columns:1fr}.ratabs{grid-template-columns:1fr}.rah .btn{flex:1;justify-content:center}}
+.rafm label{display:block;font:700 13px "Noto Sans KR";margin:0 0 6px}.rafm label em{color:#c0392b;font-style:normal}
+.rafm input,.rafm select,.rafm textarea{width:100%;box-sizing:border-box;font:500 15px "Noto Sans KR";padding:12px 14px;border:0;border-bottom:1.5px solid #b9b6ad;background:#f6f5f1;color:var(--bk);margin-bottom:14px;border-radius:0}
+.rafm input:focus,.rafm select:focus,.rafm textarea:focus{outline:none;border-bottom-color:var(--ol);background:#eef3ea}
+.rafm .err{border-bottom-color:#c0392b}.rafm .msg{color:#c0392b;font-size:13px;margin:-8px 0 12px;font-weight:600}
+.rafm textarea{min-height:130px;resize:vertical}.rafm .sb{width:100%;justify-content:center}
+.raok{background:#f3f7ef;border-left:4px solid var(--gr);padding:22px}
+.raok h4{font:800 19px "Noto Sans KR";margin:0 0 12px}
+.raok dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0 0 14px}.raok dt{color:#6b6e66;font-weight:700;font-size:14px}.raok dd{margin:0;font-weight:600;white-space:pre-wrap;word-break:break-all}
+.raok p{margin:0 0 14px;color:#4b4e46;font-size:14px}
+.rabot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #34372f;margin-top:clamp(40px,5vw,70px);padding-top:22px;font-weight:700}.rabot a{color:#fff}
+@media(max-width:980px){.rast .row,.rafilm,.ratr .hd,.ratr2,.raform{grid-template-columns:1fr}.rafilm .ph{min-height:300px}.ragrid{grid-template-columns:1fr 1fr}.ratc+.ratc{border-left:0;border-top:1px solid #d5d2c8;padding-left:0}.rafd::before{background:linear-gradient(0deg,rgba(10,11,9,.9) 20%,transparent 70%)}}
+@media(max-width:700px){.rah{background-position:70% center;min-height:0}.rah::before{background:linear-gradient(180deg,rgba(10,11,9,.6),rgba(10,11,9,.9) 45%,rgba(10,11,9,.96))}.rah .btn{flex:1;justify-content:center}}
+@media(max-width:600px){.ragrid{grid-template-columns:1fr}.rafm .row,.ratabs{grid-template-columns:1fr}.ratabs button+button{border-left:0;border-top:1.5px solid var(--bk)}}
 </style>
 <div class="ra">
-<!-- ============ 1. HERO ============ -->
-<section class="rah full"><div class="w">
-  <div>
-    <p class="crumb"><a href="#home">HOME</a> &nbsp;/&nbsp; <a href="#brand">BRAND</a> &nbsp;/&nbsp; RIPTIDE ARMORY</p>
-    <span class="badge">정밀기계 관리 솔루션 <em>PRECISION MACHINERY CARE SOLUTION</em></span>
-    <h1 class="wm"><img src="img/ra-logo.png" alt="RIPTIDE" class="ralogo"><span>ARMORY.</span></h1>
-    <h2>정밀 가동부와 장비의 컨디션을 지키는<br>그래핀 케어 솔루션</h2>
-    <p class="sub">총기·광학부터 구동계·릴·정밀공구까지. 마찰과 부식·오염을 줄이는 정밀 유지보수 솔루션, 립타이드 아모리의 국내 공급을 INNO&amp;C가 준비하고 있습니다.</p>
-    <div class="cta">
-      <button type="button" class="btn p" data-ra="샘플 문의">샘플 문의 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <button type="button" class="btn s" data-ra="스포츠·유통·정밀장비 공급 문의">입점·공급 문의</button>
-    </div>
-    <div class="chips"><span>총기·광학</span><span>낚시 릴</span><span>자전거 구동계</span><span>나이프·멀티툴</span><span>정밀공구</span></div>
-  </div>
-  </div></section>
+<section class="rah"><div class="w"><div class="in">
+  <p class="crumb"><a href="#home">HOME</a> &nbsp;/&nbsp; <a href="#brand">BRAND</a> &nbsp;/&nbsp; RIPTIDE ARMORY</p>
+  <span class="badge">PRECISION MACHINERY CARE SOLUTION<b>정밀기계 관리 솔루션</b></span>
+  <h1 style="margin:0"><img src="img/ra-logo.png" alt="RIPTIDE" class="ralogo"><span class="arm">ARMORY</span></h1>
+  <h2>정밀 가동부와 장비의 컨디션을 지키는 그래핀 케어 솔루션</h2>
+  <p class="sub">총기·광학부터 구동계·릴·정밀공구까지. 마찰과 부식·오염을 줄이는 정밀 유지보수 솔루션, 립타이드 아모리의 국내 공급을 INNO&amp;C가 준비하고 있습니다.</p>
+  <div class="cta"><button type="button" class="btn p" data-ra="샘플 문의">샘플 문의 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button type="button" class="btn s" data-ra="스포츠·유통·정밀장비 공급 문의">입점·공급 문의</button></div>
+</div></div></section>
 
-<!-- ============ 2. HERITAGE & TECH ============ -->
-<section class="rasec"><div class="w">
-  <div class="rahd"><div><span class="eb">Brand Heritage &amp; Graphene Tech</span><h3>실전 환경에서 검증된<br>그래핀 기반 정밀 케어</h3></div>
-  <p>전직 미 해군 네이비실(Navy SEAL) 출신이 설립한 베테랑 오너 브랜드. 현장 경험과 메이드 인 USA 제조 헤리티지를 바탕으로, 다양한 소재와 정밀 가동부의 유지보수 효율을 높입니다.</p></div>
-  <div class="rahero3">
-    <div class="rafc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg><div class="n">01</div><h4>마찰 저감 &amp; 원활한 구동</h4><p>그래핀 코팅·윤활로 가동부의 부드러운 작동을 돕고 마모 부담을 줄입니다.</p></div>
-    <div class="rafc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><div class="n">02</div><h4>방청 &amp; 표면 보호</h4><p>습기·염분·오염에 노출되는 환경에서 금속과 주요 표면을 보호합니다.</p></div>
-    <div class="rafc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2.7l5.7 5.7a8 8 0 11-11.4 0z"/><path d="M9 14a3 3 0 003 3"/></svg><div class="n">03</div><h4>세정 편의성</h4><p>카본·이물질·잔여물의 고착을 줄여 관리 시간과 수고를 덜어줍니다.</p></div>
+<section class="rast"><div class="w">
+  <span class="eb">Brand Heritage &amp; Graphene Tech</span>
+  <p class="big">실전 환경에서 검증된<br><em>그래핀</em> 기반 정밀 케어.</p>
+  <div class="row">
+    <div><small>01 — FRICTION</small><b>마찰 저감 &amp; 원활한 구동</b><p>그래핀 코팅·윤활로 가동부의 부드러운 작동을 돕고 마모 부담을 줄입니다.</p></div>
+    <div><small>02 — PROTECTION</small><b>방청 &amp; 표면 보호</b><p>습기·염분·오염에 노출되는 환경에서 금속과 주요 표면을 보호합니다.</p></div>
+    <div><small>03 — CLEANING</small><b>세정 편의성</b><p>카본·이물질·잔여물의 고착을 줄여 관리 시간과 수고를 덜어줍니다.</p></div>
   </div>
-  <div class="rafd"><img src="img/ra-founder.jpg" alt="립타이드 아모리 창업자"><div><span class="eb">Veteran Founded</span><p>“RELENTLESS PERFORMANCE FOR YOUR FIREARMS.”</p><small>네이비실 출신 창업자가 직접 개발하고 검증한 포뮬러. 미국에서 생산됩니다.</small></div></div>
-  <div class="rafac"><span><i></i>Founded by former Navy SEAL</span><span><i></i>Veteran Owned</span><span><i></i>American Made</span></div>
-  <p class="ranote">※ 재질·표면별 적합성은 제품 사양 및 테스트 기준에 따라 안내드립니다.</p>
+  <p class="note">※ 재질·표면별 적합성은 제품 사양 및 테스트 기준에 따라 안내드립니다.</p>
 </div></section>
 
-<!-- ============ 3. LINEUP & VIDEO ============ -->
-<section class="rasec ralin"><div class="w">
-  <div class="rahd"><div><span class="eb">Core Lineup</span><h3>용도와 장비 특성에 맞춘<br>핵심 라인업</h3></div><p>세정·윤활·방청부터 광학 클리닝, 정비 키트까지. 모든 제품은 미국에서 생산됩니다. 사용 환경에 맞춰 필요한 제품을 조합할 수 있습니다.</p></div>
-  <div class="raflt" role="group" aria-label="라인업 필터"><button type="button" data-f="all" aria-pressed="true">전체</button><button type="button" data-f="lube" aria-pressed="false">세정·윤활</button><button type="button" data-f="care" aria-pressed="false">광학·케어·장비</button></div>
-  <!-- 제품 사진이 준비되면 각 카드 .vis 안의 svg를 <img src="img/ra-p0X.jpg" alt=""> 로 교체 -->
+<section class="rafd" aria-label="창업자"><div class="w"><div class="q">
+  <span class="eb" style="color:var(--gr)">Veteran Founded</span>
+  <p>RELENTLESS PERFORMANCE.</p>
+  <span>전직 미 해군 네이비실(Navy SEAL) 출신 창업자가 현장 경험으로 직접 개발하고 검증한 포뮬러. 메이드 인 USA 제조 헤리티지를 바탕으로 다양한 소재와 정밀 가동부의 유지보수 효율을 높입니다.</span>
+  <div class="tags"><span>NAVY SEAL FOUNDED</span><span>VETERAN OWNED</span><span>AMERICAN MADE</span></div>
+</div></div></section>
+
+<section class="ralin"><div class="w">
+  <div class="ralh"><div><span class="eb">Core Lineup</span><h3>The Lineup.</h3><p>세정·윤활·방청부터 광학 클리닝, 정비 키트까지. 모든 제품은 미국에서 생산됩니다.</p></div>
+  <div class="raflt" role="group" aria-label="라인업 필터"><button type="button" data-f="all" aria-pressed="true">전체</button><button type="button" data-f="lube" aria-pressed="false">세정·윤활</button><button type="button" data-f="care" aria-pressed="false">광학·케어·장비</button></div></div>
   <div class="ragrid" id="ragrid"></div>
-  <div class="ravid">
-    <div><span class="eb">Video Demo &amp; Review</span><h4>현장에서 확인하는<br>립타이드 아모리</h4><p>미국 공식 채널의 데모·리뷰 영상으로 실제 사용 모습을 확인하세요. 국내 테스트 영상도 순차적으로 소개할 예정입니다.</p>
-      <a class="btn d" href="https://www.instagram.com/riptidearmory/" target="_blank" rel="noopener">공식 인스타그램 보기 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
-    <div class="ravbox" id="ravbox" style="background:url(img/ra-knifelife.jpg) center 40%/cover"><div class="ph" style="background:rgba(15,23,42,.55)"><div><span><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><b>데모 영상 준비 중</b><small>영상 ID를 등록하면 이 자리에서 바로 재생됩니다</small></div></div></div>
-  </div>
 </div></section>
 
-<!-- ============ 4. TWO-TRACK ============ -->
-<section class="rasec ratr"><div class="w">
-  <div class="rahd"><div><span class="eb">Two-Track Strategy</span><h3>투트랙(Two-Track) 운영 전략</h3></div><p>기관·복지 입점과 일반 산업·유통 활성화를 동시에 전개합니다.</p></div>
+<section class="rafilm"><div class="ph"><div class="ravbox" id="ravbox"></div></div>
+  <div class="tx"><span class="eb" style="color:var(--gr)">In the Field</span><h4>현장에서 확인하는<br>립타이드 아모리</h4><p>미국 공식 채널에서 실제 사용 모습을 확인하세요. 국내 테스트 영상도 순차적으로 소개할 예정입니다.</p>
+  <a class="btn p" href="https://www.instagram.com/riptidearmory/" target="_blank" rel="noopener">공식 인스타그램 보기 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
+</section>
+
+<section class="ratr"><div class="w">
+  <div class="hd"><div><span class="eb">Two-Track Strategy</span><h3>투트랙 운영 전략</h3></div><p>기관·복지 입점과 일반 산업·유통 활성화를 동시에 전개합니다.</p></div>
   <div class="ratr2">
-    <div class="ratc a"><span class="tk">TRACK A</span><h4>군·경·기관 / 복지 트랙</h4>
-      <dl><div><dt>대상</dt><dd>군복지단·복지몰·물류대행, 사단·부대 단위, 군·경·체육회의 총기·장비 관리 접점</dd></div>
-      <div><dt>핵심 방향</dt><dd>표준화된 정밀 케어 라인업과 현장 관리 효율성을 바탕으로 기관·복지 채널 입점 및 공급을 추진합니다.</dd></div></dl>
-      <button type="button" class="btn p" data-ra="군·복지·기관 입점 문의">군·복지·기관 입점 문의 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
-    <div class="ratc b"><span class="tk">TRACK B</span><h4>스포츠·낚시·자전거·아웃도어·정밀장비 트랙</h4>
-      <dl><div><dt>대상</dt><dd>스포츠·낚시(릴·가동부), 자전거(구동계), 아웃도어·캠핑·나이프, 광학·정밀공구·기계 부품</dd></div>
-      <div><dt>핵심 방향</dt><dd>마찰·부식·오염이 잦은 정밀 기구와 장비의 수명·컨디션 관리를 위해 온·오프라인 유통 및 매장 활성화를 전개합니다.</dd></div></dl>
-      <button type="button" class="btn p" data-ra="스포츠·유통·정밀장비 공급 문의">공급·유통 제휴 문의 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+    <div class="ratc a"><span class="tk">A.</span><h4>군·경·기관 / 복지 트랙</h4>
+      <dl><div><dt>TARGET</dt><dd>군복지단·복지몰·물류대행, 사단·부대 단위, 군·경·체육회의 총기·장비 관리 접점</dd></div>
+      <div><dt>DIRECTION</dt><dd>표준화된 정밀 케어 라인업과 현장 관리 효율성을 바탕으로 기관·복지 채널 입점 및 공급을 추진합니다.</dd></div></dl>
+      <button type="button" class="btn d" data-ra="군·복지·기관 입점 문의">군·복지·기관 입점 문의 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+    <div class="ratc b"><span class="tk">B.</span><h4>스포츠·낚시·자전거·아웃도어·정밀장비 트랙</h4>
+      <dl><div><dt>TARGET</dt><dd>스포츠·낚시(릴·가동부), 자전거(구동계), 아웃도어·캠핑·나이프, 광학·정밀공구·기계 부품</dd></div>
+      <div><dt>DIRECTION</dt><dd>마찰·부식·오염이 잦은 정밀 기구와 장비의 수명·컨디션 관리를 위해 온·오프라인 유통 및 매장 활성화를 전개합니다.</dd></div></dl>
+      <button type="button" class="btn d" data-ra="스포츠·유통·정밀장비 공급 문의">공급·유통 제휴 문의 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
   </div>
 </div></section>
 
-<!-- ============ 5. FORM ============ -->
-<section class="rasec" id="ra-form"><div class="w">
+<section class="rafsec" id="ra-form"><div class="w">
   <div class="raform">
-    <div class="lt"><span class="eb">Contact</span><h3>샘플 테스트 및<br>입점·공급 문의</h3><p>샘플 요청, 군·복지·기관 입점, 스포츠·유통·정밀장비 공급 제휴 등 목적에 맞게 문의해 주세요.</p>
-      <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>샘플 테스트 일정 및 수량 협의</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>기관·복지 채널 입점 절차 안내</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>유통·매장 공급 조건 및 교육 지원</li></ul></div>
+    <div class="lt"><span class="eb" style="color:var(--gr)">Contact</span><h3>샘플 테스트 및<br>입점·공급 문의</h3><p>샘플 요청, 군·복지·기관 입점, 스포츠·유통·정밀장비 공급 제휴 등 목적에 맞게 문의해 주세요.</p>
+      <ul><li>샘플 테스트 일정 및 수량 협의</li><li>기관·복지 채널 입점 절차 안내</li><li>유통·매장 공급 조건 및 교육 지원</li></ul></div>
     <div class="rafm">
-      <div class="ratabs" role="tablist" aria-label="문의 유형"><button type="button" role="tab" data-t="샘플 문의" aria-selected="true">샘플 문의</button><button type="button" role="tab" data-t="군·복지·기관 입점 문의" aria-selected="false">군·복지·기관 입점</button><button type="button" role="tab" data-t="스포츠·유통·정밀장비 공급 문의" aria-selected="false">스포츠·유통·정밀장비 공급</button></div>
+      <div class="ratabs" role="tablist" aria-label="문의 유형"><button type="button" role="tab" data-t="샘플 문의" aria-selected="true">샘플 문의</button><button type="button" role="tab" data-t="군·복지·기관 입점 문의" aria-selected="false">군·복지·기관 입점</button><button type="button" role="tab" data-t="스포츠·유통·정밀장비 공급 문의" aria-selected="false">스포츠·유통·정밀장비</button></div>
       <form id="raf" novalidate>
         <div class="row"><div><label for="ra-n">담당자명 / 직함 <em>*</em></label><input id="ra-n" placeholder="홍길동 / 구매팀장" autocomplete="name"></div>
         <div><label for="ra-o">소속 (기관·회사·매장명) <em>*</em></label><input id="ra-o" placeholder="소속명" autocomplete="organization"></div></div>
         <div class="row"><div><label for="ra-c">연락처 (이메일 또는 전화) <em>*</em></label><input id="ra-c" placeholder="name@company.com / 010-0000-0000"></div>
         <div><label for="ra-i">관심 라인업 / 트랙</label><select id="ra-i"><option>전체 라인업</option><option>CLP+ Graphene · Advanced Oil</option><option>Advanced Gun Cleaner</option><option>Advanced Knife Oil</option><option>Optic Glass Cleaner</option><option>Cleaning Kit &amp; Mat</option><option>Track A · 군·경·기관/복지</option><option>Track B · 스포츠·유통·정밀장비</option></select></div></div>
         <label for="ra-m">문의 내용 <em>*</em></label><textarea id="ra-m" placeholder="사용 환경, 필요 수량, 일정 등을 알려주세요."></textarea>
-        <button type="submit" class="btn p sb">문의 내용 확인하기</button>
+        <button type="submit" class="btn d sb">문의 내용 확인하기</button>
       </form>
       <div class="raok" id="raok" hidden></div>
     </div>
@@ -665,6 +635,7 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 </div></section>
 </div>
 </main>
+
 
 
 <main id="v-partners" hidden>
@@ -898,7 +869,7 @@ const RA_LINEUP=[
  ['care','KIT & MAT','Cleaning Kit & Mat','클리너·CLP·오일과 정비 도구를 하나로 담은 키트, 작업 테이블용 클리닝 매트.','img/ra-lineup.jpg']];
 (function(){
   const grid=document.getElementById('ragrid');if(!grid)return;
-  grid.innerHTML=RA_LINEUP.map(p=>`<article class="rapc" data-c="${p[0]}"><div class="vis${p[4].includes('lineup')?' ph':''}"><em>${p[1]}</em><img src="${p[4]}" alt="${esc(p[2])}" loading="lazy"></div><div class="bd"><span class="ct">${p[0]==='lube'?'세정·윤활':'광학·케어·장비'}</span><h4>${esc(p[2])}</h4><p>${p[3]}</p></div></article>`).join('');
+  grid.innerHTML=RA_LINEUP.map(p=>`<article class="rapc" data-c="${p[0]}"><div class="vis${p[4].includes('lineup')?' ph':''}"><img src="${p[4]}" alt="${esc(p[2])}" loading="lazy"></div><div class="bd"><span class="ct">${p[1]}</span><h4>${esc(p[2])}</h4><p>${p[3]}</p></div></article>`).join('');
   document.querySelectorAll('.raflt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.raflt button').forEach(x=>x.setAttribute('aria-pressed',x===b));grid.querySelectorAll('.rapc').forEach(c=>c.hidden=!(b.dataset.f==='all'||c.dataset.c===b.dataset.f));});
   let raType='샘플 문의';
   const tabs=[...document.querySelectorAll('.ratabs button')];
@@ -917,7 +888,7 @@ const RA_LINEUP=[
     const rows=[['문의 유형',raType],['담당자',v('ra-n')],['소속',v('ra-o')],['연락처',v('ra-c')],['관심 라인업/트랙',v('ra-i')],['문의 내용',v('ra-m')]];
     const txt='[INNO&C · Riptide Armory 문의]\n'+rows.map(r=>r[0]+': '+r[1]).join('\n');
     let copied=false;try{await navigator.clipboard.writeText(txt);copied=true;}catch(err){}
-    ok.innerHTML=`<h4><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>문의 내용을 확인해 주세요</h4><dl>${rows.map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl><p>${copied?'내용이 복사되었습니다. ':''}아직 자동 전송은 연결 전이에요. 복사된 내용을 INNO&amp;C 이메일로 보내주시면 담당자가 회신드립니다.</p><button type="button" class="btn d" id="raedit">내용 수정하기</button>`;
+    ok.innerHTML=`<h4>문의 내용을 확인해 주세요</h4><dl>${rows.map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl><p>${copied?'내용이 복사되었습니다. ':''}아직 자동 전송은 연결 전이에요. 복사된 내용을 INNO&amp;C 이메일로 보내주시면 담당자가 회신드립니다.</p><button type="button" class="btn d" id="raedit">내용 수정하기</button>`;
     f.hidden=true;ok.hidden=false;document.getElementById('raedit').onclick=()=>{ok.hidden=true;f.hidden=false;};
   });
   if(RA_YT_ID&&canEmbed)document.getElementById('ravbox').innerHTML=`<iframe title="Riptide Armory 데모 영상" src="https://www.youtube.com/embed/${RA_YT_ID}?rel=0" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
