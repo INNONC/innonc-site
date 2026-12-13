@@ -304,6 +304,33 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 .mbbadge{display:flex;align-items:center;gap:14px;margin-bottom:22px}.mbbadge img{width:64px;height:auto;border-radius:14px}.mbbadge b{display:block;font:900 22px/1 "Inter Tight",sans-serif;letter-spacing:-.03em}.mbbadge span{font-size:14px;color:var(--mute)}
 .dot2{width:18px;height:18px;border-radius:5px;flex:none;display:inline-block;vertical-align:middle}
 .chrow{display:flex;align-items:center;gap:6px;margin:10px 0 2px}.chrow span{color:#767676;margin-left:4px}
+.mbch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.mbch>div{background:var(--gray);padding:clamp(22px,2.4vw,34px) 18px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.mbch img{width:clamp(84px,8vw,124px);height:clamp(84px,8vw,124px);border-radius:24%;box-shadow:0 10px 30px rgba(0,0,0,.12);margin-bottom:16px}
+.mbch b{font:900 clamp(18px,1.5vw,22px)/1.2 "Inter Tight","Noto Sans KR",sans-serif}.mbch span{color:var(--sub);font-weight:600;font-size:14px;margin-top:4px}
+.mbflow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:12px;align-items:stretch}
+.mbflow .fl{border:1.5px solid var(--ink);padding:clamp(22px,2.2vw,32px)}.mbflow .fl.dk{background:var(--ink);color:#fff}
+.mbflow small{font:800 12px "Inter Tight";letter-spacing:.16em;color:var(--mute)}.mbflow .dk small{color:#9a9a9a}
+.mbflow h4{font:900 clamp(22px,2vw,30px)/1.2 "Noto Sans KR";letter-spacing:-.03em;margin:10px 0 6px}
+.mbflow p{margin:0 0 16px;color:var(--sub);font-weight:600;line-height:1.6}.mbflow .dk p{color:#cfcfcf}
+.mbflow ul{list-style:none;margin:0;padding:14px 0 0;border-top:1px solid var(--line);display:grid;gap:9px;font-weight:600}.mbflow .dk ul{border-color:#333}
+.mbflow li::before{content:"—";margin-right:8px;color:var(--mute)}
+.mbflow .ar{align-self:center;font:900 28px "Inter Tight";font-style:normal;color:var(--ink)}
+.mbbuddy{display:flex;gap:18px;align-items:center;background:var(--gray);padding:20px 24px;margin-top:12px}.mbbuddy img{width:56px;height:56px;border-radius:14px;flex:none}
+.mbbuddy b{display:block;font-size:17px;margin-bottom:4px}.mbbuddy p{margin:0;color:var(--sub);font-weight:600;line-height:1.6}
+.mbdx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:3px solid var(--ink)}
+.mbdx>div{padding:26px 22px 28px 0}.mbdx>div+div{padding-left:22px;border-left:1px solid var(--line)}
+.mbdx strong{display:block;font:900 clamp(34px,3.2vw,52px)/1 "Noto Sans KR";letter-spacing:-.05em}
+.mbdx b{display:block;font-size:17px;margin:12px 0 6px}.mbdx p{margin:0;color:var(--sub);font-weight:500;line-height:1.7}
+.mbwhy{background:var(--ink);color:#fff;padding:clamp(30px,4vw,60px);margin:clamp(56px,6vw,90px) 0 0}
+.mbwhy h3{font:900 clamp(26px,2.8vw,44px)/1.2 "Noto Sans KR";letter-spacing:-.04em;margin:0 0 28px}
+.mbwhy .rw{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:16px;align-items:stretch}
+.mbwhy .rw>div{border-top:1px solid #444;padding-top:16px}.mbwhy .rw .hl{border-top:3px solid #fff}
+.mbwhy small{font:800 13px "Noto Sans KR";color:#9a9a9a}.mbwhy .hl small{color:#fff}
+.mbwhy p{margin:8px 0 0;color:#d6d6d6;font-weight:500;line-height:1.75}.mbwhy .hl p{color:#fff;font-weight:700}
+.mbwhy i{font:900 26px "Inter Tight";font-style:normal;align-self:center;color:#777}
+@media(max-width:980px){.mbch{grid-template-columns:1fr 1fr}.mbflow,.mbwhy .rw{grid-template-columns:1fr}.mbflow .ar,.mbwhy i{transform:rotate(90deg);justify-self:center}.mbdx{grid-template-columns:1fr 1fr}.mbdx>div:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:560px){.mbdx{grid-template-columns:1fr}.mbdx>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
 .why4{grid-template-columns:repeat(4,minmax(0,1fr))}.why .dot2{width:56px;height:56px;border-radius:14px;margin-bottom:18px;display:block}
 .svh{display:flex;align-items:center;gap:10px;margin-bottom:12px}.svh img{width:38px;height:38px;border-radius:10px;box-shadow:0 0 0 1px #e6e6e6}.svh .tag{margin:0}
 .svwhy{margin:10px 0 0;font-size:17px;line-height:1.75;font-weight:500;color:var(--ink)}.svwhy b{display:block;font-size:13px;letter-spacing:.06em;color:var(--mute);font-weight:700;margin-bottom:2px}
@@ -361,25 +388,47 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
   <div><img class="dot2" src="img/ch-kakao.svg" alt=""><b>다시 와야 남습니다</b><p>매출을 지키는 건 단골입니다. 카카오 알림이 재방문을 만듭니다.</p></div>
   <div><img class="dot2" src="img/logo-matebuddy.svg" alt=""><b>혼자선 어렵습니다</b><p>매장 운영과 온라인을 동시에 꾸준히 하기 어렵습니다. 그래서 메이트버디가 맡습니다.</p></div>
 </div>
-<p class="eyebrow">Services</p>
-<div class="shead" style="margin-bottom:30px"><h2 class="disp">What We Do<br>For Your Shop.</h2><p class="lede">손님이 매장을 찾는 채널, 메이트버디가 함께 운영합니다.</p></div>
-<div class="svcl">
- <div class="sv"><small>01</small><div><div class="svh"><img src="img/ch-naver.svg" alt="네이버"></div><h4>스마트스토어 상품 등록</h4><p class="svwhy"><b>왜 필요한가요?</b>매장 문이 닫힌 시간에도 온라인에서 판매되고, 네이버 쇼핑 검색에 매장 상품이 노출됩니다.</p><p class="svlab">메이트버디가 하는 일</p><ul><li>상품 사진 정리 · 상세페이지 제작</li><li>검색에 맞춘 상품명 · 키워드 작성</li><li>스토어 신규 개설 또는 기존 스토어 연결</li></ul><p class="svask"><b>사장님은</b>제품 사진과 가격만 보내주세요.</p></div>
-  <div class="scr"><span class="chl"><img src="img/ch-naver.svg" alt="">네이버 스마트스토어</span><div class="ph-ui"><div class="top"><img class="dot2" src="img/ch-naver.svg" alt="">스마트스토어</div><div class="img"></div><div style="margin-top:8px;font-weight:700">패턴 퍼터 그립 · 미드사이즈</div><div style="font-weight:900;font-size:15px">39,000원</div><div class="btn">구매하기</div></div></div></div>
- 
- <div class="sv"><small>02</small><div><div class="svh"><img src="img/ch-naver.svg" alt="네이버"></div><h4>네이버 블로그 포스팅</h4><p class="svwhy"><b>왜 필요한가요?</b>‘지역명 + 골프샵’을 검색했을 때 먼저 보이는 매장이 손님에게 선택받습니다.</p><p class="svlab">메이트버디가 하는 일</p><ul><li>그립·샤프트 교체 후기, 신제품, 시즌 글 작성</li><li>지역 키워드를 넣어 동네 손님 유입</li><li>바로 올릴 수 있는 완성본으로 전달</li></ul><p class="svask"><b>사장님은</b>작업 사진 몇 장이면 충분합니다.</p></div>
-  <div class="scr"><span class="chl"><img src="img/ch-naver.svg" alt="">네이버 블로그</span><div class="ph-ui"><div class="top"><img class="dot2" src="img/ch-naver.svg" alt="">블로그 글 미리보기</div><div style="font-weight:700;font-size:13px">○○동 골프샵 | 퍼터 그립 교체 후기</div><div class="ln m"></div><div class="img" style="height:64px;background:#dcdcdc"></div><div class="ln"></div><div class="ln"></div><div class="ln s"></div><div class="btn">글 복사하기</div></div></div></div>
- 
- <div class="sv"><small>03</small><div><div class="svh"><img src="img/ch-daangn.svg" alt="당근"></div><h4>당근 동네 소식 · 쿠폰</h4><p class="svwhy"><b>왜 필요한가요?</b>우리 매장 반경의 이웃에게 직접 닿는, 가장 가까운 홍보 채널입니다.</p><p class="svlab">메이트버디가 하는 일</p><ul><li>비즈프로필 소식 글 작성</li><li>방문을 부르는 할인 쿠폰 문구</li><li>신상품 입고 · 이벤트 소식</li></ul><p class="svask"><b>사장님은</b>할인이나 이벤트 내용만 알려주세요.</p></div>
-  <div class="scr"><span class="chl"><img src="img/ch-daangn.svg" alt="">당근 비즈니스</span><div class="ph-ui"><div class="top"><img class="dot2" src="img/ch-daangn.svg" alt="">동네 소식</div><div style="font-weight:700">이번 주 그립 교체 이벤트</div><div class="ln m"></div><div class="cp">쿠폰<b>그립 교체 20% 할인</b>매장 방문 시 사용</div></div></div></div>
- 
- <div class="sv"><small>04</small><div><div class="svh"><img src="img/ch-kakao.svg" alt="카카오톡"></div><h4>카카오 알림톡 단골 관리</h4><p class="svwhy"><b>왜 필요한가요?</b>한 번 온 손님이 다시 오도록. 새 손님을 찾는 것보다 단골을 지키는 것이 매출에 오래 남습니다.</p><p class="svlab">메이트버디가 하는 일</p><ul><li>그립 교체 주기 알림</li><li>신상품 · 할인 안내 메시지</li><li>광고 수신에 동의한 고객에게만 발송</li></ul><p class="svask"><b>사장님은</b>안내할 소식만 정해주세요.</p></div>
-  <div class="scr"><span class="chl"><img src="img/ch-kakao.svg" alt="">카카오톡 채널</span><div class="ph-ui"><div class="top"><img class="dot2" src="img/ch-kakao.svg" alt="">알림톡</div><div class="bub"><b>○○골프 안내</b><br>회원님, 마지막 그립 교체 후 6개월이 지났어요. 이번 달 방문 시 교체 공임을 할인해 드려요.</div></div></div></div>
- 
- <div class="sv"><small>05</small><div><div class="svh"><img src="img/logo-matebuddy.svg" alt="메이트버디"></div><h4>QR 멤버십 · 통합 관리</h4><p class="svwhy"><b>왜 필요한가요?</b>고객 정보가 쌓이면 매장의 자산이 됩니다. 모든 채널의 진행 상황도 한곳에서 확인합니다.</p><p class="svlab">메이트버디가 하는 일</p><ul><li>매장 QR로 손님이 직접 회원 가입</li><li>매장별 고객 정보 · 수신 동의 이력 관리</li><li>PC · 모바일 관리 화면에서 진행 현황 확인</li></ul><p class="svask"><b>사장님은</b>매장에 QR만 두시면 됩니다.</p></div>
-  <div class="scr"><span class="chl"><img src="img/logo-matebuddy.svg" alt="">MateBuddy</span><div class="ph-ui" style="text-align:center"><div class="top" style="justify-content:center"><img class="dot2" src="img/logo-matebuddy.svg" alt="">멤버십 가입</div><img class="qrimg" src="img/qr-matebuddy.svg" alt="메이트버디 소개 페이지 QR 코드"><div style="font-weight:700">QR을 찍고 회원 가입</div><div style="color:#767676">교체 주기 알림 · 회원 할인</div></div></div></div>
- 
+<p class="eyebrow" style="margin-bottom:6px">One System</p>
+<div class="shead tightb"><h2 class="disp" style="line-height:1.15">매장과 온라인, 데이터를<br>하나로 잇는 시스템.</h2><p class="lede" style="font-size:16px;font-weight:600;color:var(--ink)">메이트버디는 글을 대신 써주는 대행 서비스가 아닙니다.<br>매장 운영 기록이 온라인 판매·홍보로 이어지고, 쌓인 데이터가 내 샵의 진단으로 돌아오는 골프샵 전용 운영 시스템입니다.</p></div>
+
+<div class="mbch" aria-label="연결 채널">
+  <div><img src="img/ch-naver.svg" alt=""><b>네이버</b><span>스마트스토어 · 블로그</span></div>
+  <div><img src="img/ch-daangn.svg" alt=""><b>당근</b><span>비즈프로필 · 동네 소식</span></div>
+  <div><img src="img/ch-kakao.svg" alt=""><b>카카오톡</b><span>채널 · 알림톡</span></div>
+  <div><img src="img/logo-matebuddy.svg" alt=""><b>MateBuddy</b><span>QR 멤버십 · 통합 관리</span></div>
 </div>
+
+<div class="mbflow">
+  <div class="fl"><small>01 · STORE</small><h4>매장 운영</h4><p>매일 하는 일을 기록하면 그대로 데이터가 됩니다.</p>
+    <ul><li>상품·재고·바코드 관리</li><li>판매(POS)·환불·외상</li><li>AI 거래명세서 매입 입력</li><li>고객 관리 · QR 멤버십</li><li>골프 피팅 기록·보고서 공유</li></ul></div>
+  <i class="ar" aria-hidden="true">→</i>
+  <div class="fl"><small>02 · ONLINE</small><h4>온라인 운영</h4><p>매장의 상품과 소식이 손님이 있는 채널로 나갑니다.</p>
+    <ul><li>스마트스토어 상품 등록·주문</li><li>네이버 블로그 포스팅</li><li>당근 동네 소식·쿠폰</li><li>카카오 알림톡 단골 관리</li><li>AI 홍보 문구 · 브랜드 위탁 판매</li></ul></div>
+  <i class="ar" aria-hidden="true">→</i>
+  <div class="fl dk"><small>03 · DATA</small><h4>내 샵 진단</h4><p>쌓인 데이터로 우리 매장의 상태를 숫자로 봅니다.</p>
+    <ul><li>매출·마진 흐름 리포트</li><li>잘 팔리는 상품 · 잠자는 재고</li><li>고객 재방문 · 교체 주기</li><li>채널별 주문·정산 현황</li><li>엑셀 내보내기 · 알림 센터</li></ul></div>
+</div>
+<div class="mbbuddy"><img src="img/logo-matebuddy.svg" alt=""><div><b>AI 비서 Buddy</b><p>“이번 달 재고가 가장 오래 머문 상품은?”처럼 물어보면 데이터로 답하고, 발송·환불·재고 조정 같은 중요한 일은 사장님 승인 후에만 실행합니다.</p></div></div>
+
+<p class="eyebrow" style="margin:clamp(56px,6vw,90px) 0 6px">Shop Diagnosis</p>
+<div class="shead tightb"><h2 class="disp" style="line-height:1.15">감이 아니라<br>데이터로 보는 내 샵.</h2><p class="lede" style="font-size:16px;font-weight:600;color:var(--ink)">무엇이 팔리고, 무엇이 남고, 누가 다시 오는지.<br>매일의 기록이 쌓이면 메이트버디가 우리 매장의 상태를 진단합니다.</p></div>
+<div class="mbdx">
+  <div><strong>매출</strong><b>어디서 벌고 있는지</b><p>기간·상품·채널별 매출과 마진을 한 화면에서 비교해, 힘을 줄 곳을 찾습니다.</p></div>
+  <div><strong>재고</strong><b>무엇이 잠자고 있는지</b><p>오래 머문 재고와 빠르게 소진되는 상품을 구분해 발주와 할인 시점을 정합니다.</p></div>
+  <div><strong>고객</strong><b>누가 다시 오는지</b><p>재방문 고객과 그립 교체 주기를 파악해, 필요한 손님에게 필요한 때 알림을 보냅니다.</p></div>
+  <div><strong>온라인</strong><b>어떤 채널이 통하는지</b><p>스마트스토어 주문, 위탁 판매 정산까지 채널별 성과를 확인하고 다음 운영에 반영합니다.</p></div>
+</div>
+
+<div class="mbwhy">
+  <p class="eyebrow" style="color:#9aa;margin-bottom:10px">Why MateBuddy</p>
+  <h3>왜 메이트버디여야 할까요?</h3>
+  <div class="rw"><div><small>지금</small><p>매장, 스마트스토어, 블로그, 당근, 카카오가 모두 따로 움직입니다. 기록은 흩어지고, 온라인은 바쁠 때마다 멈춥니다.</p></div>
+  <i aria-hidden="true">→</i>
+  <div><small>메이트버디</small><p>매장 기록 하나로 온라인 운영과 고객 관리가 이어지고, 메이트버디 팀이 매달 꾸준히 운영합니다.</p></div>
+  <i aria-hidden="true">→</i>
+  <div class="hl"><small>결과</small><p>손님이 찾는 매장, 다시 오는 단골, 숫자로 판단하는 사장님. 사장님은 매장과 손님에게 집중합니다.</p></div></div>
+</div>
+
 <p class="eyebrow" style="margin-top:clamp(56px,6vw,90px)">How It Works</p>
 <div class="steps" style="margin-bottom:clamp(56px,6vw,90px)">
   <div><b>STEP 01</b><h5>상담</h5><p>매장 상황과 필요한 서비스를 확인합니다.</p></div>
@@ -389,7 +438,7 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 </div>
 <p class="eyebrow">Coming Next</p>
 <div class="next" style="margin-bottom:clamp(56px,6vw,90px)">
-  <div><b>골프 피팅 기록</b><p>고객별 피팅 결과를 기록하고, 보고서로 깔끔하게 공유할 수 있도록 준비하고 있습니다.</p></div>
+  <div><b>스마트스토어 자동 연동</b><p>주문 수집과 송장 반영을 네이버 공식 API로 자동화하는 연결을 준비하고 있습니다.</p></div>
   <div><b>브랜드 신상품 소식</b><p>여러 브랜드의 신상품을 관리 화면에서 한눈에 확인할 수 있도록 준비하고 있습니다.</p></div>
 </div>
 </div>
