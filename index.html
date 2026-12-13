@@ -475,6 +475,16 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 .ra .btn.d{background:var(--s9);color:#fff}.ra .btn.d:hover{background:var(--s7)}
 .ra .ic{width:22px;height:22px;flex:none}
 /* hero */
+.rah.full{background:#0B1220 url(img/ra-kit.jpg) 62% center/cover no-repeat;min-height:clamp(560px,48vw,760px);display:flex;align-items:center}
+.rah.full::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,14,26,.94) 0%,rgba(9,14,26,.82) 32%,rgba(9,14,26,.35) 58%,rgba(9,14,26,.05) 80%),linear-gradient(0deg,rgba(9,14,26,.55),transparent 35%);z-index:0}
+.rah.full::after{display:none}
+.rah.full .w{grid-template-columns:minmax(0,640px);width:100%;box-sizing:border-box}
+.rah.full h2,.rah.full p.sub,.rah.full .crumb{text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.rah.full p.sub{color:#E2E8F0}
+.rah.full .ralogo{filter:drop-shadow(0 6px 24px rgba(0,0,0,.6))}
+.rah.full .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}.rah.full .chips span{font:600 12px "Noto Sans KR";color:#E2E8F0;background:rgba(15,23,42,.65);border:1px solid rgba(148,163,184,.35);padding:6px 11px;border-radius:30px;backdrop-filter:blur(4px)}
+@media(max-width:700px){.rah.full{background-position:70% center;min-height:0}.rah.full::before{background:linear-gradient(180deg,rgba(9,14,26,.6),rgba(9,14,26,.88) 45%,rgba(9,14,26,.95))}}
+
 .ralogo{display:block;width:min(420px,80%);height:auto;margin-bottom:6px}
 .rav.rap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.rav.rap::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.35),transparent 30%,transparent 55%,rgba(15,23,42,.85));z-index:1}.rav.rap .tag,.rav.rap .cap{z-index:2}
 .ra .rapc .vis{background:#fff;aspect-ratio:1/1}.rapc .vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.rapc .vis.ph img{object-fit:cover}.rapc .vis em{z-index:1;background:rgba(15,23,42,.8);color:#fff;padding:5px 8px;border-radius:3px}
@@ -575,7 +585,7 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 </style>
 <div class="ra">
 <!-- ============ 1. HERO ============ -->
-<section class="rah"><div class="w">
+<section class="rah full"><div class="w">
   <div>
     <p class="crumb"><a href="#home">HOME</a> &nbsp;/&nbsp; <a href="#brand">BRAND</a> &nbsp;/&nbsp; RIPTIDE ARMORY</p>
     <span class="badge">정밀기계 관리 솔루션 <em>PRECISION MACHINERY CARE SOLUTION</em></span>
@@ -586,11 +596,9 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
       <button type="button" class="btn p" data-ra="샘플 문의">샘플 문의 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       <button type="button" class="btn s" data-ra="스포츠·유통·정밀장비 공급 문의">입점·공급 문의</button>
     </div>
+    <div class="chips"><span>총기·광학</span><span>낚시 릴</span><span>자전거 구동계</span><span>나이프·멀티툴</span><span>정밀공구</span></div>
   </div>
-  <div class="rav rap"><img src="img/ra-kit.jpg" alt="립타이드 아모리 클리닝 키트"><span class="tag">ULTIMATE CLEANING KIT</span>
-    <div class="cap"><b>Clean. Lubricate. Protect.</b><div class="chips"><span>총기·광학</span><span>낚시 릴</span><span>자전거 구동계</span><span>나이프·멀티툴</span><span>정밀공구</span></div></div>
-  </div>
-</div></section>
+  </div></section>
 
 <!-- ============ 2. HERITAGE & TECH ============ -->
 <section class="rasec"><div class="w">
