@@ -401,9 +401,9 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 .fkh img{width:100%;height:100%;object-fit:cover;display:block}
 .fkh::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.45))}
 .fkh .in{position:absolute;inset:auto 0 0 0;z-index:1;padding:0 max(3vw,18px) clamp(26px,4vw,56px);max-width:1640px;margin:0 auto}
-.fkh .crumb{color:#eee;padding:0 0 12px}.fkh .crumb a{color:#eee}
+.fkh .fkname{margin:0 0 10px;color:#fff;font:800 clamp(15px,1.3vw,20px)/1 "Inter Tight",sans-serif;letter-spacing:.06em}
 .fkh h2{color:#f0f0f0!important;font-size:clamp(40px,6.4vw,104px);line-height:.98;margin:0;max-width:14ch}
-.fkh .bd{display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:var(--or);color:var(--bk);font:700 14px "Noto Sans KR";padding:8px 14px;border-radius:30px}
+.fkh .bd{display:inline-flex;align-items:center;gap:8px;margin-top:20px;background:var(--or);color:var(--bk);font:900 clamp(15px,1.2vw,18px)/1 "Noto Sans KR";padding:12px 18px;border-radius:0;box-shadow:0 4px 18px rgba(0,0,0,.25)}
 .fkband{background:var(--or);text-align:center;padding:clamp(48px,6vw,90px) max(5vw,18px)}
 .fkband h1{font-size:clamp(40px,5.4vw,84px);margin:0 0 22px;line-height:1.05}
 .fkband p{max-width:760px;margin:0 auto;font:400 clamp(17px,1.5vw,21px)/1.75 "Noto Sans KR";color:var(--bk)}
@@ -421,21 +421,21 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 .fkrow{max-width:1640px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,70px);align-items:center;padding:clamp(20px,3vw,40px) 0}
 .fkrow:nth-child(even) .im{order:2}
 .fkrow .im img{width:100%;aspect-ratio:10/7;object-fit:cover;border-radius:22px;display:block}
-.fkrow h3{font-size:clamp(34px,4vw,62px);margin:0 0 18px;line-height:1.05}
-.fkrow p{font:400 18px/1.75 "Noto Sans KR";color:var(--bk);margin:0 0 18px;max-width:54ch}
+.fkrow h3{font-size:clamp(26px,2.6vw,42px);margin:0 0 16px;line-height:1.15;white-space:nowrap}@media(max-width:600px){.fkrow h3{white-space:normal}}
+.fkrow p{font:500 18px/1.75 "Noto Sans KR";color:var(--bk);margin:0 0 18px;max-width:none}
 .fkrow ul{margin:0;padding-left:1.2em;font:500 17px/1.8 "Noto Sans KR";color:var(--bk)}
-.fkdist{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding-block:clamp(50px,6vw,80px)}
+.fkdist{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding-block:clamp(40px,4.5vw,64px) 20px}
 .fkdist h3{font-size:clamp(24px,2.4vw,34px);font-weight:900;letter-spacing:-.04em;margin:0 0 8px}.fkdist p{margin:0;color:var(--sub);font-weight:500}
 @media(max-width:860px){.fkcards{grid-template-columns:1fr}.fkrow{grid-template-columns:1fr}.fkrow:nth-child(even) .im{order:0}}
 </style>
 <div class="fk">
 <section class="fkh"><img src="img/fk-hero.jpg" alt="고양이를 쓰다듬는 보호자"><div class="in">
-  <p class="crumb"><a href="#home">HOME</a> &nbsp;/&nbsp; <a href="#brand">BRAND</a> &nbsp;/&nbsp; FISKARS PET CARE</p>
+  <p class="fkname">FISKARS PET CARE</p>
   <h2>가장 좋은 친구에게, 가장 좋은 케어를</h2>
-  <span class="bd">INNO&amp;C 국내 단독 유통</span>
+  <span class="bd">INNO&amp;C 국내 독점 유통</span>
 </div></section>
 <section class="fkband"><h1>피스카스 펫 케어 툴</h1>
-  <p>그루밍은 반려동물을 건강하고 행복하게 지키는 중요한 일입니다. 피스카스 펫 케어 그루밍 도구가 우리 아이에게 꼭 맞는 그루밍을 완벽하게 도와드립니다.</p></section>
+  <p>그루밍은 반려동물을 건강하고 행복하게 지키는 중요한 일입니다.<br>피스카스 펫 케어 그루밍 도구가 우리 아이에게 꼭 맞는 그루밍을 완벽하게 도와 드립니다.</p></section>
 <section class="fkcards">
   <div><img src="img/fk-usp1.jpg" alt="가위로 포메라니안의 발 털을 다듬는 모습"><h3>깔끔하고<br>정확한 커팅</h3><p><b>커팅 분야 No.1.</b>정밀하게 연마한 날이 더 잘 자르고, 날카로움을 오래 유지합니다.</p></div>
   <div><img src="img/fk-usp2.jpg" alt="가위로 푸들의 털을 다듬는 모습"><h3>프리미엄<br>소재</h3><p><b>오래 쓰도록 만들었습니다.</b>세척이 쉬운 스테인리스 스틸과 튼튼한 강화 나일론 손잡이.</p></div>
@@ -443,9 +443,9 @@ a{color:inherit;text-decoration:none}html{scroll-padding-top:80px;scroll-behavio
 </section>
 <section class="fkvid"><div class="box" id="fkvbox"><a href="https://www.youtube.com/watch?v=W2JdOIpE3N8" target="_blank" rel="noopener"><div><span>▶</span><em>피스카스 펫 케어 영상 보기</em></div></a></div></section>
 <section class="fkor">
-  <div class="fkrow"><div class="im"><img src="img/fk-row1.jpg" alt="원목 테이블 위의 피스카스 펫 그루밍 가위 3종"></div><div><h3>한 번의 커트에도<br>더 많은 배려를</h3><p>가장 중요한 커트는 커팅의 기준을 세운 브랜드에 맡기세요. 반려동물의 편안함을 위해 만들고, 보호자의 자신감을 위해 디자인했습니다.</p><ul><li>털이 걸리지 않는 정밀 연마 날</li><li>날카로움이 오래가는 내구성 높은 경사날 스테인리스 스틸</li><li>정밀한 컨트롤을 위한 5포인트 그립</li></ul></div></div>
-  <div class="fkrow"><div class="im"><img src="img/fk-row2.jpg" alt="네일 클리퍼로 고양이 발톱을 자르는 모습"></div><div><h3>자신 있게<br>자르세요</h3><p>그루밍 중 가장 어렵고 긴장되는 일, 발톱 손질. 피스카스의 디자인이 해결해 드립니다.</p><ul><li>자르는 부분이 더 잘 보이는 반원형 날</li><li>빠르고 쉽게 다듬는 곡선형 파일</li></ul></div></div>
-  <div class="fkrow"><div class="im"><img src="img/fk-row3.jpg" alt="보호자가 강아지를 쓰다듬는 모습"></div><div><h3>부드러움,<br>우리의 1순위 품질</h3><p>세심한 디자인과 검증된 품질로 두껍게 엉킨 털부터 날리는 털까지 빠르게 정리하고, 우리 아이가 가장 멋지고 편안한 모습이 되도록 도와줍니다.</p><ul><li>편안함을 위해 끝을 둥글게 처리한 프리미엄 스테인리스 빗살과 브러시</li><li>빠진 털을 정리하고 마음을 진정시키는 유연한 실리콘 브리슬</li></ul></div></div>
+  <div class="fkrow"><div class="im"><img src="img/fk-row1.jpg" alt="원목 테이블 위의 피스카스 펫 그루밍 가위 3종"></div><div><h3>한 번의 커트에도 더 많은 배려를</h3><p>가장 중요한 커트는 커팅의 기준을 세운 브랜드에 맡기세요.<br>반려동물의 편안함을 위해 만들고, 보호자의 자신감을 위해 디자인했습니다.</p><ul><li>털이 걸리지 않는 정밀 연마 날</li><li>날카로움이 오래가는 내구성 높은 경사날 스테인리스 스틸</li><li>정밀한 컨트롤을 위한 5포인트 그립</li></ul></div></div>
+  <div class="fkrow"><div class="im"><img src="img/fk-row2.jpg" alt="네일 클리퍼로 고양이 발톱을 자르는 모습"></div><div><h3>자신 있게 자르세요</h3><p>그루밍 중 가장 어렵고 긴장되는 일, 발톱 손질.<br>피스카스의 디자인이 해결해 드립니다.</p><ul><li>자르는 부분이 더 잘 보이는 반원형 날</li><li>빠르고 쉽게 다듬는 곡선형 파일</li></ul></div></div>
+  <div class="fkrow"><div class="im"><img src="img/fk-row3.jpg" alt="보호자가 강아지를 쓰다듬는 모습"></div><div><h3>부드러움, 최고 수준의 품질</h3><p>세심한 디자인과 검증된 품질로 두껍게 엉킨 털부터 날리는 털까지 빠르게 정리하고,<br>우리 아이가 가장 멋지고 편안한 모습이 되도록 도와줍니다.</p><ul><li>편안함을 위해 끝을 둥글게 처리한 프리미엄 스테인리스 빗살과 브러시</li><li>빠진 털을 정리하고 마음을 진정시키는 유연한 실리콘 브리슬</li></ul></div></div>
 </section>
 </div>
 <div class="wrap">
@@ -569,7 +569,7 @@ const brands=[
   pts:[],btnOnly:true,
   feat:{eb:'Why SWEETROLLZ',h:'The SWEETROLLZ Difference.',l:'스윗롤즈가 다른 이유. 보기 좋은 그립이 잘 맞는 그립이기도 합니다.',items:[['01','Stylish Design','눈에 띄는 디자인','평범한 검정 그립 대신, 백에서 꺼내는 순간 시선을 끄는 컬러와 패턴.'],['02','High Performance','검증된 퍼포먼스','손에 착 감기는 질감과 안정적인 그립감으로 스트로크에만 집중하게 합니다.'],['03','Personalized Options','나에게 맞는 선택','미드사이즈와 스키니, 두 가지 두께와 다양한 패턴 중 내 스타일대로 고릅니다.'],['04','Long-Lasting Quality','오래가는 품질','쉽게 닳지 않는 내구성으로 라운드가 거듭되어도 처음의 느낌을 지킵니다.']]}},
 
- {id:'fiskars',img:'img/fiskars.jpg',gal:[['img/fk-row1.jpg','펫 그루밍 가위 3종']],logo:'<b class="w-fk">FISKARS</b>',name:'FISKARS PET CARE',kick:'PET CARE · EVERYDAY CONNECTION.',kr:'피스카스 펫 케어',d:'반려동물의 일상을 위한 핀란드의 디자인',
+ {id:'fiskars',img:'img/fiskars.jpg',gal:[['img/fk-p01.jpg','소프트그립 슬리커 브러쉬'],['img/fk-p02.jpg','소프트그립 디매팅 레이크'],['img/fk-p03.jpg','소프트그립 디테일링 가위'],['img/fk-p04.jpg','소프트그립 블렌딩 가위'],['img/fk-p05.jpg','소프트그립 트리밍 가위'],['img/fk-p06.jpg','네일 파일'],['img/fk-p07.jpg','소프트그립 와이드 톱니 빗'],['img/fk-p08.jpg','소프트그립 마사지 브러쉬'],['img/fk-p09.jpg','소프트그립 네일 클리퍼 스몰'],['img/fk-p10.jpg','소프트그립 네일 클리퍼 라지']],logo:'<b class="w-fk">FISKARS</b>',name:'FISKARS PET CARE',kick:'PET CARE · EVERYDAY CONNECTION.',kr:'피스카스 펫 케어',d:'반려동물의 일상을 위한 핀란드의 디자인',
   body:['피스카스(Fiskars)는 핀란드에서 시작된 디자인 브랜드입니다. 피스카스 펫 케어는 그 실용적인 디자인 철학을 반려동물의 일상으로 옮겨, 보호자와 반려동물 모두에게 편안한 케어 도구를 제안합니다.','INNO&C는 피스카스 펫 케어 제품을 국내에 단독으로 유통합니다. 판매처와 신제품 소식은 확정되는 대로 안내드리겠습니다.'],
   pts:[['CATEGORY','반려동물 케어 · 그루밍'],['ROLE','국내 단독 유통'],['CHANNEL','추후 안내']]},
  {id:'matebuddy',img:'',logo:'<span class="mbl"><img src="img/logo-matebuddy.svg" alt=""><b class="w-pa">MateBuddy</b></span>',name:'MATEBUDDY',kick:'ONLINE MATE FOR GOLF SHOPS.',kr:'메이트버디',d:'골프샵의 온라인 운영을 함께하는 파트너',
@@ -581,9 +581,9 @@ document.getElementById('brandCards').innerHTML=brands.map(b=>b.soon
  :`<a class="card" href="#brand-${b.id}"><div class="ph${b.img?'':' mb'}">${b.img?`<img src="${b.img}" alt="${b.kr}">`:mbMock}</div><div class="bar"><div class="lg">${b.logo}</div><span class="go">더보기 +</span></div><div class="meta"><h3>${b.kr}</h3></div><p>${b.d}</p></a>`).join('');
 function galHTML(b){if(b.gal&&b.mosaic)return `<section class="pf"><div class="pfh tight"><p class="eyebrow" style="margin:0">Product Portfolio</p><h3 class="disp one">${b.name} Collection.</h3></div>
   <div class="pfm">${b.gal.map((g,k)=>`<button type="button" class="pfi ${g[2]||''}" data-k="${k}" aria-label="${esc(g[1])} 크게 보기"><img src="${g[0]}" alt="${esc(g[1])}" loading="lazy"><span>${esc(g[1])}</span></button>`).join('')}</div></section>`;
-  return b.gal?`<section class="pf"><div class="pfh"><p class="eyebrow" style="margin:0">Product Portfolio</p><h3 class="disp">${b.name}<br>Collection.</h3></div>
+  return b.gal?`<section class="pf"><div class="pfh tight"><p class="eyebrow" style="margin:0">Product Portfolio</p><h3 class="disp one">${b.name} Collection.</h3></div>
   <div class="pfg">${Array.from({length:Math.max(10,Math.ceil(b.gal.length/5)*5)},(_,k)=>b.gal[k]?`<button type="button" class="pfi" data-k="${k}" aria-label="${esc(b.gal[k][1])} 크게 보기"><img src="${b.gal[k][0]}" alt="${esc(b.gal[k][1])}" loading="lazy"><span>${esc(b.gal[k][1])}</span></button>`:`<div class="pfi ph0" aria-hidden="true"><em>${String(k+1).padStart(2,'0')}</em></div>`).join('')}</div>
-  <p class="pfn">빈 칸은 제품 사진이 준비되는 대로 채워집니다.</p></section>`:'';}
+  ${b.gal.length<10?'<p class="pfn">빈 칸은 제품 사진이 준비되는 대로 채워집니다.</p>':''}</section>`:'';}
 function featHTML(f){return `<section class="bfeat"><div class="pfh tight"><div><p class="eyebrow" style="margin:0 0 6px">${f.eb||''}</p><p class="bfl2">${f.l}</p></div><h3 class="disp one">${f.h}</h3></div>
   <div class="bfg">${f.items.map(x=>`<div><small>${x[0]}</small><em>${x[1]}</em><b>${x[2]}</b><p>${x[3]}</p></div>`).join('')}</div>
   ${f.stat?`<div class="bfs">${f.stat.map(x=>`<div><strong>${x[0]}</strong><span>${x[1]}</span></div>`).join('')}</div>`:''}</section>`;}
