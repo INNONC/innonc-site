@@ -56,7 +56,7 @@ HEADER = """<header class="hdr"><div class="wrap">
 </div></header>"""
 
 FOOTER = """<footer class="ftr"><div class="wrap"><span>© {y} INNO&amp;C Co., Ltd (주식회사 이노앤씨). ALL RIGHTS RESERVED.</span>
-<a href="/">innonc.com</a></div></footer>"""
+<span><a href="/">innonc.com</a> · <a href="https://www.pinsandaces.co.kr" target="_blank" rel="noopener">핀스앤에이스 공식몰</a> · <a href="https://www.sweetrollz.co.kr" target="_blank" rel="noopener">스윗롤즈 공식몰</a></span></div></footer>"""
 
 
 def list_page(posts: list[dict]) -> str:
