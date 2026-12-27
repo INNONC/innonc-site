@@ -702,7 +702,7 @@ fetch('/news/data.json').then(r=>r.json()).then(ps=>{
         <div class="row"><div><label for="ra-c">연락처 (이메일 또는 전화) <em>*</em></label><input id="ra-c" placeholder="name@company.com / 010-0000-0000"></div>
         <div><label for="ra-i">관심 라인업 / 트랙</label><select id="ra-i"><option>전체 라인업</option><option>CLP+ Graphene · Advanced Oil</option><option>Advanced Gun Cleaner</option><option>Advanced Knife Oil</option><option>Optic Glass Cleaner</option><option>Cleaning Kit &amp; Mat</option><option>Track A · 군·경·기관/복지</option><option>Track B · 스포츠·유통·정밀장비</option></select></div></div>
         <label for="ra-m">문의 내용 <em>*</em></label><textarea id="ra-m" placeholder="사용 환경, 필요 수량, 일정 등을 알려주세요."></textarea>
-        <div class="agree"><label><input type="checkbox" id="ra-agree"> <span><b>[필수]</b> 개인정보 수집·이용에 동의합니다.</span></label><details><summary>내용 보기</summary><p>수집 항목: 이름·소속·연락처(이메일 또는 전화)·문의 내용 / 이용 목적: 문의 확인과 회신 / 보유 기간: 문의 처리 완료 후 1년, 이후 파기 / 문의 내용은 메일 전송 서비스(FormSubmit)를 거쳐 INNO&amp;C 메일(info@innonc.com)로 전달됩니다. 동의하지 않으실 수 있으나, 이 경우 문의를 보내실 수 없습니다.</p></details></div>
+        <div class="agree"><label><input type="checkbox" id="ra-agree"> <span><b>[필수]</b> 개인정보 수집·이용에 동의합니다.</span></label><details><summary>내용 보기</summary><p>수집 항목: 이름·소속·연락처(이메일 또는 전화)·문의 내용 / 이용 목적: 문의 확인과 회신 / 보유 기간: 문의 처리 완료 후 1년, 이후 파기 / 문의 내용은 메일 전송 서비스(FormSubmit)를 거쳐 INNO&amp;C 담당자 메일로 전달됩니다. 동의하지 않으실 수 있으나, 이 경우 문의를 보내실 수 없습니다.</p></details></div>
         <button type="submit" class="btn d sb" id="rasend">문의 보내기</button>
       </form>
       <div class="raok" id="raok" hidden></div>
@@ -819,7 +819,7 @@ fetch('/news/data.json').then(r=>r.json()).then(ps=>{
   <form class="dlg" id="cform">
     <button type="button" class="x" id="mx" aria-label="닫기">✕</button>
     <h2 id="mt">CONTACT US</h2>
-    <p class="lede" style="font-size:16px;line-height:1.9">제안하실 내용을 작성해 보내 주세요. 문의는 INNO&amp;C 메일(info@innonc.com)로 바로 전달되며, 담당자가 확인 후 회신드립니다.</p>
+    <p class="lede" style="font-size:16px;line-height:1.9">제안하실 내용을 작성해 보내 주세요. 문의는 INNO&amp;C 담당자 메일로 바로 전달되며, 담당자가 확인 후 회신드립니다.</p>
     <label for="ctype">문의 분야</label><select id="ctype"><option>브랜드 제휴</option><option>매장 입점 및 유통</option><option>제품 및 구매처</option><option>채용</option><option>기타</option></select>
     <label for="cbrand">관심 브랜드</label><select id="cbrand"><option>전체 / 미정</option><option>PINS&amp;ACES</option><option>SWEETROLLZ</option><option>Fiskars Pet Care</option><option>Riptide Armory</option><option>MateBuddy</option></select>
     <label for="cname">이름 / 소속</label><input type="text" id="cname" placeholder="홍길동 / 회사명" autocomplete="name">
@@ -828,7 +828,7 @@ fetch('/news/data.json').then(r=>r.json()).then(ps=>{
     <label>파일 첨부 (선택)</label>
     <div class="file"><label for="cfile">파일 선택</label><input type="file" id="cfile" multiple hidden><span id="fname">선택된 파일 없음</span></div>
     <p class="hint">파일은 이름만 문의에 함께 적혀 전달됩니다. 파일 자체는 담당자 회신 메일에 답장으로 보내 주세요.</p>
-    <div class="agree"><label><input type="checkbox" id="cagree"> <span><b>[필수]</b> 개인정보 수집·이용에 동의합니다.</span></label><details><summary>내용 보기</summary><p>수집 항목: 이름·소속·연락처(이메일 또는 전화)·문의 내용 / 이용 목적: 문의 확인과 회신 / 보유 기간: 문의 처리 완료 후 1년, 이후 파기 / 문의 내용은 메일 전송 서비스(FormSubmit)를 거쳐 INNO&amp;C 메일(info@innonc.com)로 전달됩니다. 동의하지 않으실 수 있으나, 이 경우 문의를 보내실 수 없습니다.</p></details></div>
+    <div class="agree"><label><input type="checkbox" id="cagree"> <span><b>[필수]</b> 개인정보 수집·이용에 동의합니다.</span></label><details><summary>내용 보기</summary><p>수집 항목: 이름·소속·연락처(이메일 또는 전화)·문의 내용 / 이용 목적: 문의 확인과 회신 / 보유 기간: 문의 처리 완료 후 1년, 이후 파기 / 문의 내용은 메일 전송 서비스(FormSubmit)를 거쳐 INNO&amp;C 담당자 메일로 전달됩니다. 동의하지 않으실 수 있으나, 이 경우 문의를 보내실 수 없습니다.</p></details></div>
     <button class="send" type="submit" id="csend">문의 보내기</button>
     <div class="out" id="out" hidden></div>
   </form>
@@ -950,7 +950,7 @@ const faq=[
  ['INNO&C는 어떤 일을 하나요?',['해외 브랜드의 라이선싱, 브랜딩, 국내 유통을 진행합니다. 브랜드가 가진 정체성과 가치를 한국 시장에 소개하고, 고객이 브랜드를 경험할 수 있는 접점을 만들어갑니다.']],
  ['어떤 브랜드를 만나볼 수 있나요?',['미국 골프 브랜드 PINS&ACES와 SWEETROLLZ를 국내 독점 운영하고 있으며, 핀란드 브랜드 Fiskars Pet Care와 미국 정밀기계 관리 브랜드 Riptide Armory는 국내 출시를 앞두고 있습니다. 골프샵을 위한 온라인 운영 서비스 MateBuddy도 준비 중입니다.','BRAND 메뉴에서 각 브랜드를 자세히 확인할 수 있습니다.']],
  ['매장과 구매처는 어디에서 확인하나요?',['STORE 메뉴에서 스토어 리스트를 확인할 수 있습니다.','신세계백화점, 골프장 프로샵, 명품 편집샵, 로드샵 등 매장 유형을 클릭하면 지점별 주소와 지도 위치를 확인할 수 있습니다.']],
- ['브랜드 제휴나 입점 제안이 가능한가요?',['브랜드 제휴, 입점 및 유통 관련 제안 내용을 준비해 주세요.','‘CONTACT US’에서 관심 브랜드와 제안 내용을 작성해 보내 주시면 INNO&C 메일(info@innonc.com)로 바로 전달됩니다.','담당자가 확인 후 남겨 주신 이메일로 회신드립니다.']]];
+ ['브랜드 제휴나 입점 제안이 가능한가요?',['브랜드 제휴, 입점 및 유통 관련 제안 내용을 준비해 주세요.','‘CONTACT US’에서 관심 브랜드와 제안 내용을 작성해 보내 주시면 INNO&C 담당자에게 바로 전달됩니다.','담당자가 확인 후 남겨 주신 이메일로 회신드립니다.']]];
 document.getElementById('faq').innerHTML=faq.map((f,i)=>`<details><summary><small>0${i+1}</small>${esc(f[0])}</summary><div class="ans">${f[1].map(p=>`<p>${esc(p)}</p>`).join('')}</div></details>`).join('');
 
 const partners=[['<img src="img/logo-shinsegae.svg" alt="SHINSEGAE 신세계">','신세계','l-img l-ss2','협업 분야와 브랜드 관련 상세 정보는 순차적으로 안내할 예정입니다.'],['<img src="img/logo-golfzonmarket.png" alt="GOLFZON MARKET">','골프존','l-img l-gz2','골프 분야의 협업 및 브랜드 관련 상세 정보는 순차적으로 안내할 예정입니다.'],['GDX','gdx','l-txt l-gdx2','협업 분야와 브랜드 관련 상세 정보는 순차적으로 안내할 예정입니다.'],['XEREX SPORTS','제렉스스포츠','l-txt l-xe','스포츠 분야의 협업 및 브랜드 관련 상세 정보는 순차적으로 안내할 예정입니다.'],['한스클럽하우스','한스클럽하우스','l-txt l-kr','협업 분야와 브랜드 관련 상세 정보는 순차적으로 안내할 예정입니다.'],['<img src="img/logo-armadio.png" alt="ARMADIO">','아르마디오','l-img l-arm2','명품 편집샵 분야의 협업 및 브랜드 관련 상세 정보는 순차적으로 안내할 예정입니다.']];
@@ -995,14 +995,14 @@ const RA_LINEUP=[
     const sent=await sendInquiry('[INNO&C 홈페이지] Riptide Armory '+raType+' - '+v('ra-o'),[...rows,['개인정보 동의','동의함']],/@/.test(v('ra-c'))?v('ra-c'):'');
     sb.disabled=false;sb.textContent='문의 보내기';
     if(!sent){f.insertAdjacentHTML('beforeend',`<p class="msg">${MAIL_FAIL}</p>`);return;}
-    ok.innerHTML=`<h4>문의가 접수되었습니다</h4><dl>${rows.map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl><p>INNO&amp;C 메일(info@innonc.com)로 전달되었어요. 담당자가 확인 후 남겨 주신 연락처로 회신드립니다.</p><button type="button" class="btn d" id="raedit">새 문의 작성</button>`;
+    ok.innerHTML=`<h4>문의가 접수되었습니다</h4><dl>${rows.map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl><p>INNO&amp;C 담당자에게 전달되었어요. 담당자가 확인 후 남겨 주신 연락처로 회신드립니다.</p><button type="button" class="btn d" id="raedit">새 문의 작성</button>`;
     f.hidden=true;ok.hidden=false;document.getElementById('raedit').onclick=()=>{f.reset();setType(raType);ok.hidden=true;f.hidden=false;};
   });
   if(RA_YT_ID&&canEmbed)document.getElementById('ravbox').innerHTML=`<iframe title="Riptide Armory 데모 영상" src="https://www.youtube.com/embed/${RA_YT_ID}?rel=0" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
 })();
 
 /* 문의 메일 전송: GitHub Pages(서버 없음) → FormSubmit 중계 → info@innonc.com. 주소는 여기 한 곳만 바꾸면 됨 */
-const MAIL_TO='info@innonc.com',MAIL_ENDPOINT='https://formsubmit.co/ajax/'+MAIL_TO;
+const MAIL_TO='kevin@innonc.com',MAIL_ENDPOINT='https://formsubmit.co/ajax/'+MAIL_TO;
 async function sendInquiry(subject,rows,replyTo){
   const body={_subject:subject,_template:'table',_captcha:'false'};
   rows.forEach(r=>body[r[0]]=r[1]);if(replyTo&&/@/.test(replyTo))body._replyto=replyTo;
@@ -1011,7 +1011,7 @@ async function sendInquiry(subject,rows,replyTo){
     const j=await r.json().catch(()=>({}));return r.ok&&String(j.success)!=='false';}
   catch(e){return false;}finally{clearTimeout(t);}
 }
-const MAIL_FAIL='전송하지 못했어요. 잠시 후 다시 시도하시거나 info@innonc.com 으로 직접 메일을 보내 주세요.';
+const MAIL_FAIL='전송하지 못했어요. 잠시 후 다시 시도하시거나 kevin@innonc.com 으로 직접 메일을 보내 주세요.';
 const views={home:document.getElementById('v-home'),partners:document.getElementById('v-partners'),career:document.getElementById('v-career'),brandpage:document.getElementById('v-brandpage'),storepage:document.getElementById('v-storepage'),mb:document.getElementById('v-mb'),fk:document.getElementById('v-fk'),ra:document.getElementById('v-ra')};
 const nav=document.getElementById('nav');
 function route(){
@@ -1064,7 +1064,7 @@ document.getElementById('cform').addEventListener('submit',async e=>{
   const sent=await sendInquiry('[INNO&C 홈페이지 문의] '+g('ctype')+' / '+g('cbrand'),rows,g('cmail').trim());
   btn.disabled=false;btn.textContent='문의 보내기';out.hidden=false;
   if(!sent){out.classList.add('bad');out.textContent=MAIL_FAIL;return;}
-  out.textContent='문의가 접수되었습니다.\nINNO&C 메일(info@innonc.com)로 전달되었어요. 담당자가 확인 후 '+g('cmail').trim()+' 로 회신드립니다.';
+  out.textContent='문의가 접수되었습니다.\nINNO&C 담당자에게 전달되었어요. 담당자가 확인 후 '+g('cmail').trim()+' 로 회신드립니다.';
   document.getElementById('cform').reset();box.classList.remove('err');document.getElementById('fname').textContent='선택된 파일 없음';
 });
 }
