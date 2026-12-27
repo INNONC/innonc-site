@@ -1006,7 +1006,7 @@ const MAIL_TO='info@innonc.com',MAIL_ENDPOINT='https://formsubmit.co/ajax/'+MAIL
 async function sendInquiry(subject,rows,replyTo){
   const body={_subject:subject,_template:'table',_captcha:'false'};
   rows.forEach(r=>body[r[0]]=r[1]);if(replyTo&&/@/.test(replyTo))body._replyto=replyTo;
-  const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),20000);
+  const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),60000);
   try{const r=await fetch(MAIL_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body),signal:ctl.signal});
     const j=await r.json().catch(()=>({}));return r.ok&&String(j.success)!=='false';}
   catch(e){return false;}finally{clearTimeout(t);}
