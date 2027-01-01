@@ -896,7 +896,7 @@ const stores=[
   list:[['아르마디오 파주','경기 파주시 문발로 284','031-960-2402'],['아르마디오 기흥','경기 용인시 기흥구 신고매로 124','031-8036-3006'],['아르마디오 김해','경남 김해시 신문동 1414','055-900-2317']],intro:'프리미엄아울렛 내 명품 편집샵 아르마디오에서 만나보세요.'},
  {id:'road',en:'Road Shop',kr:'로드샵',d:'한스클럽하우스 2개점 · 빅스골프',
   list:[['한스클럽하우스 강남점','서울 강남구 언주로 626 논현로얄팰리스 B102호',''],['한스클럽하우스 분당점','경기 성남시 분당구 새마을로 255 그린피아 골프연습장 2층',''],['빅스골프 도곡','서울 강남구 도곡로 146','0507-1400-1297']],intro:'가까운 골프 로드샵에서 만나보세요.'}];
-document.getElementById('stores').innerHTML=stores.map(c=>`<a class="st" href="#store-${c.id}"><div class="tile"${c.bg?` style="background:${c.bg}"`:''}><small>${c.list.length?String(c.list.length).padStart(2,'0')+(c.list.length>1?' LOCATIONS':' LOCATION'):'COMING SOON'}</small>${c.logo?`<img class="lg" src="${c.logo}" alt="${esc(c.kr)}">`:`<b>${c.en}</b>`}<span class="n">${c.list.length?String(c.list.length).padStart(2,'0'):'··'}</span></div><h3>${esc(c.kr)}</h3><p>${c.d}</p></a>`).join('');
+document.getElementById('stores').innerHTML=stores.map(c=>`<a class="st" href="#store-${c.id}"><div class="tile"${c.bg?` style="background:${c.bg}"`:''}><small>${c.list.length?String(c.list.length).padStart(2,'0')+(c.list.length>1?' LOCATIONS':' LOCATION'):'COMING SOON'}</small>${c.logo?`<img class="lg" src="${c.logo}" alt="${esc(c.kr)}">`:`<b>${c.en}</b>`}<span class="n">${c.list.length?String(c.list.length).padStart(2,'0'):'··'}</span></div><div class="stb"><h3>${esc(c.kr)}</h3><p>${c.d}</p></div></a>`).join('');
 const enc=encodeURIComponent;
 const mapLinks=(name,addr,i)=>addr&&!addr.includes('예정')?`<div class="mp">${i!=null?`<button type="button" data-pin="${i}">지도에서 위치 보기</button>`:''}<a href="https://map.naver.com/p/search/${enc(name.replace(/^골프존마켓 /,'골프존마켓 ')+' '+gq(addr))}" target="_blank" rel="noopener">네이버 지도 열기 ↗</a></div>`:'';
 const canEmbed=/^https?:$/.test(location.protocol)&&!/claude|anthropic|usercontent/.test(location.hostname);
@@ -1092,6 +1092,13 @@ document.getElementById('cform').addEventListener('submit',async e=>{
 .fb{padding-top:8px}.fb .logo img{height:36px;display:block}.fb .r{font-size:13px}
 @media(max-width:820px){.qa{gap:18px}}
 @media(max-width:600px){.fb{gap:8px}.fb .r{gap:16px}}
+/* 이슈 #2 NC 8280251064 스토어 박스: 타일+하단 한 박스, 하단 한 줄 */
+.st{border:1.5px solid var(--ink);background:#fff}
+.st .stb{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:14px 18px;border-top:1.5px solid var(--ink)}
+.st .stb h3{margin:0;font-size:18px;font-weight:700;white-space:nowrap;flex:none}
+.st .stb p{margin:0;text-align:right;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.st:hover .stb{background:var(--gray)}
+@media(max-width:600px){.stores{grid-template-columns:1fr;gap:12px}.st .tile{aspect-ratio:21/9;padding:16px}.st .stb{padding:11px 14px}.st .stb h3{font-size:16px}.st .stb p{font-size:13px}}
 </style>
 </body>
 </html>
