@@ -38,10 +38,6 @@ HEAD_COMMON = """<meta charset="utf-8">
 *{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:16px/1.8 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(3vw,18px)}
-.hdr{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
-.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
-.hdr img{height:46px;display:block}.hdr nav{display:flex;gap:28px;font-size:17px}.hdr nav a:hover{text-decoration:underline;text-underline-offset:6px}
-@media(max-width:640px){.hdr img{height:34px}.hdr nav{gap:16px;font-size:15px}}
 .disp{font-family:"Inter Tight","Noto Sans KR",sans-serif;font-weight:900;letter-spacing:-.04em;line-height:.95;text-transform:uppercase;margin:0}
 .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:var(--mute);margin:0 0 14px}
 .tag{display:inline-block;background:var(--ink);color:#fff;font-size:12px;letter-spacing:.12em;padding:3px 10px;font-weight:700}
@@ -49,10 +45,18 @@ a{color:inherit;text-decoration:none}
 .pill:hover{background:var(--ink);color:#fff}
 </style>"""
 
-HEADER = """<header class="hdr"><div class="wrap">
-  <a href="/" aria-label="INNO&amp;C 홈"><img src="/img/logo-primary-black.svg" alt="INNO&amp;C — Innovation &amp; Creative"></a>
-  <nav><a href="/#about">ABOUT</a><a href="/#brand">BRAND</a><a href="/news/">NEWS</a><a href="/#qa">Q&amp;A</a></nav>
-</div></header>"""
+def build_header() -> str:
+    """홈(index.html) 상단 메뉴를 그대로 가져와 뉴스 페이지에 쓴다."""
+    src = (ROOT / "index.html").read_text(encoding="utf-8")
+    m = re.search(r'(<style>(?:(?!</style>).)*?\.hdr\{.*?</style>)\s*(<header class="hdr">.*?</header>)', src, re.S)
+    css, html_ = m.group(1), m.group(2)
+    html_ = html_.replace('href="#home"', 'href="/"').replace('href="#', 'href="/#').replace('src="img/', 'src="/img/')
+    html_ = html_.replace('<button class="cta" data-contact>', '<a class="cta" href="/#qa">').replace('<span class="circ">↗</span></button>', '<span class="circ">↗</span></a>')
+    js = "<script>document.getElementById('burger').onclick=()=>document.getElementById('nav').classList.toggle('open')</script>"
+    return f"{css}\n<style>.hdr .wrap{{max-width:1640px}}.nav a.cta{{color:inherit;font-size:16px;letter-spacing:.04em;padding:1px 6px}}.nav a.cta:hover{{text-decoration:none}}</style>\n{html_}\n{js}"
+
+
+HEADER = build_header()
 
 FOOTER_KEYS = (".ftr", ".info", ".fb")
 
@@ -98,7 +102,7 @@ def build_footer() -> str:
     html_ = re.sub(r"<style[^>]*>.*?</style>", "", html_, flags=re.S)
     html_ = html_.replace('href="#home"', 'href="/"').replace('href="#', 'href="/#').replace('src="img/', 'src="/img/')
     html_ = re.sub(r"\s*data-contact(=\"[^\"]*\")?", "", html_)
-    extra = ".ftr{margin-top:80px;line-height:1.7}.ftr .wrap{max-width:1640px}.ftr .disp{line-height:.92}"
+    extra = ".ftr{margin-top:80px;line-height:1.7}.ftr .wrap{max-width:1640px}"
     return f"<style>{rules}\n{extra}</style>\n{html_}"
 
 
