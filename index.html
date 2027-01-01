@@ -1142,6 +1142,11 @@ document.getElementById('cform').addEventListener('submit',async e=>{
  .shead .lede{line-height:1.7}
 }
 .shd .pill{white-space:nowrap;height:46px;min-height:0;line-height:1;align-items:center}@media(max-width:820px){.shd .pill{height:40px}}
+/* 이슈 #2 NC 8282531989: 회사정보 아래 이중선 → 한 줄, NEWS 전체 보기 버튼을 아래 라인 위에 */
+.ftr .family{border-top:0!important;margin-top:0!important}
+.newsx .shd{border-bottom:1.5px solid var(--ink);padding-bottom:12px;margin-bottom:12px}
+.newsx .shd .pill{margin-bottom:-12px}
+.newsx .ncard{border-top:0;padding-top:0}
 </style>
 </body>
 </html>
