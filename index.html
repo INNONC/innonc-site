@@ -205,12 +205,6 @@ fetch('/news/data.json').then(r=>r.json()).then(ps=>{
   document.getElementById('nlist').innerHTML=ps.slice(0,3).map(p=>`<a class="ncard" href="/news/${e(p.slug)}/"><div class="m"><b>${e(p.category)}</b>${e(p.date.replace(/-/g,'.'))}${p.source?' · '+e(p.source):''}</div><h3>${e(p.title)}</h3><p>${e(p.summary)}</p></a>`).join('');
 }).catch(()=>{});
 </script>
-<section class="join"><div class="wrap shd">
-  <div class="t"><p class="eyebrow">Career / Join Us</p><h2>다음 가능성을, 함께.</h2></div>
-  <p class="c">브랜드와 사람을 연결하는 일. 새로운 시각을 가진 당신을 기다립니다.</p>
-  <a class="pill" href="#career">채용 안내 <span>↗</span></a>
-</div></section>
-
 <style>
 .qa{display:grid;grid-template-columns:1fr 1.15fr;gap:5vw;padding-block:clamp(60px,6vw,90px)}
 .qa h2{font-size:clamp(56px,5.6vw,90px);margin-bottom:30px}
@@ -641,7 +635,7 @@ fetch('/news/data.json').then(r=>r.json()).then(ps=>{
   <p class="crumb"><a href="#home">HOME</a> &nbsp;/&nbsp; <a href="#brand">BRAND</a> &nbsp;/&nbsp; RIPTIDE ARMORY</p>
   <span class="badge">PRECISION MACHINERY CARE SOLUTION<b>정밀기계 관리 솔루션 · 국내 출시 예정</b></span>
   <div style="margin:0"><img src="img/ra-logo.png" alt="RIPTIDE" class="ralogo"><span class="arm">ARMORY</span></div>
-  <h2>정밀 가동부와 장비의 컨디션을 지키는 그래핀 케어 솔루션</h2>
+  <h2>정밀 가동부와 장비를 위한 케어 솔루션</h2>
   <p class="sub">총기·광학부터 구동계·릴·정밀공구까지. 마찰과 부식·오염을 줄이는 정밀 유지보수 솔루션, 립타이드 아모리의 국내 공급을 INNO&amp;C가 준비하고 있습니다.</p>
   <div class="cta"><button type="button" class="btn p" data-ra="샘플 문의">샘플 문의 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button type="button" class="btn s" data-ra="스포츠·유통·정밀장비 공급 문의">입점·공급 문의</button></div>
 </div></div></section>
@@ -851,7 +845,7 @@ const brands=[
  {id:'fiskars',st:'출시 예정',img:'img/fiskars.jpg',gal:[['img/fk-p01.jpg','슬리커 브러쉬','','img/fk-d01.jpg'],['img/fk-p02.jpg','디매팅 레이크','','img/fk-d02.jpg'],['img/fk-p03.jpg','디테일링 가위','','img/fk-d03.jpg'],['img/fk-p04.jpg','블렌딩 가위','','img/fk-d04.jpg'],['img/fk-p05.jpg','트리밍 가위','','img/fk-d05.jpg'],['img/fk-p06.jpg','네일 파일','','img/fk-d06.jpg'],['img/fk-p07.jpg','와이드 톱니 빗','','img/fk-d07.jpg'],['img/fk-p08.jpg','마사지 브러쉬','','img/fk-d08.jpg'],['img/fk-p09.jpg','네일 클리퍼 스몰','','img/fk-d09.jpg'],['img/fk-p10.jpg','네일 클리퍼 라지','','img/fk-d10.jpg']],logo:'<b class="w-fk">FISKARS</b>',name:'FISKARS PET CARE',kick:'PET CARE · EVERYDAY CONNECTION.',kr:'피스카스 펫 케어',d:'반려동물의 일상을 위한 핀란드의 디자인',
   body:['피스카스(Fiskars)는 핀란드에서 시작된 디자인 브랜드입니다. 피스카스 펫 케어는 그 실용적인 디자인 철학을 반려동물의 일상으로 옮겨, 보호자와 반려동물 모두에게 편안한 케어 도구를 제안합니다.','INNO&C는 피스카스 펫 케어 제품을 국내에 단독으로 유통합니다. 판매처와 신제품 소식은 확정되는 대로 안내드리겠습니다.'],
   pts:[['CATEGORY','반려동물 케어 · 그루밍'],['STATUS','국내 출시 예정'],['CHANNEL','추후 안내']]},
- {id:'riptide',st:'출시 예정',img:'img/ra-cover.jpg',logo:'<img src="img/ra-logo.png" alt="RIPTIDE ARMORY 로고" class="ralg">',name:'RIPTIDE ARMORY',kick:'PRECISION MACHINERY CARE.',kr:'립타이드 아모리',d:'정밀 가동부와 장비를 위한 그래핀 케어 솔루션',body:[],pts:[]},
+ {id:'riptide',st:'출시 예정',img:'img/ra-cover.jpg',logo:'<img src="img/ra-logo.png" alt="RIPTIDE ARMORY 로고" class="ralg">',name:'RIPTIDE ARMORY',kick:'PRECISION MACHINERY CARE.',kr:'립타이드 아모리',d:'정밀 가동부와 장비를 위한 케어 솔루션',body:[],pts:[]},
  {id:'matebuddy',st:'준비 중',img:'',logo:'<span class="mbl"><img src="img/logo-matebuddy.svg" alt=""><b class="w-pa">MateBuddy</b></span>',name:'MATEBUDDY',kick:'ONLINE MATE FOR GOLF SHOPS.',kr:'메이트버디',d:'골프샵의 온라인 운영을 함께하는 파트너',
   body:['메이트버디(MateBuddy)는 INNO&C가 만든 골프샵 온라인 운영 서비스입니다. 매장 운영으로 바쁜 사장님을 대신해 스마트스토어 상품 등록, 블로그 포스팅, 당근 소식, 고객 알림톡까지 온라인 업무를 함께합니다.','“이제 오프라인 고객에게 집중하세요.” 메이트버디는 골프샵이 매장 본연의 일에 집중할 수 있도록 온라인의 빈자리를 채웁니다.'],
   pts:[['SERVICE','스마트스토어 · 블로그 · 당근 · 알림톡'],['FOR','골프용품샵 · 피팅샵'],['TYPE','온라인 운영 대행']]}];
@@ -1153,6 +1147,12 @@ document.getElementById('cform').addEventListener('submit',async e=>{
 .join .wrap.shd{padding-bottom:14px}
 #brand .shead .lede{text-align:right}
 @media(max-width:820px){#brand .shead .lede{text-align:left}}
+/* 이슈 #2 NC 8282975085 */
+#brand .shead .lede{max-width:none}
+@media(min-width:821px){#brand .shead .lede{white-space:nowrap}}
+.role h4{font-size:clamp(40px,4.4vw,66px);line-height:1}
+.role p{text-align:right}
+@media(max-width:820px){.role h4{font-size:32px}.role p{text-align:left}#brand .shead .lede{font-size:clamp(12px,3.9vw,16px);white-space:nowrap}}
 </style>
 </body>
 </html>
