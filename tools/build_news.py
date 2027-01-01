@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 from datetime import date
 from pathlib import Path
 
@@ -46,8 +47,6 @@ a{color:inherit;text-decoration:none}
 .tag{display:inline-block;background:var(--ink);color:#fff;font-size:12px;letter-spacing:.12em;padding:3px 10px;font-weight:700}
 .pill{display:inline-flex;align-items:center;gap:16px;border:1.5px solid var(--ink);border-radius:40px;padding:10px 24px;font-size:16px}
 .pill:hover{background:var(--ink);color:#fff}
-.ftr{border-top:1px solid var(--line);margin-top:100px;padding:36px 0 50px;font-size:13px;color:var(--mute)}
-.ftr .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </style>"""
 
 HEADER = """<header class="hdr"><div class="wrap">
@@ -55,9 +54,55 @@ HEADER = """<header class="hdr"><div class="wrap">
   <nav><a href="/#about">ABOUT</a><a href="/#brand">BRAND</a><a href="/news/">NEWS</a><a href="/#qa">Q&amp;A</a></nav>
 </div></header>"""
 
-FOOTER = """<footer class="ftr"><div class="wrap"><span>© {y} INNO&amp;C Co., Ltd (주식회사 이노앤씨). ALL RIGHTS RESERVED.</span>
-<span><a href="/">주식회사 이노앤씨</a> · <a href="https://pinsandaces.co.kr" target="_blank" rel="noopener">핀스앤에이스 공식몰</a> · <a href="https://sweetrollz.co.kr" target="_blank" rel="noopener">스윗롤즈 공식몰</a> · <a href="https://www.instagram.com/pinsandaces_kr/" target="_blank" rel="noopener">핀스앤에이스 인스타그램</a> · <a href="https://blog.naver.com/pinsandaceskorea" target="_blank" rel="noopener">핀스앤에이스 네이버 블로그</a></span>
-<span>주식회사 이노앤씨 · 경기 남양주시 순화궁로 272 동광비즈타워 613호 · 대표전화 050-7455-0120 · info@innonc.com</span></div></footer>"""
+FOOTER_KEYS = (".ftr", ".info", ".fb")
+
+
+def _css_blocks(css: str):
+    """CSS를 최상위 규칙 단위로 나눈다. (선택자, 본문) 목록. @media는 본문에 안쪽 규칙 문자열."""
+    out, i, n = [], 0, len(css)
+    while i < n:
+        j = css.find("{", i)
+        if j < 0:
+            break
+        sel = css[i:j].strip()
+        depth, k = 1, j + 1
+        while k < n and depth:
+            depth += {"{": 1, "}": -1}.get(css[k], 0)
+            k += 1
+        out.append((sel, css[j + 1:k - 1]))
+        i = k
+    return out
+
+
+def _footer_css(css: str) -> str:
+    keep = []
+    for sel, body in _css_blocks(css):
+        sel = re.sub(r"/\*.*?\*/", "", sel, flags=re.S).strip()
+        if sel.startswith("@media"):
+            inner = [f"{s2}{{{b2}}}" for s2, b2 in _css_blocks(body)
+                     if any(k in re.sub(r"/\*.*?\*/", "", s2, flags=re.S) for k in FOOTER_KEYS)]
+            if inner:
+                keep.append(f"{sel}{{{''.join(x.strip() for x in inner)}}}")
+        elif any(k in sel for k in FOOTER_KEYS):
+            keep.append(f"{sel}{{{body}}}")
+    return "\n".join(keep)
+
+
+def build_footer() -> str:
+    """홈(index.html) 푸터를 그대로 가져와 뉴스 페이지에 쓴다. 홈 푸터를 고치면 이 스크립트만 다시 돌리면 같아진다."""
+    src = (ROOT / "index.html").read_text(encoding="utf-8")
+    m = re.search(r'<footer class="ftr">.*?</footer>', src, re.S)
+    html_ = m.group(0)
+    css = "\n".join(re.findall(r"<style[^>]*>(.*?)</style>", src, re.S))
+    rules = _footer_css(css)
+    html_ = re.sub(r"<style[^>]*>.*?</style>", "", html_, flags=re.S)
+    html_ = html_.replace('href="#home"', 'href="/"').replace('href="#', 'href="/#').replace('src="img/', 'src="/img/')
+    html_ = re.sub(r"\s*data-contact(=\"[^\"]*\")?", "", html_)
+    extra = ".ftr{margin-top:80px;line-height:1.7}.ftr .wrap{max-width:1640px}.ftr .disp{line-height:.92}"
+    return f"<style>{rules}\n{extra}</style>\n{html_}"
+
+
+FOOTER = build_footer()
 
 
 def list_page(posts: list[dict]) -> str:
@@ -88,7 +133,7 @@ def list_page(posts: list[dict]) -> str:
 <p>언론 보도와 칼럼, 브랜드 소식을 전합니다.</p></section>
 {''.join(items) or '<p style="padding:40px 0">곧 소식을 전해 드릴게요.</p>'}
 </main>
-{FOOTER.format(y=date.today().year)}
+{FOOTER}
 </body></html>
 """
 
@@ -147,7 +192,7 @@ def article_page(p: dict, posts: list[dict]) -> str:
 {src}
 {('<div class="rel"><p class="eyebrow">More News</p><ul>' + more + '</ul></div>') if more else ''}
 </article></main>
-{FOOTER.format(y=date.today().year)}
+{FOOTER}
 </body></html>
 """
 
